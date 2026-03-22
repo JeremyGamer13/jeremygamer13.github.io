@@ -44,7 +44,7 @@
     <div class="section-intro">
         <img
             class="section-intro-background"
-            src="/cc-assets/background.png"
+            src="/cc-assets/images/background.png"
             alt="Background"
             loading="lazy"
         />
@@ -53,7 +53,7 @@
             <div class="section-intro-content-header">
                 <img
                     class="section-intro-content-pfp"
-                    src="/cc-assets/pfp.png"
+                    src="/cc-assets/images/pfp.png"
                     alt="Profile Picture of JeremyGamer13"
                     loading="lazy"
                 />
@@ -138,7 +138,7 @@
             </p>
             <p>
                 Look at the art i did for my channel banner though isnt it cool
-                <a href="/cc-assets/background.png" target="_blank">here get a coloser look</a>
+                <a href="/cc-assets/images/background.png" target="_blank">here get a coloser look</a>
             </p>
         </div>
     </div>

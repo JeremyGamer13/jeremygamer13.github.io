@@ -54,6 +54,47 @@
     onclick={closeNavigationMenu}
 ></div>
 <div class="navigation-menu" data-visible={navigationMenuOpen}>
+    <!-- Pages -->
+    <p class="navigation-menu-title">Pages</p>
+    <NavigationButton
+        href="/"
+        data-navigationmenu-button={true}
+        data-navigationmenu-separated={true}
+    >
+        <span class="navigation-button-text">Home</span>
+    </NavigationButton>
+    <NavigationButton
+        href="/achievements"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Achievements</span>
+    </NavigationButton>
+    
+    <!-- Socials -->
+    <br />
+    <p class="navigation-menu-title">Socials</p>
+    <NavigationButton
+        href="https://github.com/JeremyTweets13"
+        target="_blank"
+        data-navigationmenu-button={true}
+        data-navigationmenu-separated={true}
+    >
+        <span class="navigation-button-text">GitHub</span>
+    </NavigationButton>
+    <NavigationButton
+        href="https://youtube.com/@JeremyGamer13"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">YouTube</span>
+    </NavigationButton>
+    <NavigationButton
+        href="https://www.roblox.com/users/92780775/profile"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">ROBLOX</span>
+    </NavigationButton>
     <NavigationButton
         href="https://twitter.com/JeremyTweets13"
         target="_blank"
@@ -88,16 +129,6 @@
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Newgrounds</span>
-    </NavigationButton>
-
-    <br />
-    
-    <NavigationButton
-        href="/achievements"
-        data-navigationmenu-button={true}
-        data-navigationmenu-separated={true}
-    >
-        <span class="navigation-button-text">Achievements</span>
     </NavigationButton>
 </div>
 
@@ -177,6 +208,17 @@
         .navigation-menu[data-visible="false"] {
             left: -100%;
         }
+    }
+
+    .navigation-menu-title {
+        margin-block: 0;
+        padding: 4px 4px;
+
+        font-weight: bold;
+        font-style: italic;
+        opacity: 0.75;
+
+        user-select: none;
     }
     
     .navigation-menu :global(button[data-navigationmenu-button="true"]) {
