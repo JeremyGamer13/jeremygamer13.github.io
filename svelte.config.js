@@ -13,7 +13,10 @@ const config = {
 		dynamicCompileOptions: ({ filename }) => filename.includes('node_modules') ? undefined : { runes: true }
 	},
 	preprocess: [mdsvex()],
-	extensions: ['.svelte', '.svx']
+	extensions: ['.svelte', '.svx'],
+    compilerOptions: {
+        runes: true
+    }
 };
 
 export default config;
