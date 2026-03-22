@@ -154,7 +154,9 @@
         margin-top: 3rem;
 
         background: #ffaa00;
-        resize: horizontal;
+        overflow-x: hidden;
+        overflow-y: auto;
+        
         z-index: 999995;
     }
     .navigation-menu[data-visible="false"] {
