@@ -8,10 +8,24 @@
     import stateApplication from '$lib/state/app.svelte.js';
     
     let props = $props();
+    let navigationMenuOpen = $derived(stateApplication.navigationMenu);
+    const openNavigationMenu = () => {
+        navigationMenuOpen = true;
+    };
+    const closeNavigationMenu = () => {
+        navigationMenuOpen = false;
+    };
+
+    const toggleNavigationMenu = () => {
+        if (navigationMenuOpen) {
+            return closeNavigationMenu();
+        }
+        openNavigationMenu();
+    };
 </script>
 
 <div class="navigation-bar">
-    <NavigationButton>
+    <NavigationButton onclick={toggleNavigationMenu}>
         <Icon>menu</Icon>
     </NavigationButton>
     <NavigationButton href="/">
@@ -21,6 +35,63 @@
             style="height:calc(3rem - 4px)"
         />
     </NavigationButton>
+
+    <NavigationButton href="https://www.youtube.com/@JeremyGamer13" target="_blank">
+        <span class="navigation-button-text">YouTube</span>
+    </NavigationButton>
+    <NavigationButton href="https://github.com/JeremyGamer13" target="_blank">
+        <span class="navigation-button-text">GitHub</span>
+    </NavigationButton>
+    <NavigationButton href="https://www.roblox.com/users/92780775/profile" target="_blank">
+        <span class="navigation-button-text">ROBLOX</span>
+    </NavigationButton>
+</div>
+<!-- svelte-ignore a11y_no_static_element_interactions -->
+<!-- svelte-ignore a11y_click_events_have_key_events -->
+<div
+    class="navigation-menu-backing"
+    data-visible={navigationMenuOpen}
+    onclick={closeNavigationMenu}
+></div>
+<div class="navigation-menu" data-visible={navigationMenuOpen}>
+    <NavigationButton
+        href="https://twitter.com/JeremyTweets13"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Twitter / X</span>
+    </NavigationButton>
+    <NavigationButton
+        href="https://bsky.app/profile/jeremygamer13.bsky.social"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Bluesky</span>
+    </NavigationButton>
+    <NavigationButton
+        href="https://scratch.mit.edu/users/JeremyGamer13/"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Scratch</span>
+    </NavigationButton>
+    <NavigationButton
+        href="https://penguinmod.com/profile?user=JeremyGamer13"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">PenguinMod Profile</span>
+    </NavigationButton>
+
+    <br />
+    
+    <NavigationButton
+        href="/achievements"
+        data-navigationmenu-button={true}
+        data-navigationmenu-separated={true}
+    >
+        <span class="navigation-button-text">Achievements</span>
+    </NavigationButton>
 </div>
 
 <style>
@@ -29,7 +100,7 @@
         left: 0;
         top: 0;
         width: 100%;
-        height: 3rem;
+        height: calc(3rem);
         padding: 0 4px;
 
         display: flex;
@@ -39,5 +110,80 @@
         overflow: hidden;
 
         z-index: 999999;
+    }
+    .navigation-button-text {
+        padding: 0 8px;
+
+        font-weight: bold;
+        font-size: 15px;
+    }
+
+    .navigation-menu-backing {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+
+        background: transparent;
+
+        transition-duration: 0.25s;
+        transition-property: background;
+        pointer-events: none;
+        user-select: none;
+        z-index: 999990;
+    }
+    .navigation-menu-backing[data-visible="true"] {
+        background: rgba(0, 0, 0, 0.5);
+
+        pointer-events: initial;
+    }
+
+    .navigation-menu {
+        position: fixed;
+        top: 0;
+        width: 356px;
+        height: calc(100% - 3rem);
+        margin-top: 3rem;
+
+        background: #ffaa00;
+        resize: horizontal;
+        z-index: 999995;
+    }
+    .navigation-menu[data-visible="false"] {
+        left: -356px;
+        transition: 0.25s;
+
+        pointer-events: none;
+        user-select: none;
+    }
+    .navigation-menu[data-visible="true"] {
+        left: 0;
+        transition: 0.25s;
+    }
+    @media screen and (max-width: 600px) {
+        .navigation-menu {
+            width: 100%;
+        }
+        .navigation-menu[data-visible="false"] {
+            left: -100%;
+        }
+    }
+    
+    .navigation-menu :global(button[data-navigationmenu-button="true"]) {
+        width: 100%;
+        height: 48px;
+        border-bottom: 1px solid rgba(255, 72, 0, 0.5);
+        
+        text-align: left;
+        justify-content: flex-start;
+    }
+    .navigation-menu :global(button[data-navigationmenu-separated="true"]) {
+        border-top: 1px solid rgba(255, 72, 0, 0.5);
+    }
+    .navigation-menu :global(button[data-navigationmenu-button="true"] div) {
+        width: calc(100% - 16px);
+
+        border-radius: 8px;
     }
 </style>

@@ -3,7 +3,6 @@
 
     // Components
     import NavigationBar from "$lib/NavigationBar/Component.svelte";
-    import NavigationMargin from "$lib/NavigationBar/Margin.svelte";
     
     import stateApplication from '$lib/state/app.svelte.js';
 
@@ -13,9 +12,11 @@
 <main>
     {#if stateApplication.navigationBar}
         <NavigationBar />
-        <NavigationMargin />
+        <div style="height:3rem;"></div>
     {/if}
-    {@render props.children?.()}
+    <div class="app-content" data-margin={stateApplication.navigationBar}>
+        {@render props.children?.()}
+    </div>
 </main>
 
 <style>
@@ -27,5 +28,13 @@
         height: 100%;
 
         background: black;
+        overflow: hidden;
+    }
+    .app-content {
+        height: calc(100% - 3rem);
+        overflow: auto;
+    }
+    .app-content[data-margin="false"] {
+        height: calc(100%);
     }
 </style>

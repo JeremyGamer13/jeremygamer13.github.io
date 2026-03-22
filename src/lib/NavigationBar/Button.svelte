@@ -6,13 +6,24 @@
 </script>
 
 {#snippet button(href)}
-    <button tabindex={href ? "-1" : "0"} {...props}>
+    <button
+        class={`button-${href ? "href" : "alone"}`}
+        tabindex={href ? "-1" : "0"}
+        data-jg-navigationbutton-button={true}
+        data-jg-navigationbutton-button-alone={!href}
+        data-jg-navigationbutton-button-href={href}
+        {...props}
+    >
         <div class="button-highlight"></div>
         {@render props.children?.()}
     </button>
 {/snippet}
 {#if props.href}
-    <a href={props.href} target={props.target}>
+    <a
+        href={props.href}
+        target={props.target}
+        data-jg-navigationbutton-link={true}
+    >
         {@render button(props.href)}
     </a>
 {:else}
@@ -20,7 +31,13 @@
 {/if}
 
 <style>
-    button {
+    a {
+        height: 100%;
+
+        text-decoration: none;
+    }
+    .button-alone,
+    .button-href {
         position: relative;
         min-width: 48px;
         height: 100%;
