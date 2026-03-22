@@ -74,7 +74,7 @@
     <br />
     <p class="navigation-menu-title">Socials</p>
     <NavigationButton
-        href="https://github.com/JeremyTweets13"
+        href="https://github.com/JeremyGamer13"
         target="_blank"
         data-navigationmenu-button={true}
         data-navigationmenu-separated={true}
