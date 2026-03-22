@@ -50,8 +50,9 @@
                 title="Background"
                 tabindex="-1"
                 aria-disabled="true"
+                frameborder="0"
                 class="section-intro-background section-intro-background-webamp"
-                src={`/assets/html/webamp.html?t=${encodeURIComponent(`/cc-assets/audio/music/hubroom.mp3`)}`}
+                src={`/assets/html/webamp.html?t=${encodeURIComponent(`/cc-assets/audio/music/bringitdown.mp3`)}`}
             ></iframe>
         {:else}
             <img
@@ -89,7 +90,8 @@
                 <a href="https://webamp.org/" target="_blank">Webamp</a>
                 and
                 <a href="https://butterchurnviz.com/" target="_blank">Butterchurn</a>.
-                Visuals may induce epilepsy.
+                Visuals may induce epilepsy. Plays audio at 50% volume, mute the tab or reload
+                to stop the audio.
             </p>
             <p>
                 I actually had to recode this website because the old
@@ -393,6 +395,8 @@
         z-index: 0;
     }
     .section-intro-background-webamp {
+        filter: brightness(1.2) blur(24px);
+
         pointer-events: none;
         user-select: none;
     }
