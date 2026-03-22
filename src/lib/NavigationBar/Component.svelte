@@ -36,11 +36,11 @@
         />
     </NavigationButton>
 
-    <NavigationButton href="https://www.youtube.com/@JeremyGamer13" target="_blank">
-        <span class="navigation-button-text">YouTube</span>
-    </NavigationButton>
     <NavigationButton href="https://github.com/JeremyGamer13" target="_blank">
         <span class="navigation-button-text">GitHub</span>
+    </NavigationButton>
+    <NavigationButton href="https://www.youtube.com/@JeremyGamer13" target="_blank">
+        <span class="navigation-button-text">YouTube</span>
     </NavigationButton>
     <NavigationButton href="https://www.roblox.com/users/92780775/profile" target="_blank">
         <span class="navigation-button-text">ROBLOX</span>
@@ -81,6 +81,13 @@
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">PenguinMod Profile</span>
+    </NavigationButton>
+    <NavigationButton
+        href="https://jeremygamer13.newgrounds.com/"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Newgrounds</span>
     </NavigationButton>
 
     <br />
