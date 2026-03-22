@@ -3,6 +3,7 @@
 
     // Components
     import Icon from "$lib/Icon/Component.svelte";
+    import SliderDisplay from "$lib/SliderDisplay.svelte";
 
     // time related stuff
     let timeCurrentlyLocal = $state("");
@@ -110,27 +111,25 @@
                 <br />
                 I am actually trying to learn some languages, i think it'll be fun and let me talk to more people :)
             </p>
-            <div class="section-intro-slider" style="background:#111">
-                <h3 style="text-align:center"><b>🇺🇸 English skill (0% to 100%)</b></h3>
-                <input style="width:100%" type="range" value="100" disabled>
+            <SliderDisplay color="#111" header="🇺🇸 English skill (0% to 100%)" value="94">
                 <p>This is the language I grew up speaking.</p>
-            </div>
-            <div class="section-intro-slider" style="background:#111">
-                <h3 style="text-align:center"><b>🇲🇽 Spanish skill (0% to 100%)</b></h3>
-                <input style="width:100%" type="range" value="28" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#111" header="🇲🇽 Spanish skill (0% to 100%)" value="28">
                 <p>
                     Only really learned how to give basic responses and conversations so far.
                     I could possibly translate a little bit of generic writing, but not much.
                 </p>
-            </div>
-            <div class="section-intro-slider" style="background:#111">
-                <h3 style="text-align:center"><b>🇯🇵 Japanese skill (0% to 100%)</b></h3>
-                <input style="width:100%" type="range" value="4" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#111" header="🇯🇵 Japanese skill (0% to 100%)" value="4">
                 <p>
                     I literally only know small snippets. I'm planning to get more serious with this language,
                     but commiting to anything for me is <b>VERY</b> difficult.
                 </p>
-            </div>
+            </SliderDisplay>
+            <p>
+                I'm aware that there's no like definitive 0% and 100% for any of these but
+                you probably know what i mean when i give a number
+            </p>
 
             <br />
             <p>
@@ -172,9 +171,7 @@
         </p>
         <p>Oh my god hes using really big words</p>
         <p>Also probably important thing to say about AI</p>
-        <div class="section-descriptions-slider" style="background:#700">
-            <h3 style="text-align:center"><b>Non-AI &lt;---&gt; AI Tolerant</b></h3>
-            <input style="width:100%" type="range" value="43" disabled>
+        <SliderDisplay color="#700" header="Non-AI 🢀🢂 AI Tolerant" value="43">
             <p>Let's get the big question <b>SCARY</b> out of the way.</p>
             <p>
                 Yes, I am <b>tolerant</b> of Generative AI <b>to an extent</b>.
@@ -207,7 +204,7 @@
                 I still and will always find <b>artists, artistic intent, and human-opinions very valuable</b>.
                 I don't think many creative jobs could possibly be replaced with AI without losing all of the soul behind it.
             </p>
-        </div>
+        </SliderDisplay>
         
         <details>
             <summary>About my interests</summary>
@@ -267,87 +264,63 @@
             <p>I figured that a slider section would be a fun way of showing these other stats:</p>
 
             <!-- sliders -->
-            <div class="section-descriptions-slider" style="background:#036">
-                <h3 style="text-align:center"><b>Introverted &lt;---&gt; Extroverted</b></h3>
-                <input style="width:100%" type="range" value="47" disabled>
+            <SliderDisplay color="#036" header="Introverted 🢀🢂 Extroverted" value="47">
                 <p>I'm working on being more extroverted and trying to talk some more :)</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#840">
-                <h3 style="text-align:center"><b>Disorganized &lt;---&gt; Organized</b></h3>
-                <input style="width:100%" type="range" value="67" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#840" header="Disorganized 🢀🢂 Organized" value="67">
                 <p>I organize things in a disorganized way</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#050">
-                <h3 style="text-align:center"><b>No risks &lt;---&gt; I take risks</b></h3>
-                <input style="width:100%" type="range" value="7" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#050" header="No risks 🢀🢂 I take risks" value="7">
                 <p>I cant even take a wrong turn before i feel like i have ruined something honestly</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#008">
-                <h3 style="text-align:center"><b>Morning person &lt;---&gt; Night owl</b></h3>
-                <input style="width:105%" type="range" value="100" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#008" header="Morning person 🢀🢂 Night owl"
+            value="100" styleSlider="width:105%">
                 <p>
                     You could offer me 1 thousand dollars or the ability to never sleep and be perfectly fine and im choosing the latter.
                     I do still prefer light mode way over dark mode though
                 </p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#860">
-                <h3 style="text-align:center"><b>Minimalist (Simplicity) &lt;---&gt; Granular (Power User)</b></h3>
-                <input style="width:100%" type="range" value="75" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#860" header="Minimalist (Simplicity) 🢀🢂 Granular (Power User)" value="75">
                 <p>
                     I don't like clutter, but having everything meaningful available at a finger-tip is VERY nice.
-                    I enjoy options menus that have every meaningful option i could want organized into nice categories and subcategories
+                    I enjoy options menus that have every meaningful option i could want organized into nice categories and subcategories.
+                    If you thought this was about like home design or something then that also kinda applies, i dont like messy stuff
+                    but having everything out yet organized is nice for me
                 </p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#073">
-                <h3 style="text-align:center"><b>Follow the Manual &lt;---&gt; Experimental</b></h3>
-                <input style="width:100%" type="range" value="47" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#073" header="Follow the Manual 🢀🢂 Experimental" value="47">
                 <p>I Like to mess with things, but mostly within the constraints of what people have documented</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#287">
-                <h3 style="text-align:center"><b>Polite, hints at things &lt;---&gt; Blunt &amp; direct speech</b></h3>
-                <input style="width:100%" type="range" value="69" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#287" header="Polite, hints at things 🢀🢂 Blunt & direct speech" value="69">
                 <p>I will be honest most of the time unless its like actually really rude or inappropriate to do so</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#934">
-                <h3 style="text-align:center"><b>Secretive &lt;---&gt; Open</b></h3>
-                <input style="width:100%" type="range" value="47" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#934" header="Secretive 🢀🢂 Open" value="47">
                 <p>
                     I usually post a lot about what i do and who i am, but some things are too personal.
                     I have been opening some more doors recently though (i take more real-life pictures) which is nice
                 </p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#415">
-                <h3 style="text-align:center"><b>Nostalgic &lt;---&gt; Futuristic</b></h3>
-                <input style="width:100%" type="range" value="50" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#415" header="Nostalgic 🢀🢂 Futuristic" value="50">
                 <p>
                     I honestly don't know what level i am on this, but i dont usually try most new tech.
                     Most of it is pretty expensive and single-use, or treats you like garbage (excessive advertisements &amp; subscriptions).
                     I at least dont hold onto 16 year old Windows versions like <i>some</i> people do
                 </p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#400">
-                <h3 style="text-align:center"><b>Wholesome humor &lt;---&gt; Dark humor</b></h3>
-                <input style="width:100%" type="range" value="72" disabled>
-                <p>I aint explaining this one ngl but i find less humor in actually painful / horrible things</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#128">
-                <h3 style="text-align:center"><b>Planned &lt;---&gt; Spontaneous</b></h3>
-                <input style="width:100%" type="range" value="31" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#400" header="Wholesome humor 🢀🢂 Dark humor" value="72">
+                <p>Mostly mixes with really stupid humor like YTPs but i find less humor in actually painful / horrible things</p>
+            </SliderDisplay>
+            <SliderDisplay color="#128" header="Planned 🢀🢂 Spontaneous" value="31">
                 <p>I really need plans, i cannot just get told the same-day to meet up somewhere or ill freak out</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#523">
-                <h3 style="text-align:center"><b>Manages time badly &lt;---&gt; Manages time well</b></h3>
-                <input style="width:107%;transform:translateX(-7%)" type="range" value="-683" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#523" header="Manages time badly 🢀🢂 Manages time well"
+            value="-683" styleSlider="width:107%;transform:translateX(-7%)">
                 <p>I have actual things to work on other than this website and yet i still made like 67 of these sliders</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#255">
-                <h3 style="text-align:center"><b>Lurker &lt;---&gt; Chatter</b></h3>
-                <input style="width:100%" type="range" value="47" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#255" header="Lurker 🢀🢂 Chatter" value="47">
                 <p>I will lurk in some project chats and just look at what people say unless something pokes out for me to respond to it</p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#612">
-                <h3 style="text-align:center"><b>Culture Assimilation &lt;---&gt; Cultural &amp; Traditional</b></h3>
-                <input style="width:100%" type="range" value="25" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#612" header="Culture Assimilation 🢀🢂 Cultural & Traditional" value="25">
                 <p>
                     I really don't like saying that I don't connect with my culture, since I do.
                     But it's never felt like a huge part of myself. It wouldn't be one of the first ten things
@@ -355,12 +328,10 @@
                     one of the reasons why I haven't mentioned anything specific about religion so far.
                     I wouldn't want to lose my culture, but I don't have any push or need to do anything with it.
                 </p>
-            </div>
-            <div class="section-descriptions-slider" style="background:#902">
-                <h3 style="text-align:center"><b>I think im normal &lt;---&gt; I think im weird</b></h3>
-                <input style="width:100%" type="range" value="82" disabled>
+            </SliderDisplay>
+            <SliderDisplay color="#902" header="I think im normal 🢀🢂 I think im weird" value="82">
                 <p>I am probably very weird, not sure if i should be proud of that or not. I dont think i share many things in common with most people</p>
-            </div>
+            </SliderDisplay>
             <p>If you want more sliders ask or something i dunno but dont make it weird</p>
         </details>
 
@@ -468,12 +439,5 @@
         font-weight: bold;
 
         cursor: pointer;
-    }
-
-    .section-intro-slider,
-    .section-descriptions-slider {
-        border-radius: 8px;
-        padding: 1px 16px;
-        margin: 16px 0;
     }
 </style>
