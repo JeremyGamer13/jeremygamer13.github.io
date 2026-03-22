@@ -171,6 +171,43 @@
             but everything always ends up janky for whatever reason.
         </p>
         <p>Oh my god hes using really big words</p>
+        <p>Also probably important thing to say about AI</p>
+        <div class="section-descriptions-slider" style="background:#700">
+            <h3 style="text-align:center"><b>Non-AI &lt;---&gt; AI Tolerant</b></h3>
+            <input style="width:100%" type="range" value="43" disabled>
+            <p>Let's get the big question <b>SCARY</b> out of the way.</p>
+            <p>
+                Yes, I am <b>tolerant</b> of Generative AI <b>to an extent</b>.
+                I have and continue to use certain Generative AI "assistants."
+            </p>
+            <p>However:</p>
+            <ul>
+                <li><b>I will NEVER intentionally use AI-generated imagery/music in a real piece of work.</b></li>
+                <li><b>I will NEVER intentionally support the use of AI-generated imagery in a real piece of work.</b></li>
+                <li><b>I will NEVER intentionally support the use of AI-generated videos. 🤢</b></li>
+                <li><b>
+                    I will NEVER allow an AI agent to genuinely "vibe-code" one of my projects that i release to the public.
+                    <br>
+                    (I mean "vibe-code" as in, i tell the AI to do everything, sometimes even run terminal commands,
+                    and i just glance at the final output and nothing else)
+                </b></li>
+                <li><b>I will ALWAYS inspect and tinker with AI-generated code to make sure it is safe and reliable (to my understanding).</b></li>
+                <li>
+                    I am slowly making my own tooling that will allow me <i>(and possibly others?)</i>
+                    to use local AI models easier, rather than rely on companies with massive data-centers
+                    running AI servers 24/7.
+                    <br>
+                    It's already possible to run AI locally with public tools, i just have some specific
+                    use-cases that I want to make my own tools for
+                </li>
+                <li>This website used very minimal amounts of AI-generated code (like some small generic functions)</li>
+            </ul>
+            <p>
+                Please be understanding here, I don't mean to say that <i>"the future will use AI for everything"</i>😒 or something.
+                I still and will always find <b>artists, artistic intent, and human-opinions very valuable</b>.
+                I don't think many creative jobs could possibly be replaced with AI without losing all of the soul behind it.
+            </p>
+        </div>
         
         <details>
             <summary>About my interests</summary>
@@ -230,60 +267,23 @@
             <p>I figured that a slider section would be a fun way of showing these other stats:</p>
 
             <!-- sliders -->
-            <div class="section-descriptions-slider" style="background:#700">
-                <h3 style="text-align:center"><b>Non-AI &lt;-&gt; AI Tolerant</b></h3>
-                <input style="width:100%" type="range" value="43" disabled>
-                <p>Let's get the big question <b>SCARY</b> out of the way.</p>
-                <p>
-                    Yes, I am <b>tolerant</b> of Generative AI <b>to an extent</b>.
-                    I have and continue to use certain Generative AI "assistants."
-                </p>
-                <p>However:</p>
-                <ul>
-                    <li><b>I will NEVER intentionally use AI-generated imagery/music in a real piece of work.</b></li>
-                    <li><b>I will NEVER intentionally support the use of AI-generated imagery in a real piece of work.</b></li>
-                    <li><b>I will NEVER intentionally support the use of AI-generated videos. 🤢</b></li>
-                    <li><b>
-                        I will NEVER allow an AI agent to genuinely "vibe-code" one of my projects that i release to the public.
-                        <br>
-                        (I mean "vibe-code" as in, i tell the AI to do everything, sometimes even run terminal commands,
-                        and i just glance at the final output and nothing else)
-                    </b></li>
-                    <li><b>I will ALWAYS inspect and tinker with AI-generated code to make sure it is safe and reliable (to my understanding).</b></li>
-                    <li>
-                        I am slowly making my own tooling that will allow me <i>(and possibly others?)</i>
-                        to use local AI models easier, rather than rely on companies with massive data-centers
-                        running AI servers 24/7.
-                        <br>
-                        It's already possible to run AI locally with public tools, i just have some specific
-                        use-cases that I want to make my own tools for
-                    </li>
-                    <li>This website used very minimal amounts of AI-generated code (like some small generic functions)</li>
-                </ul>
-                <p>
-                    Please be understanding here, I don't mean to say that <i>"the future will use AI for everything"</i>😒 or something.
-                    I still and will always find <b>artists, artistic intent, and human-opinions very valuable</b>.
-                    I don't think many creative jobs could possibly be replaced with AI without losing all of the soul behind it.
-                </p>
-            </div>
-            <br />
             <div class="section-descriptions-slider" style="background:#036">
-                <h3 style="text-align:center"><b>Introverted &lt;-&gt; Extroverted</b></h3>
+                <h3 style="text-align:center"><b>Introverted &lt;---&gt; Extroverted</b></h3>
                 <input style="width:100%" type="range" value="47" disabled>
                 <p>I'm working on being more extroverted and trying to talk some more :)</p>
             </div>
             <div class="section-descriptions-slider" style="background:#840">
-                <h3 style="text-align:center"><b>Disorganized &lt;-&gt; Organized</b></h3>
+                <h3 style="text-align:center"><b>Disorganized &lt;---&gt; Organized</b></h3>
                 <input style="width:100%" type="range" value="67" disabled>
                 <p>I organize things in a disorganized way</p>
             </div>
             <div class="section-descriptions-slider" style="background:#050">
-                <h3 style="text-align:center"><b>No risks &lt;-&gt; I take risks</b></h3>
+                <h3 style="text-align:center"><b>No risks &lt;---&gt; I take risks</b></h3>
                 <input style="width:100%" type="range" value="7" disabled>
                 <p>I cant even take a wrong turn before i feel like i have ruined something honestly</p>
             </div>
             <div class="section-descriptions-slider" style="background:#008">
-                <h3 style="text-align:center"><b>Morning person &lt;-&gt; Night owl</b></h3>
+                <h3 style="text-align:center"><b>Morning person &lt;---&gt; Night owl</b></h3>
                 <input style="width:105%" type="range" value="100" disabled>
                 <p>
                     You could offer me 1 thousand dollars or the ability to never sleep and be perfectly fine and im choosing the latter.
@@ -291,7 +291,7 @@
                 </p>
             </div>
             <div class="section-descriptions-slider" style="background:#860">
-                <h3 style="text-align:center"><b>Minimalist (Simplicity) &lt;-&gt; Granular (Power User)</b></h3>
+                <h3 style="text-align:center"><b>Minimalist (Simplicity) &lt;---&gt; Granular (Power User)</b></h3>
                 <input style="width:100%" type="range" value="75" disabled>
                 <p>
                     I don't like clutter, but having everything meaningful available at a finger-tip is VERY nice.
@@ -299,17 +299,17 @@
                 </p>
             </div>
             <div class="section-descriptions-slider" style="background:#073">
-                <h3 style="text-align:center"><b>Follow the Manual &lt;-&gt; Experimental</b></h3>
+                <h3 style="text-align:center"><b>Follow the Manual &lt;---&gt; Experimental</b></h3>
                 <input style="width:100%" type="range" value="47" disabled>
                 <p>I Like to mess with things, but mostly within the constraints of what people have documented</p>
             </div>
             <div class="section-descriptions-slider" style="background:#287">
-                <h3 style="text-align:center"><b>Polite, hints at things &lt;-&gt; Blunt &amp; direct speech</b></h3>
+                <h3 style="text-align:center"><b>Polite, hints at things &lt;---&gt; Blunt &amp; direct speech</b></h3>
                 <input style="width:100%" type="range" value="69" disabled>
                 <p>I will be honest most of the time unless its like actually really rude or inappropriate to do so</p>
             </div>
             <div class="section-descriptions-slider" style="background:#934">
-                <h3 style="text-align:center"><b>Secretive &lt;-&gt; Open</b></h3>
+                <h3 style="text-align:center"><b>Secretive &lt;---&gt; Open</b></h3>
                 <input style="width:100%" type="range" value="47" disabled>
                 <p>
                     I usually post a lot about what i do and who i am, but some things are too personal.
@@ -317,7 +317,7 @@
                 </p>
             </div>
             <div class="section-descriptions-slider" style="background:#415">
-                <h3 style="text-align:center"><b>Nostalgic &lt;-&gt; Futuristic</b></h3>
+                <h3 style="text-align:center"><b>Nostalgic &lt;---&gt; Futuristic</b></h3>
                 <input style="width:100%" type="range" value="50" disabled>
                 <p>
                     I honestly don't know what level i am on this, but i dont usually try most new tech.
@@ -326,27 +326,27 @@
                 </p>
             </div>
             <div class="section-descriptions-slider" style="background:#400">
-                <h3 style="text-align:center"><b>Wholesome humor &lt;-&gt; Dark humor</b></h3>
+                <h3 style="text-align:center"><b>Wholesome humor &lt;---&gt; Dark humor</b></h3>
                 <input style="width:100%" type="range" value="72" disabled>
-                <p>I aint explaining this one ngl i just find less humor in actually painful / horrible things</p>
+                <p>I aint explaining this one ngl but i find less humor in actually painful / horrible things</p>
             </div>
             <div class="section-descriptions-slider" style="background:#128">
-                <h3 style="text-align:center"><b>Planned &lt;-&gt; Spontaneous</b></h3>
+                <h3 style="text-align:center"><b>Planned &lt;---&gt; Spontaneous</b></h3>
                 <input style="width:100%" type="range" value="31" disabled>
                 <p>I really need plans, i cannot just get told the same-day to meet up somewhere or ill freak out</p>
             </div>
             <div class="section-descriptions-slider" style="background:#523">
-                <h3 style="text-align:center"><b>Manages time badly &lt;-&gt; Manages time well</b></h3>
+                <h3 style="text-align:center"><b>Manages time badly &lt;---&gt; Manages time well</b></h3>
                 <input style="width:107%;transform:translateX(-7%)" type="range" value="-683" disabled>
                 <p>I have actual things to work on other than this website and yet i still made like 67 of these sliders</p>
             </div>
             <div class="section-descriptions-slider" style="background:#255">
-                <h3 style="text-align:center"><b>Lurker &lt;-&gt; Chatter</b></h3>
+                <h3 style="text-align:center"><b>Lurker &lt;---&gt; Chatter</b></h3>
                 <input style="width:100%" type="range" value="47" disabled>
                 <p>I will lurk in some project chats and just look at what people say unless something pokes out for me to respond to it</p>
             </div>
             <div class="section-descriptions-slider" style="background:#612">
-                <h3 style="text-align:center"><b>Culture Assimilation &lt;-&gt; Cultural &amp; Traditional</b></h3>
+                <h3 style="text-align:center"><b>Culture Assimilation &lt;---&gt; Cultural &amp; Traditional</b></h3>
                 <input style="width:100%" type="range" value="25" disabled>
                 <p>
                     I really don't like saying that I don't connect with my culture, since I do.
@@ -357,7 +357,7 @@
                 </p>
             </div>
             <div class="section-descriptions-slider" style="background:#902">
-                <h3 style="text-align:center"><b>I think im normal &lt;-&gt; I think im weird</b></h3>
+                <h3 style="text-align:center"><b>I think im normal &lt;---&gt; I think im weird</b></h3>
                 <input style="width:100%" type="range" value="82" disabled>
                 <p>I am probably very weird, not sure if i should be proud of that or not. I dont think i share many things in common with most people</p>
             </div>
