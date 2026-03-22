@@ -5,6 +5,9 @@
     import Icon from "$lib/Icon/Component.svelte";
     import SliderDisplay from "$lib/SliderDisplay.svelte";
 
+    // webamp display
+    let webampDisplay = $state(false);
+
     // time related stuff
     let timeCurrentlyLocal = $state("");
     let timeCurrentlyMountainTime = $state("");
@@ -42,12 +45,22 @@
 
 <main>
     <div class="section-intro">
-        <img
-            class="section-intro-background"
-            src="/cc-assets/images/background.png"
-            alt="Background"
-            loading="lazy"
-        />
+        {#if webampDisplay}
+            <iframe
+                title="Background"
+                tabindex="-1"
+                aria-disabled="true"
+                class="section-intro-background section-intro-background-webamp"
+                src={`/assets/html/webamp.html?t=${encodeURIComponent(`/cc-assets/audio/music/hubroom.mp3`)}`}
+            ></iframe>
+        {:else}
+            <img
+                class="section-intro-background"
+                src="/cc-assets/images/background.png"
+                alt="Background"
+                loading="lazy"
+            />
+        {/if}
         <div class="section-intro-content">
             <!-- svelte-ignore a11y_img_redundant_alt -->
             <div class="section-intro-content-header">
@@ -64,6 +77,19 @@
                 This is my evil website where i can put whatever i want
                 <span style="color:#f99">look at this red text</span>
                 actually, thats quite boring
+            </p>
+            <button
+                onclick={() => { webampDisplay = true; }}
+                class="section-intro-music"
+            >
+                Click me for some music and a cool visualizer in the background with maybe flashing colors
+            </button>
+            <p style="opacity:0.75;font-style: italic;margin-block-start: 4px;">
+                Visualizer powered by
+                <a href="https://webamp.org/" target="_blank">Webamp</a>
+                and
+                <a href="https://butterchurnviz.com/" target="_blank">Butterchurn</a>.
+                Visuals may induce epilepsy.
             </p>
             <p>
                 I actually had to recode this website because the old
@@ -366,6 +392,10 @@
 
         z-index: 0;
     }
+    .section-intro-background-webamp {
+        pointer-events: none;
+        user-select: none;
+    }
 
     .section-intro-content {
         width: 70%;
@@ -388,6 +418,27 @@
         height: 4em;
         border-radius: 2026px;
         margin-right: 8px;
+    }
+    
+    .section-intro-music,
+    .section-intro-time-refresh {
+        width: calc(100% - 2px);
+        padding: 8px 0;
+
+        color: black;
+        background: #ffaa00;
+        border: 1px solid rgba(0, 0, 0, 0.5);
+        border-radius: 2026px;
+        margin-top: 8px;
+        
+        cursor: pointer;
+    }
+    .section-intro-music:active,
+    .section-intro-time-refresh:active {
+        filter: brightness(0.8);
+    }
+    .section-intro-music {
+        font-weight: bold;
     }
 
     .section-intro-time {
@@ -413,21 +464,6 @@
         font-style: italic;
         font-size: medium;
         opacity: 0.75;
-    }
-    .section-intro-time-refresh {
-        width: calc(100% - 2px);
-        padding: 8px 0;
-
-        color: black;
-        background: #ffaa00;
-        border: 1px solid rgba(0, 0, 0, 0.5);
-        border-radius: 2026px;
-        margin-top: 8px;
-        
-        cursor: pointer;
-    }
-    .section-intro-time-refresh:active {
-        filter: brightness(0.8);
     }
 
     .section-descriptions {

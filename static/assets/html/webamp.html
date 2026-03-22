@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #app {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+
+                pointer-events: none;
+                user-select: none;
+                overflow: hidden;
+            }
+
+            /* webamp overrides so we can get milkdrop to the front */
+            #webamp {
+                overflow: hidden !important;
+            }
+            #webamp,
+            #webamp * {
+                position: initial !important;
+                left: initial !important;
+                top: initial !important;
+                right: initial !important;
+                bottom: initial !important;
+                transform: none !important;
+            }
+            #webamp .draggable canvas {
+                position: absolute !important;
+                left: 0 !important;
+                top: 0 !important;
+                width: 100% !important;
+                height: 100% !important;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="app">
+            <!-- Webamp will attempt to center itself within this div -->
+        </div>
+        <script type="module">
+            const urlParams = new URLSearchParams(location.search);
+            const track = urlParams.get("t");
+            const duration = urlParams.get("d");
+
+            import Webamp from "https://unpkg.com/webamp@^2/butterchurn";
+            const webamp = new Webamp({
+                initialTracks: [
+                    {
+                        defaultName: "",
+                        metaData: {
+                            artist: "",
+                            title: "",
+                        },
+                        url: track,
+                        duration,
+                    },
+                ],
+                filePickers: [],
+                enableDoubleSizeMode: true,
+                enableHotkeys: false,
+                enableMediaSession: false,
+                handleTrackDropEvent: () => ([]),
+                handleAddUrlEvent: () => ([]),
+                handleLoadListEvent: () => ([]),
+                handleSaveListEvent: () => ([]),
+            });
+
+            // Returns a promise indicating when it's done loading.
+            (async () => {
+                await webamp.renderWhenReady(document.getElementById("app"));
+                webamp.setVolume(50);
+                webamp.play();
+                webamp.onTrackDidChange(() => {
+                    webamp.setCurrentTrack(0);
+                    webamp.play();
+                });
+            })();
+        </script>
+    </body>
+</html>
