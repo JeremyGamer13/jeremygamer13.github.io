@@ -193,6 +193,7 @@
                     </ul>
                 </li>
                 <li>I like(d) making ROBLOX games</li>
+                <li>I like interacting with people with similar personality / traits</li>
                 <li>I like playing around with computers, stuff like installing new programs and seeing what they can do</li>
                 <li>
                     I like music
@@ -225,7 +226,7 @@
         </details>
         <br />
         <details>
-            <summary>About Me (behaviorally, talking about personality & such)</summary>
+            <summary>About Me (behaviorally, talking about personality &amp; such)</summary>
             <p>I figured that a slider section would be a fun way of showing these other stats:</p>
 
             <!-- sliders -->
@@ -303,7 +304,7 @@
                 <p>I Like to mess with things, but mostly within the constraints of what people have documented</p>
             </div>
             <div class="section-descriptions-slider" style="background:#287">
-                <h3 style="text-align:center"><b>Polite, hints at things &lt;-&gt; Blunt & direct speech</b></h3>
+                <h3 style="text-align:center"><b>Polite, hints at things &lt;-&gt; Blunt &amp; direct speech</b></h3>
                 <input style="width:100%" type="range" value="69" disabled>
                 <p>I will be honest most of the time unless its like actually really rude or inappropriate to do so</p>
             </div>
@@ -320,7 +321,7 @@
                 <input style="width:100%" type="range" value="50" disabled>
                 <p>
                     I honestly don't know what level i am on this, but i dont usually try most new tech.
-                    Most of it is pretty expensive and single-use, or treats you like garbage (excessive advertisements & subscriptions).
+                    Most of it is pretty expensive and single-use, or treats you like garbage (excessive advertisements &amp; subscriptions).
                     I at least dont hold onto 16 year old Windows versions like <i>some</i> people do
                 </p>
             </div>
@@ -343,6 +344,17 @@
                 <h3 style="text-align:center"><b>Lurker &lt;-&gt; Chatter</b></h3>
                 <input style="width:100%" type="range" value="47" disabled>
                 <p>I will lurk in some project chats and just look at what people say unless something pokes out for me to respond to it</p>
+            </div>
+            <div class="section-descriptions-slider" style="background:#612">
+                <h3 style="text-align:center"><b>Culture Assimilation &lt;-&gt; Cultural &amp; Traditional</b></h3>
+                <input style="width:100%" type="range" value="25" disabled>
+                <p>
+                    I really don't like saying that I don't connect with my culture, since I do.
+                    But it's never felt like a huge part of myself. It wouldn't be one of the first ten things
+                    that I would think of mentioning when someone asked about myself. It's also
+                    one of the reasons why I haven't mentioned anything specific about religion so far.
+                    I wouldn't want to lose my culture, but I don't have any push or need to do anything with it.
+                </p>
             </div>
             <div class="section-descriptions-slider" style="background:#902">
                 <h3 style="text-align:center"><b>I think im normal &lt;-&gt; I think im weird</b></h3>
