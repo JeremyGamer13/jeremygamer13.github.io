@@ -218,7 +218,7 @@
                     <ul>
                         <li>
                             My favorite game currently is
-                            <a href="https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/">Cult of the Lamb</a>
+                            <a href="https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/" target="_blank">Cult of the Lamb</a>
                             (ignore the religious imagery!)
                         </li>
                         <li>
@@ -241,16 +241,16 @@
                         </li>
                         <li>
                             Favorite "normal person" song (currently)?
-                            <a href="https://www.youtube.com/watch?v=4JkIs37a2JE">Jamiroquai - Virtual Insanity</a>
+                            <a href="https://www.youtube.com/watch?v=4JkIs37a2JE" target="_blank">Jamiroquai - Virtual Insanity</a>
                         </li>
                         <li>
                             Favorite Vocaloid song (currently)?
-                            <a href="https://www.youtube.com/watch?v=2ALF_3aUgJA">john - rabbit</a>
+                            <a href="https://www.youtube.com/watch?v=2ALF_3aUgJA" target="_blank">john - rabbit</a>
                             (no i don't speak japanese well at all sorry)
                         </li>
                         <li>
                             Favorite Nerdcore song (currently)?
-                            <a href="https://www.youtube.com/watch?v=k80LWbEkqRE">Chazington - NIGHTMARE NIGHTSHIFT</a>
+                            <a href="https://www.youtube.com/watch?v=k80LWbEkqRE" target="_blank">Chazington - NIGHTMARE NIGHTSHIFT</a>
                             (there's a ton of other people credited for this one on the youtube page)
                         </li>
                     </ul>
