@@ -197,45 +197,47 @@
             production stuff. Kind of a shame since i do actually like making real projects,
             but everything always ends up janky for whatever reason.
         </p>
-        <p>Oh my god hes using really big words</p>
-        <p>Also probably important thing to say about AI</p>
-        <SliderDisplay color="#700" header="Non-AI 🢀🢂 AI Tolerant" value="43">
-            <p>Let's get the big question <b>SCARY</b> out of the way.</p>
-            <p>
-                Yes, I am <b>tolerant</b> of Generative AI <b>to an extent</b>.
-                I have and continue to use certain Generative AI "assistants."
-            </p>
-            <p>However:</p>
-            <ul>
-                <li><b>I will NEVER intentionally use AI-generated imagery/music in a real piece of work.</b></li>
-                <li><b>I will NEVER intentionally support the use of AI-generated imagery in a real piece of work.</b></li>
-                <li><b>I will NEVER intentionally support the use of AI-generated videos. 🤢</b></li>
-                <li><b>
-                    I will NEVER allow an AI agent to genuinely "vibe-code" one of my projects that i release to the public.
-                    <br>
-                    (I mean "vibe-code" as in, i tell the AI to do everything, sometimes even run terminal commands,
-                    and i just glance at the final output and nothing else)
-                </b></li>
-                <li><b>I will ALWAYS inspect and tinker with AI-generated code to make sure it is safe and reliable (to my understanding).</b></li>
-                <li>
-                    I am slowly making my own tooling that will allow me <i>(and possibly others?)</i>
-                    to use local AI models easier, rather than rely on companies with massive data-centers
-                    running AI servers 24/7.
-                    <br>
-                    It's already possible to run AI locally with public tools, i just have some specific
-                    use-cases that I want to make my own tools for
-                </li>
-                <li>This website used very minimal amounts of AI-generated code (like some small generic functions)</li>
-            </ul>
-            <p>
-                Please be understanding here, I don't mean to say that <i>"the future will use AI for everything"</i>😒 or something.
-                I still and will always find <b>artists, artistic intent, and human-opinions very valuable</b>.
-                I don't think many creative jobs could possibly be replaced with AI without losing all of the soul behind it.
-            </p>
-        </SliderDisplay>
-        
         <details>
-            <summary>About my interests</summary>
+            <summary>Also probably important thing to say about generative AI</summary>
+            <SliderDisplay color="#700" header="Non-AI 🢀🢂 AI Tolerant" value="43">
+                <p>Let's get the big question <b>SCARY</b> out of the way.</p>
+                <p>
+                    Yes, I am <b>tolerant</b> of Generative AI <b>to an extent</b>.
+                    I have and continue to use certain Generative AI "assistants."
+                </p>
+                <p>However:</p>
+                <ul>
+                    <li><b>I will NEVER intentionally use AI-generated imagery/music in a real piece of work.</b></li>
+                    <li><b>I will NEVER intentionally support the use of AI-generated imagery in a real piece of work.</b></li>
+                    <li><b>I will NEVER intentionally support the use of AI-generated videos. 🤢</b></li>
+                    <li><b>
+                        I will NEVER allow an AI agent to genuinely "vibe-code" one of my projects that i release to the public.
+                        <br>
+                        (I mean "vibe-code" as in, i tell the AI to do everything, sometimes even run terminal commands,
+                        and i just glance at the final output and nothing else)
+                    </b></li>
+                    <li><b>I will ALWAYS inspect and tinker with AI-generated code to make sure it is safe and reliable (to my understanding).</b></li>
+                    <li>
+                        I am slowly making my own tooling that will allow me <i>(and possibly others?)</i>
+                        to use local AI models easier, rather than rely on companies with massive data-centers
+                        running AI servers 24/7.
+                        <br>
+                        It's already possible to run AI locally with public tools, i just have some specific
+                        use-cases that I want to make my own tools for
+                    </li>
+                    <li>This website used very minimal amounts of AI-generated code (like some small generic functions)</li>
+                </ul>
+                <p>
+                    Please be understanding here, I don't mean to say that <i>"the future will use AI for everything"</i>😒 or something.
+                    I still and will always find <b>artists, artistic intent, and human-opinions very valuable</b>.
+                    I don't think many creative jobs could possibly be replaced with AI without losing all of the soul behind it.
+                </p>
+            </SliderDisplay>
+        </details>
+        <p>Oh my god hes using really big words</p>
+
+        <details>
+            <summary data-big="true">About my interests</summary>
             <p>
                 Mmm i always hate this question because things are gonna get niche and unique really quickly
             </p>
@@ -288,7 +290,7 @@
         </details>
         <br />
         <details>
-            <summary>About Me (behaviorally, talking about personality &amp; such)</summary>
+            <summary data-big="true">About Me (behaviorally, talking about personality &amp; such)</summary>
             <p>I figured that a slider section would be a fun way of showing these other stats:</p>
 
             <!-- sliders -->
@@ -362,10 +364,10 @@
             </SliderDisplay>
             <p>If you want more sliders ask or something i dunno but dont make it weird</p>
         </details>
-
-        <h1 style="text-align:center;font-size: 3rem">Projects</h1>
-        <p>Todo</p>
     </div>
+
+    <h1 style="text-align:center;font-size: 3rem">Projects</h1>
+    <p>Todo</p>
 
     <br />
     <p>See my code for this site on <a href="https://github.com/JeremyGamer13/jeremygamer13">GitHub</a></p>
@@ -475,9 +477,11 @@
         margin-left: 10%;
     }
     summary {
-        font-size: 2rem;
         font-weight: bold;
 
         cursor: pointer;
+    }
+    summary[data-big="true"] {
+        font-size: 2rem;
     }
 </style>
