@@ -2,7 +2,7 @@
     import { page } from "$app/state";
 
     // Components
-    import NavigationBar from "$lib/NavigationBar/Component.svelte";
+    import NavigationBar from "$lib/components/NavigationBar/Component.svelte";
     
     import stateApplication from '$lib/state/app.svelte.js';
 

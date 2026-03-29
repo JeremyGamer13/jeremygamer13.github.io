@@ -3,7 +3,7 @@
     import { page } from "$app/state";
 
     // Components
-    import Icon from "$lib/Icon/Component.svelte";
+    import Icon from "$lib/components/Icon/Component.svelte";
 
     const errorCustomMessage = (status) => {
         switch (status) {

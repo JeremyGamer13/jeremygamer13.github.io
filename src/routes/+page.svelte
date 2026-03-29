@@ -2,8 +2,8 @@
     import { onMount } from "svelte";
 
     // Components
-    import Icon from "$lib/Icon/Component.svelte";
-    import SliderDisplay from "$lib/SliderDisplay.svelte";
+    import Icon from "$lib/components/Icon/Component.svelte";
+    import SliderDisplay from "$lib/components/SliderDisplay.svelte";
 
     // webamp display
     let webampDisplay = $state(false);

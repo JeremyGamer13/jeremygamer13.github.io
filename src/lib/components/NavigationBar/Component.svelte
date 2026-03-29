@@ -2,8 +2,8 @@
     import { onMount } from 'svelte';
 
     // Components
-    import Icon from "$lib/Icon/Component.svelte";
-    import NavigationButton from "$lib/NavigationBar/Button.svelte";
+    import Icon from "$lib/components/Icon/Component.svelte";
+    import NavigationButton from "$lib/components/NavigationBar/Button.svelte";
 
     import stateApplication from '$lib/state/app.svelte.js';
     
