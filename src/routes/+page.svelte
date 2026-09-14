@@ -1,7 +1,10 @@
 <script>
     import { onMount } from "svelte";
 
+    import { timeLocal, timeMountainTime } from "$lib/resources/time";
+
     // Components
+    import Card from "$lib/components/Card.svelte";
     import Icon from "$lib/components/Icon/Component.svelte";
     import SliderDisplay from "$lib/components/SliderDisplay.svelte";
 
@@ -9,38 +12,12 @@
     let webampDisplay = $state(false);
 
     // time related stuff
-    let timeCurrentlyLocal = $state("");
-    let timeCurrentlyMountainTime = $state("");
-    const timeMountainTime = () => {
-        const now = new Date();
-        const options = {
-            timeZone: 'America/Denver',
-            hour: '2-digit',
-            minute: '2-digit',
-            second: '2-digit',
-            hour12: true
-        };
-
-        return new Intl.DateTimeFormat('en-US', options).format(now);
-    };
-    const timeLocal = () => {
-        const now = new Date();
-        const options = {
-            hour: '2-digit',
-            minute: '2-digit',
-            second: '2-digit',
-            hour12: true
-        };
-
-        return new Intl.DateTimeFormat('en-US', options).format(now);
-    };
+    let timeCurrentlyLocal = $state(timeLocal());
+    let timeCurrentlyMountainTime = $state(timeMountainTime());
     const timeRefresh = () => {
         timeCurrentlyLocal = timeLocal();
         timeCurrentlyMountainTime = timeMountainTime();
     };
-    onMount(() => {
-        timeRefresh();
-    });
 </script>
 
 <main>
@@ -71,7 +48,31 @@
                     alt="Profile Picture of JeremyGamer13"
                     loading="lazy"
                 />
-                <h1>Welcome</h1>
+                <h1>JeremyGamer13</h1>
+            </div>
+            <p>
+                My name is <b>Jeremy</b>. I am a male <b>(he/him)</b>.
+                <br />
+                software, game, and web developer who knows JavaScript,
+                Lua, C#, and Python.
+            </p>
+            <div class="section-intro-content-socials">
+                {#snippet socialButton(name, href)}
+                    <a href={href} target="_blank" class="section-intro-content-socials-link">
+                        <button>
+                            <img
+                                src={`thirdparty/logos/${name.toLowerCase()}.svg`}
+                                alt={name}
+                                draggable="false"
+                            />
+                        </button>
+                    </a>
+                {/snippet}
+
+                {@render socialButton("YouTube", "https://youtube.com/@JeremyGamer13")}
+                {@render socialButton("GitHub", "https://github.com/JeremyGamer13")}
+                {@render socialButton("Discord", "https://discord.com/users/462098932571308033")}
+                {@render socialButton("ROBLOX", "https://www.roblox.com/users/92780775/profile")}
             </div>
 
             <p>
@@ -102,7 +103,6 @@
 
             <h1>About Me</h1>
             <p>
-                My name is <b>Jeremy</b>. I am a straight male <b>(he/him)</b>.
                 <br />
                 They welcome me as one of a "nerd" so i will take that role very proudly 🤓
                 (i like technology and have been obsessed with it since i was little)
@@ -418,12 +418,51 @@
         flex-direction: row;
         align-items: center;
 
-        font-size: 24px;
+        font-size: 32px;
     }
     .section-intro-content-pfp {
         height: 4em;
         border-radius: 2026px;
         margin-right: 8px;
+    }
+
+    .section-intro-content-socials {
+        width: 100%;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+    .section-intro-content-socials-link {
+        display: block;
+        width: 128px;
+        height: 128px;
+        padding: 16px;
+        margin: 0 16px;
+
+        border: 1px solid white;
+        border-radius: 8px;
+
+        cursor: pointer;
+    }
+    .section-intro-content-socials-link button {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border: 0;
+        margin: 0;
+        
+        background: transparent;
+        outline: unset;
+
+        cursor: inherit;
+    }
+    .section-intro-content-socials-link img {
+        width: 100%;
+        height: 100%;
+        
+        object-fit: contain;
     }
     
     .section-intro-music,

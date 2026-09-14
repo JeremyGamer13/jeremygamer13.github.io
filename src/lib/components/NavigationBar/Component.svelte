@@ -42,8 +42,8 @@
     <NavigationButton href="https://www.youtube.com/@JeremyGamer13" target="_blank">
         <span class="navigation-button-text">YouTube</span>
     </NavigationButton>
-    <NavigationButton href="https://www.roblox.com/users/92780775/profile" target="_blank">
-        <span class="navigation-button-text">ROBLOX</span>
+    <NavigationButton href="https://discord.com/users/462098932571308033" target="_blank">
+        <span class="navigation-button-text">Discord</span>
     </NavigationButton>
 </div>
 <!-- svelte-ignore a11y_no_static_element_interactions -->
@@ -87,6 +87,13 @@
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">YouTube</span>
+    </NavigationButton>
+    <NavigationButton
+        href="https://discord.com/users/462098932571308033"
+        target="_blank"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Discord</span>
     </NavigationButton>
     <NavigationButton
         href="https://www.roblox.com/users/92780775/profile"
