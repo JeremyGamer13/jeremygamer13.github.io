@@ -247,9 +247,10 @@
                     I like playing video games as leisure (have been playing less recently)
                     <ul>
                         <li>
-                            My favorite game currently is
+                            My favorite games currently are
                             <a href="https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/" target="_blank">Cult of the Lamb</a>
-                            (ignore the religious imagery!)
+                            and
+                            <a href="https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/" target="_blank">Zenless Zone Zero</a>
                         </li>
                         <li>
                             I generally enjoy multiplayer games that i can play with friends at any time, like ROBLOX and fortnite
@@ -285,7 +286,7 @@
                         </li>
                     </ul>
                 </li>
-                <li>I am starting to genuinely try out anime rather than just hear about it (currently watching My Hero Academia)</li>
+                <li>I am starting to genuinely try out anime rather than just hear about it (currently watching My Hero Academia, reading Re-Zero)</li>
             </ul>
         </details>
         <br />
