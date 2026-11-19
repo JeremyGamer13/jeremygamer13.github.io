@@ -1,7 +1,6 @@
 [
     {
         "location": "/",
-        "tdm-reservation": 1,
-        "tdm-policy": "/llms.txt"
+        "tdm-reservation": 1
     }
 ]
