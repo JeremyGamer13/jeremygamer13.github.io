@@ -5,33 +5,41 @@
     import Card from "$lib/components/Card.svelte";
     import Icon from "$lib/components/Icon/Component.svelte";
     import ClockJeremy from "$lib/components/ClockJeremy.svelte";
+    import Webamp from "$lib/components/Webamp/Component.svelte";
     import SliderDisplay from "$lib/components/SliderDisplay.svelte";
 
     import PersonalitySliders from "./PersonalitySliders.svelte";
 
     // webamp display
     let webampDisplay = $state(false);
+    let webampSong = $state("");
+    const webampToggle = () => {
+        const songs = [
+            "/cc-assets/audio/music/bringitdown.mp3",
+            "/cc-assets/audio/music/deaththeme.mp3",
+            "/cc-assets/audio/music/hardmode.mp3",
+            "/cc-assets/audio/music/hubroom.mp3",
+        ];
+
+        webampSong = songs[Math.floor(Math.random() * songs.length)];
+        webampDisplay = !webampDisplay;
+    };
 </script>
 
+<div class="section-background">
+    {#if webampDisplay}
+        <Webamp src={webampSong} />
+    {:else}
+        <img
+            class="section-background-image"
+            src="/cc-assets/images/background.png"
+            alt="Background"
+            loading="lazy"
+        />
+    {/if}
+</div>
 <main>
     <div class="section-intro">
-        {#if webampDisplay}
-            <iframe
-                title="Background"
-                tabindex="-1"
-                aria-disabled="true"
-                frameborder="0"
-                class="section-intro-background section-intro-background-webamp"
-                src={`/assets/html/webamp.html?t=${encodeURIComponent(`/cc-assets/audio/music/bringitdown.mp3`)}`}
-            ></iframe>
-        {:else}
-            <img
-                class="section-intro-background"
-                src="/cc-assets/images/background.png"
-                alt="Background"
-                loading="lazy"
-            />
-        {/if}
         <div class="section-intro-content">
             <!-- svelte-ignore a11y_img_redundant_alt -->
             <div class="section-intro-content-header">
@@ -41,12 +49,17 @@
                     alt="Profile Picture of JeremyGamer13"
                     loading="lazy"
                 />
-                <h1>JeremyGamer13</h1>
+                <h1 class="section-intro-content-username">JeremyGamer13</h1>
+                <button
+                    onclick={webampToggle}
+                    class="section-intro-content-music"
+                >
+                    <Icon>{!webampDisplay ? "music_note" : "music_off"}</Icon>
+                </button>
             </div>
             <p>
                 My name is <b>Jeremy</b>. I am a male <b>(he/him)</b>.
-                <br />
-                software, game, and web developer who knows JavaScript,
+                I'm a software, game, and web developer who knows JavaScript,
                 Lua, C#, and Python.
             </p>
             <div class="section-intro-content-socials">
@@ -71,33 +84,6 @@
                 {@render socialButton("Discord", "https://discord.com/users/462098932571308033")}
                 {@render socialButton("ROBLOX", "https://www.roblox.com/users/92780775/profile")}
             </div>
-
-            <p>
-                This is my evil website where i can put whatever i want
-                <span style="color:#f99">look at this red text</span>
-                actually, thats quite boring
-            </p>
-            <button
-                onclick={() => { webampDisplay = true; }}
-                class="section-intro-music"
-            >
-                Click me for some music and a cool visualizer in the background with maybe flashing colors
-            </button>
-            <p style="opacity:0.75;font-style: italic;margin-block-start: 4px;">
-                Visualizer powered by
-                <a href="https://webamp.org/" target="_blank">Webamp</a>
-                and
-                <a href="https://butterchurnviz.com/" target="_blank">Butterchurn</a>.
-                Visuals may induce epilepsy. Plays audio at 50% volume, mute the tab or reload
-                to stop the audio.
-            </p>
-            <p>
-                I actually had to recode this website because the old
-                one sucked and i didnt like editing the code anymore
-            </p>
-
-            <br />
-
             <h1>About Me</h1>
             <p>
                 <br />
@@ -289,6 +275,33 @@
 </main>
 
 <style>
+    .section-background {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        
+        pointer-events: none;
+        user-select: none;
+    }
+    .section-background-image {
+        width: 100%;
+        height: 100%;
+
+        filter: blur(24px);
+        object-fit: cover;
+    }
+    .section-background :global([data-webamp="true"]) {
+        width: 100%;
+        height: 100%;
+
+        filter: blur(8px) brightness(1.2);
+    }
+
+    main {
+        position: relative;
+    }
     .section-intro {
         position: relative;
         width: 100%;
@@ -299,25 +312,6 @@
 
         overflow: hidden;
     }
-    .section-intro-background {
-        position: absolute;
-        left: 0;
-        top: 0;
-        width: 100%;
-        height: 100%;
-
-        object-fit: cover;
-        filter: blur(24px);
-
-        z-index: 0;
-    }
-    .section-intro-background-webamp {
-        filter: brightness(1.2) blur(24px);
-
-        pointer-events: none;
-        user-select: none;
-    }
-
     .section-intro-content {
         width: 70%;
         padding: 48px 96px;
@@ -325,8 +319,6 @@
         border-right: 4px solid #444;
 
         background: #111111e5;
-
-        z-index: 1;
     }
     .section-intro-content-header {
         display: flex;
@@ -339,6 +331,33 @@
         height: 4em;
         border-radius: 2026px;
         margin-right: 8px;
+    }
+
+    .section-intro-content-username {
+        color: white;
+        background: linear-gradient(180deg, #ffe600, #ff6600);
+        background-size: 100% 300%;
+        background-clip: text;
+        -webkit-background-clip: text;
+        
+        animation-name: username-gradient;
+        animation-duration: 1s;
+        animation-timing-function: ease;
+        animation-iteration-count: infinite;
+
+        transition-duration: 0.125s;
+        transition-property: color;
+    }
+    .section-intro-content-username:hover {
+        color: transparent;
+    }
+    .section-intro-content-username:active {
+        color: white;
+    }
+    @keyframes username-gradient {
+        0% { background-position: 0% 0%; }
+        50% { background-position: 0% 50%; }
+        100% { background-position: 0% 0%; }
     }
 
     .section-intro-content-socials {
@@ -408,23 +427,25 @@
         object-fit: contain;
     }
     
-    .section-intro-music {
-        width: calc(100% - 2px);
-        padding: 8px 0;
+    .section-intro-content-music {
+        width: 3.5em;
+        height: 3.5em;
+        margin-left: 8px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
 
         color: black;
         background: #ffaa00;
         border: 1px solid rgba(0, 0, 0, 0.5);
         border-radius: 2026px;
-        margin-top: 8px;
         
         cursor: pointer;
     }
-    .section-intro-music:active {
+    .section-intro-content-music:active {
         filter: brightness(0.8);
-    }
-    .section-intro-music {
-        font-weight: bold;
     }
 
     .section-descriptions {
