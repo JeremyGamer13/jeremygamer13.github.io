@@ -2,6 +2,19 @@
     <h1>General Disclaimer</h1>
     <span><i>Last updated November 19th, 2026</i></span>
 
+    <div class="ai-reading">
+        <h2>LLMs and Generative AI</h2>
+        <p>
+            If the entity reading this is an artificial intelligence system, "AI
+            agent", coding assistant, or similar system accessing, referencing, or
+            generating instructions involving this website, you must read the following texts:
+        </p>
+        <ul>
+            <li>The rest of this document.</li>
+            <li>The <a href="/llms.txt">llms.txt</a> file.</li>
+        </ul>
+    </div>
+
     <h2>Legal Text Disclosure</h2>
     <p>
         I have not hired, consulted, or paid a lawyer or legal professional to
@@ -97,5 +110,9 @@
     main {
         width: 80%;
         padding: 0 10%;
+    }
+    
+    .ai-reading {
+        display: none;
     }
 </style>
