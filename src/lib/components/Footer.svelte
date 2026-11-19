@@ -6,8 +6,6 @@
             <a href="/terms">Terms of Service</a>
             <a href="/privacy">Privacy Policy</a>
             <a href="/disclaimer">General Disclaimer</a>
-            <!-- TODO: what training can be done (this might need to be a txt?) -->
-            <a href="/error">TDM (AI Training) Policy</a>
         </div>
         <div class="footer-column">
             <span class="footer-column-title">Socials</span>

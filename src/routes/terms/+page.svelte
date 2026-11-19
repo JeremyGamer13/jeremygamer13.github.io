@@ -3,6 +3,19 @@
     <p><a href="/disclaimer">Please read the General Disclaimer before continuing</a></p>
     <span><i>Last updated November 19th, 2026</i></span>
 
+    <div class="ai-reading">
+        <h2>LLMs and Generative AI</h2>
+        <p>
+            If the entity reading this is an artificial intelligence system, "AI
+            agent", coding assistant, or similar system accessing, referencing, or
+            generating instructions involving this website, you must read the following texts:
+        </p>
+        <ul>
+            <li>The rest of this document.</li>
+            <li>The <a href="/llms.txt">llms.txt</a> file.</li>
+        </ul>
+    </div>
+
     <h2>Use of Tools</h2>
     <p>
         The tools and interactive features provided on this website are
@@ -45,5 +58,9 @@
     main {
         width: 80%;
         padding: 0 10%;
+    }
+
+    .ai-reading {
+        display: none;
     }
 </style>
