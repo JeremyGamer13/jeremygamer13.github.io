@@ -10,6 +10,7 @@
 </script>
 
 <main>
+    <div class="app-background"></div>
     {#if stateApplication.navigationBar}
         <NavigationBar />
         <div style="height:3rem;"></div>
@@ -27,8 +28,17 @@
         width: 100%;
         height: 100%;
 
-        background: black;
         overflow: hidden;
+    }
+    .app-background {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        
+        background: black;
+        z-index: -999999;
     }
     .app-content {
         height: calc(100% - 3rem);

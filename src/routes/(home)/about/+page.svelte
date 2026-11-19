@@ -197,6 +197,7 @@
         width: 100%;
         height: 100%;
         
+        z-index: -1;
         pointer-events: none;
         user-select: none;
     }
@@ -229,13 +230,5 @@
     h1 {
         font-size: 3em;
         text-align: center;
-    }
-    summary {
-        font-weight: bold;
-
-        cursor: pointer;
-    }
-    summary[data-big="true"] {
-        font-size: 2rem;
     }
 </style>
