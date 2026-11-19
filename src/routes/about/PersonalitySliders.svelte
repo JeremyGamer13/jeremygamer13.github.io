@@ -36,13 +36,19 @@ value="100" styleSlider="width:105%">
 <SliderDisplay color="#287" header="Polite, hints at things 🢀🢂 Blunt & direct speech" value="69">
     <p>I will be honest most of the time unless its like actually really rude or inappropriate to do so</p>
 </SliderDisplay>
+<SliderDisplay color="#02a" header="Individual 🢀🢂 Collaboration" value="62">
+    <p>
+        Id say i like doing big projects with a lot of people, i just struggle with learning a brand new
+        way of working or working without a good plan
+    </p>
+</SliderDisplay>
 <SliderDisplay color="#934" header="Secretive 🢀🢂 Open" value="47">
     <p>
         I usually post a lot about what i do and who i am, but some things are too personal.
         I have been opening some more doors recently though (i take more real-life pictures) which is nice
     </p>
 </SliderDisplay>
-<SliderDisplay color="#415" header="Nostalgic 🢀🢂 Futuristic" value="50">
+<SliderDisplay color="#415" header="Older Tech 🢀🢂 Newer Tech" value="50">
     <p>
         I honestly don't know what level i am on this, but i dont usually try most new tech.
         Most of it is pretty expensive and single-use, or treats you like garbage (excessive advertisements &amp; subscriptions).
@@ -62,7 +68,7 @@ value="-683" styleSlider="width:107%;transform:translateX(-7%)">
 <SliderDisplay color="#255" header="Lurker 🢀🢂 Chatter" value="47">
     <p>I will lurk in some project chats and just look at what people say unless something pokes out for me to respond to it</p>
 </SliderDisplay>
-<SliderDisplay color="#612" header="Culture Assimilation 🢀🢂 Cultural & Traditional" value="25">
+<SliderDisplay color="#612" header="No Culture 🢀🢂 Cultural & Traditional" value="25">
     <p>
         I really don't like saying that I don't connect with my culture, since I do.
         But it's never felt like a huge part of myself. It wouldn't be one of the first ten things
