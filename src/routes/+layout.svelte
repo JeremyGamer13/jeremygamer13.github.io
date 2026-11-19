@@ -2,6 +2,7 @@
     import { page } from "$app/state";
 
     // Components
+    import Footer from "$lib/components/Footer.svelte";
     import NavigationBar from "$lib/components/NavigationBar/Component.svelte";
     
     import stateApplication from '$lib/state/app.svelte.js';
@@ -17,6 +18,9 @@
     {/if}
     <div class="app-content" data-margin={stateApplication.navigationBar}>
         {@render props.children?.()}
+        {#if stateApplication.footer}
+            <Footer />
+        {/if}
     </div>
 </main>
 

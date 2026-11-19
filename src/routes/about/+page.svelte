@@ -193,7 +193,6 @@
         <p>If you want more sliders ask or something i dunno but dont make it weird</p>
     </div>
 </main>
-<Footer />
 
 <style>
     .section-background {

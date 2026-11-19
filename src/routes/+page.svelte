@@ -97,7 +97,6 @@
 </div>
 <h1 style="text-align:center;font-size: 3rem">Projects</h1>
 <p>Todo</p>
-<Footer />
 
 <style>
     .section-background {
