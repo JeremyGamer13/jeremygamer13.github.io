@@ -1,9 +1,12 @@
 <script>
     import { onMount } from "svelte";
     import { page } from "$app/state";
+    import { beforeNavigate } from "$app/navigation";
 
     // Components
     import Icon from "$lib/components/Icon/Component.svelte";
+
+    import stateApplication from "$lib/state/app.svelte";
 
     const errorCustomMessage = (status) => {
         switch (status) {
@@ -21,6 +24,11 @@
                 return null;
         }
     };
+
+    stateApplication.footer = false;
+    beforeNavigate(() => {
+        stateApplication.footer = true;
+    });
 </script>
 
 <main>

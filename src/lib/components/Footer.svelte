@@ -3,11 +3,8 @@
         <div class="footer-column">
             <span class="footer-column-title">Informational</span>
             <a href="/credits">Credits</a>
-            <!-- TODO: ToS for the epilepsy stuff and any warnings by using the site or tools on it -->
             <a href="/terms">Terms of Service</a>
-            <!-- TODO: If i ever run apis on a domain, this exists -->
             <a href="/privacy">Privacy Policy</a>
-            <!-- TODO: Not-affiliated with any parodied brands etc -->
             <a href="/disclaimer">General Disclaimer</a>
             <!-- TODO: what training can be done (this might need to be a txt?) -->
             <a href="/error">TDM (AI Training) Policy</a>
