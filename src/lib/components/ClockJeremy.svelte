@@ -17,9 +17,13 @@
 </script>
 
 <div class="clock-time">
-    <span>It is {timeCurrentlyMountainTime} in Jeremy's time.</span>
+    <span>It's {timeCurrentlyMountainTime} on Jeremy's clock.</span>
     <span class="clock-time-clarification">
-        (your computer is saying that your local time is {timeCurrentlyLocal})
+        {#if timeCurrentlyLocal !== timeCurrentlyMountainTime}
+            (your computer says your local clock is {timeCurrentlyLocal})
+        {:else}
+            (you have the same timezone as me!)
+        {/if}
     </span>
 </div>
 
