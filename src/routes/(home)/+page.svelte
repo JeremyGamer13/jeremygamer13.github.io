@@ -3,6 +3,7 @@
 
     // Components
     import Card from "$lib/components/Card.svelte";
+    import Footer from "$lib/components/Footer.svelte";
     import Icon from "$lib/components/Icon/Component.svelte";
     import ClockJeremy from "$lib/components/ClockJeremy.svelte";
     import Webamp from "$lib/components/Webamp/Component.svelte";
@@ -35,73 +36,68 @@
         />
     {/if}
 </div>
-<main>
-    <div class="section-intro">
-        <div class="section-intro-content">
-            <!-- svelte-ignore a11y_img_redundant_alt -->
-            <div class="section-intro-content-header">
-                <img
-                    class="section-intro-content-pfp"
-                    src="/cc-assets/images/pfp.png"
-                    alt="Profile Picture of JeremyGamer13"
-                    loading="lazy"
-                />
-                <h1 class="section-intro-content-username">JeremyGamer13</h1>
-                <button
-                    onclick={webampToggle}
-                    class="section-intro-content-music"
-                >
-                    <Icon>{!webampDisplay ? "music_note" : "music_off"}</Icon>
-                </button>
-            </div>
-            <p>
-                My name is <b>Jeremy</b>. I am a male <b>(he/him)</b>.
-                I'm a software, game, and web developer who knows JavaScript,
-                Lua, C#, and Python.
-            </p>
-            <div class="section-intro-content-socials">
-                <!-- deco -->
-                <div class="section-intro-content-socials-decoration-start"></div>
-                <div class="section-intro-content-socials-decoration-end"></div>
-
-                <!-- socialButtons -->
-                <div class="section-intro-content-socials-buttons">
-                    {#snippet socialButton(name, href)}
-                        <a href={href} target="_blank" class="section-intro-content-socials-link">
-                            <button>
-                                <img
-                                    src={`thirdparty/logos/${name.toLowerCase()}.svg`}
-                                    alt={name}
-                                    draggable="false"
-                                />
-                            </button>
-                        </a>
-                    {/snippet}
-
-                    {@render socialButton("YouTube", "https://youtube.com/@JeremyGamer13")}
-                    {@render socialButton("GitHub", "https://github.com/JeremyGamer13")}
-                    {@render socialButton("Discord", "https://discord.com/users/462098932571308033")}
-                    {@render socialButton("ROBLOX", "https://www.roblox.com/users/92780775/profile")}
-                </div>
-            </div>
-            <p>
-                My <b>timezone</b> is <b>MST (MT / Mountain Time)</b>. This means
-                <i>my clock</i> and <i>your clock</i> may be <b>different from each other!</b>
-                To compare below:
-            </p>
-            <ClockJeremy />
-            <p style="text-align:center;">
-                <a href="/about"><b>Learn more about me</b></a>
-            </p>
+<div class="section-intro">
+    <div class="section-intro-content">
+        <!-- svelte-ignore a11y_img_redundant_alt -->
+        <div class="section-intro-content-header">
+            <img
+                class="section-intro-content-pfp"
+                src="/cc-assets/images/pfp.png"
+                alt="Profile Picture of JeremyGamer13"
+                loading="lazy"
+            />
+            <h1 class="section-intro-content-username">JeremyGamer13</h1>
+            <button
+                onclick={webampToggle}
+                class="section-intro-content-music"
+            >
+                <Icon>{!webampDisplay ? "music_note" : "music_off"}</Icon>
+            </button>
         </div>
+        <p>
+            My name is <b>Jeremy</b>. I am a male <b>(he/him)</b>.
+            I'm a software, game, and web developer who knows JavaScript,
+            Lua, C#, and Python.
+        </p>
+        <div class="section-intro-content-socials">
+            <!-- deco -->
+            <div class="section-intro-content-socials-decoration-start"></div>
+            <div class="section-intro-content-socials-decoration-end"></div>
+
+            <!-- socialButtons -->
+            <div class="section-intro-content-socials-buttons">
+                {#snippet socialButton(name, href)}
+                    <a href={href} target="_blank" class="section-intro-content-socials-link">
+                        <button>
+                            <img
+                                src={`thirdparty/logos/${name.toLowerCase()}.svg`}
+                                alt={name}
+                                draggable="false"
+                            />
+                        </button>
+                    </a>
+                {/snippet}
+
+                {@render socialButton("YouTube", "https://youtube.com/@JeremyGamer13")}
+                {@render socialButton("GitHub", "https://github.com/JeremyGamer13")}
+                {@render socialButton("Discord", "https://discord.com/users/462098932571308033")}
+                {@render socialButton("ROBLOX", "https://www.roblox.com/users/92780775/profile")}
+            </div>
+        </div>
+        <p>
+            My <b>timezone</b> is <b>MST (MT / Mountain Time)</b>. This means
+            <i>my clock</i> and <i>your clock</i> may be <b>different from each other!</b>
+            To compare below:
+        </p>
+        <ClockJeremy />
+        <p style="text-align:center;">
+            <a href="/about"><b>Learn more about me</b></a>
+        </p>
     </div>
-
-    <h1 style="text-align:center;font-size: 3rem">Projects</h1>
-    <p>Todo</p>
-
-    <br />
-    <p>See my code for this site on <a href="https://github.com/JeremyGamer13/jeremygamer13">GitHub</a></p>
-</main>
+</div>
+<h1 style="text-align:center;font-size: 3rem">Projects</h1>
+<p>Todo</p>
+<Footer />
 
 <style>
     .section-background {
@@ -111,7 +107,7 @@
         width: 100%;
         height: 100%;
         
-        z-index: -1;
+        z-index: -10;
         pointer-events: none;
         user-select: none;
     }
@@ -129,9 +125,6 @@
         filter: blur(8px) brightness(1.2);
     }
 
-    main {
-        position: relative;
-    }
     .section-intro {
         position: relative;
         width: 100%;

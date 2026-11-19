@@ -3,6 +3,7 @@
 
     // Components
     import Card from "$lib/components/Card.svelte";
+    import Footer from "$lib/components/Footer.svelte";
     import Icon from "$lib/components/Icon/Component.svelte";
     import SliderDisplay from "$lib/components/SliderDisplay.svelte";
 
@@ -34,6 +35,10 @@
             <br />
             I actually had to recode this website because the old
             one sucked and i didnt like editing the code anymore
+        </p>
+        <p>
+            Look at the art i did for my channel banner though isnt it cool
+            <a href="/cc-assets/images/background.png" target="_blank">here get a coloser look</a>
         </p>
 
         <h1>Languages</h1>
@@ -188,6 +193,7 @@
         <p>If you want more sliders ask or something i dunno but dont make it weird</p>
     </div>
 </main>
+<Footer />
 
 <style>
     .section-background {
@@ -197,7 +203,7 @@
         width: 100%;
         height: 100%;
         
-        z-index: -1;
+        z-index: -10;
         pointer-events: none;
         user-select: none;
     }
