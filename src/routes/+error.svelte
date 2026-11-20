@@ -24,11 +24,6 @@
                 return null;
         }
     };
-
-    stateApplication.footer = false;
-    beforeNavigate(() => {
-        stateApplication.footer = true;
-    });
 </script>
 
 <main>

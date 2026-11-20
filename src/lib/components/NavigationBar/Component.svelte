@@ -53,6 +53,7 @@
     data-visible={navigationMenuOpen}
     onclick={closeNavigationMenu}
 ></div>
+<!-- TODO: These elements shiuldnt be tabbable when not visible -->
 <div class="navigation-menu" data-visible={navigationMenuOpen}>
     <!-- Pages -->
     <p class="navigation-menu-title">Pages</p>

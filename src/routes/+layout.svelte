@@ -8,17 +8,29 @@
     import stateApplication from '$lib/state/app.svelte.js';
 
     let props = $props();
+
+    let navigationBar = $state(true);
+    let footer = $state(true);
+    const rerenderElements = () => {
+        navigationBar = true;
+        footer = true;
+        if (page.error) {
+            footer = false;
+        }
+    };
+    rerenderElements();
+    $effect(() => rerenderElements());
 </script>
 
 <main>
     <div class="app-background"></div>
-    {#if stateApplication.navigationBar}
+    {#if navigationBar}
         <NavigationBar />
         <div style="height:3rem;"></div>
     {/if}
-    <div class="app-content" data-margin={stateApplication.navigationBar}>
+    <div class="app-content" data-margin={navigationBar}>
         {@render props.children?.()}
-        {#if stateApplication.footer}
+        {#if footer}
             <Footer />
         {/if}
     </div>
