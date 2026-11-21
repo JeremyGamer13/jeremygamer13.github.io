@@ -6,6 +6,7 @@
 </script>
 
 <div class="section-allowed">
+    <h1>Can I do, use, create, remix...</h1>
     <Card color="rgb(0, 80, 0)">
         <h1>
             <img
