@@ -3,17 +3,31 @@
     
     /**
      * @typedef {Object} Properties
-     * @property {string?} href A link to redirect to when the button is clicked
+     * @property {string?} href A link to redirect to when the card is clicked
      * @property {string?} target Anchor target (for href)
-     * @property {string?} color CSS color for the button
+     * @property {string?} color CSS color for the card
+     * @property {string?} style
      */
     /** @type {Properties} */
     const props = $props();
+    let color = $derived(props.color || "rgb(0, 100, 0)");
+    
+    let borderColor = $state(`rgba(0, 195, 255, 0.35)`);
+    const updated = () => {
+        const resolved = cssColor.resolve(color);
+        const hsl = cssColor.convert.colorToHsl(resolved, {
+            alpha: false,
+        });
+        
+        borderColor = `hsl(${hsl[0]}, ${hsl[1]}%, ${hsl[2] + 50}%)`;
+    };
+    updated();
+    $effect(updated);
 </script>
 
 {#snippet card()}
-    <div class="card">
-        g87o
+    <div class="card" style={`background-color: ${color};border-color: ${borderColor};${props.style || ""}`}>
+        {@render props.children?.()}
     </div>
 {/snippet}
 {#if props.href}
@@ -28,8 +42,8 @@
     .card {
         padding: 8px 16px;
         
-        background: darkgreen;
+        background: rgb(0, 100, 0);
         border-radius: 8px;
-        border: 1px solid lightgreen;
+        border: 1px solid hsl(120, 73%, 75%);
     }
 </style>

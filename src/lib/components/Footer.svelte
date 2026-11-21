@@ -51,7 +51,7 @@
         © 2026 JeremyGamer13 — 
         <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/LICENSE">Repository LICENSE</a>;
         All <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/tree/main/static/cc-assets">CC (Creative Commons) assets</a>
-        are under the <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/static/cc-assets/LICENSE">Creative Commons CC BY-NC 4.0 license</a>.
+        are under the <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/static/cc-assets/LICENSE">Creative Commons CC BY-NC-SA 4.0 license</a>.
     </p>
 </div>
 
