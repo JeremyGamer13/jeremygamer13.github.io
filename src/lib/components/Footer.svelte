@@ -6,13 +6,6 @@
 <div class="footer">
     <div class="footer-row">
         <div class="footer-column">
-            <span class="footer-column-title">Informational</span>
-            <a href="/credits">Credits</a>
-            <a href="/terms">Terms of Service</a>
-            <a href="/privacy">Privacy Policy</a>
-            <a href="/disclaimer">General Disclaimer</a>
-        </div>
-        <div class="footer-column">
             <span class="footer-column-title">Socials</span>
             <a target="_blank" href="https://www.youtube.com/@JeremyGamer13">YouTube</a>
             <a target="_blank" href="https://github.com/JeremyGamer13">GitHub</a>
@@ -26,6 +19,13 @@
             <a href="/caniuse">Can I Use</a>
             <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/static/cc-assets/LICENSE">CC Assets</a>
             <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/LICENSE">Repository LICENSE</a>
+        </div>
+        <div class="footer-column">
+            <span class="footer-column-title">Informational</span>
+            <a href="/credits">Credits</a>
+            <a href="/terms">Terms of Service</a>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/disclaimer">General Disclaimer</a>
         </div>
     </div>
     <!-- TODO: 0Greatness Webring -->
