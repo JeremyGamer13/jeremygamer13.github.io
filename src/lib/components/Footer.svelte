@@ -15,7 +15,6 @@
         </div>
         <div class="footer-column">
             <span class="footer-column-title">Licensing</span>
-            <!-- TODO: outlining what people can use from my work and how -->
             <a href="/caniuse">Can I Use</a>
             <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/static/cc-assets/LICENSE">CC Assets</a>
             <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/LICENSE">Repository LICENSE</a>

@@ -1,0 +1,13 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128"
+    height="128" viewBox="0,0,128,128">
+    <g transform="translate(-176,-116)">
+        <g fill="#cccccc" stroke="none" stroke-miterlimit="10">
+            <path d="M176,244v-128h128v128z" />
+            <text transform="translate(211.59375,218.4)"
+                font-size="128" xml:space="preserve" fill="#000000" font-family="&quot;Times New Roman&quot;"
+                font-weight="400" text-anchor="start">
+                <tspan x="0" dy="0">?</tspan>
+            </text>
+        </g>
+    </g>
+</svg><!--rotationCenter:64:64-->

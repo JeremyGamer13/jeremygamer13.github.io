@@ -39,6 +39,11 @@
 {/if}
 
 <style>
+    a {
+        text-decoration: inherit;
+        color: inherit;
+    }
+    
     .card {
         padding: 8px 16px;
         

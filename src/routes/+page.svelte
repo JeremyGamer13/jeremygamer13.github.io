@@ -91,7 +91,11 @@
         </p>
         <ClockJeremy />
         <p style="text-align:center;">
+            <a href="/caniuse"><b>Can I Use</b></a>
+            ・
             <a href="/about"><b>Learn more about me</b></a>
+            ・
+            <a href="/walloffame"><b>Wall of Fame</b></a>
         </p>
     </div>
 </div>
