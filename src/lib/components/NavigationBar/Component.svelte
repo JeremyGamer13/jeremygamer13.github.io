@@ -111,39 +111,10 @@
         <span class="navigation-button-text">ROBLOX</span>
     </NavigationButton>
     <NavigationButton
-        href="https://twitter.com/JeremyTweets13"
-        target="_blank"
+        href="/socials"
         data-navigationmenu-button={true}
     >
-        <span class="navigation-button-text">Twitter / X</span>
-    </NavigationButton>
-    <NavigationButton
-        href="https://bsky.app/profile/jeremygamer13.bsky.social"
-        target="_blank"
-        data-navigationmenu-button={true}
-    >
-        <span class="navigation-button-text">Bluesky</span>
-    </NavigationButton>
-    <NavigationButton
-        href="https://scratch.mit.edu/users/JeremyGamer13/"
-        target="_blank"
-        data-navigationmenu-button={true}
-    >
-        <span class="navigation-button-text">Scratch</span>
-    </NavigationButton>
-    <NavigationButton
-        href="https://penguinmod.com/profile?user=JeremyGamer13"
-        target="_blank"
-        data-navigationmenu-button={true}
-    >
-        <span class="navigation-button-text">PenguinMod Profile</span>
-    </NavigationButton>
-    <NavigationButton
-        href="https://jeremygamer13.newgrounds.com/"
-        target="_blank"
-        data-navigationmenu-button={true}
-    >
-        <span class="navigation-button-text">Newgrounds</span>
+        <span class="navigation-button-text">(more...)</span>
     </NavigationButton>
 </div>
 
