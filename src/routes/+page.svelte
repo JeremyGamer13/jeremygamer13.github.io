@@ -131,7 +131,7 @@
                 {@render socialButton("YouTube", "https://youtube.com/@JeremyGamer13")}
                 {@render socialButton("GitHub", "https://github.com/JeremyGamer13")}
                 {@render socialButton("Discord", "https://discord.com/users/462098932571308033")}
-                {@render socialButton("ROBLOX", "https://www.roblox.com/users/92780775/profile")}
+                {@render socialButton("Roblox", "https://www.roblox.com/users/92780775/profile")}
             </div>
         </div>
         <p>

@@ -29,7 +29,7 @@
             <a target="_blank" href="https://www.youtube.com/@JeremyGamer13">YouTube</a>
             <a target="_blank" href="https://github.com/JeremyGamer13">GitHub</a>
             <a target="_blank" href="https://discord.com/users/462098932571308033">Discord</a>
-            <a target="_blank" href="https://www.roblox.com/users/92780775/profile">ROBLOX</a>
+            <a target="_blank" href="https://www.roblox.com/users/92780775/profile">Roblox</a>
             <a href="/socials">(more...)</a>
         </div>
         <div class="footer-column">

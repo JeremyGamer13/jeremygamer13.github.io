@@ -151,11 +151,11 @@
                         <a href="https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/" target="_blank">Zenless Zone Zero</a>
                     </li>
                     <li>
-                        I generally enjoy multiplayer games that i can play with friends at any time, like ROBLOX and Fortnite
+                        I generally enjoy multiplayer games that i can play with friends at any time, like Roblox and Fortnite
                     </li>
                 </ul>
             </li>
-            <li>I like(d) making ROBLOX games</li>
+            <li>I like(d) making Roblox games</li>
             <li>I like interacting with people with similar personality / traits</li>
             <li>I like playing around with computers, stuff like installing new programs and seeing what they can do</li>
             <li>

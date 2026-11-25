@@ -108,7 +108,7 @@
         target="_blank"
         data-navigationmenu-button={true}
     >
-        <span class="navigation-button-text">ROBLOX</span>
+        <span class="navigation-button-text">Roblox</span>
     </NavigationButton>
     <NavigationButton
         href="/socials"
