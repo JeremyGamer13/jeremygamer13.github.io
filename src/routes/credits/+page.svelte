@@ -58,6 +58,10 @@
             and
             <a href="https://butterchurnviz.com/" target="_blank">Butterchurn</a>.
         </p>
+        <p>
+            Walk-cycle animations are heavily based on BFDI walk-cycle animations
+            by <a href="https://www.youtube.com/@BFDI" target="_blank">jacknjellify</a>.
+        </p>
         <p>Individual project credits can be seen on their respective listings.</p>
         <br />
         <p>

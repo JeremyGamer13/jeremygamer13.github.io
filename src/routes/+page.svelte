@@ -68,6 +68,22 @@
         stateLegacy.enabled = true;
         stateLegacy.navigationBar = true;
     };
+
+    // running jeremy
+    /** @type {HTMLButtonElement} */
+    let jeremyButton = null;
+    let jeremyRunning = $state(true);
+    let jeremyPosition = $state(false);
+    const jeremyTrip = () => {
+        if (!jeremyRunning) return;
+        jeremyRunning = false;
+
+        // get the position we are at in the animation & make it scale too width
+        const rect = jeremyButton.getBoundingClientRect();
+        const pageWidth = document.documentElement.clientWidth;
+        jeremyButton.style.left = `${(rect.left / pageWidth) * 100}%`;
+        jeremyPosition = true;
+    };
 </script>
 
 <!-- background -->
@@ -309,12 +325,29 @@
     </div>
 </div>
 <div class="section-running">
-    <button tabindex="-1">
-        <Lottie
-            src="/assets/images/lottie/jeremy-run.json"
-            autoplay
-            speed={8}
-        />
+    <button
+        tabindex="-1"
+        onclick={jeremyTrip}
+        data-running={!jeremyPosition}
+        bind:this={jeremyButton}
+    >
+        {#if jeremyRunning}
+            <Lottie
+                src="/assets/images/lottie/jeremy-run.json"
+                autoplay
+                speed={4}
+            />
+            <Lottie
+                data-preloader="true"
+                src="/assets/images/lottie/jeremy-trip.json"
+            />
+        {:else}
+            <Lottie
+                src="/assets/images/lottie/jeremy-trip.json"
+                autoplay
+                loop={false}
+            />
+        {/if}
     </button>
 </div>
 <div style="height: 20px"></div>
@@ -673,15 +706,24 @@
         border: 0;
 
         background: transparent;
-        animation-name: button-walking;
-        animation-duration: 2s;
-        animation-timing-function: linear;
-        animation-iteration-count: infinite;
 
         cursor: pointer;
     }
+    .section-running button[data-running="true"] {
+        animation-name: button-walking;
+        animation-duration: 4s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+    }
     .section-running button :global([data-lottie="true"]) {
         transform: translateY(5%);
+    }
+    .section-running button :global([data-lottie="true"][data-preloader="true"]) {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+
+        opacity: 0;
     }
     @keyframes button-walking {
         0% {
