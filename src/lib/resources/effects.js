@@ -18,6 +18,7 @@ class EffectHandler {
     static initialize() {
         if (this.initialized)
             return;
+        console.log("EffectHandler triggered!");
         requireFullReload();
         this.reset();
 
