@@ -1,3 +1,4 @@
+// DISCLOSURE: AI gneerated utils
 export const timeMountainTime = () => {
     const now = new Date();
     const options = {

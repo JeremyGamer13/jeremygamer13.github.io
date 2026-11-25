@@ -29,7 +29,7 @@
     <UserPill
         name="Cheese Squad"
         color="#383200"
-        src="/thirdparty/users/OS_CheeseSquad.jpg"
+        src="/thirdparty/images/users/OS_CheeseSquad.jpg"
         href="https://www.youtube.com/@OS_CheeseSquad"
         note="Top 5 People Who Should Be KILLED"
     />
@@ -37,40 +37,40 @@
     <UserPill
         name="X."
         color="#224f27"
-        src="/assets/svg/broken.svg"
+        src="/assets/images/broken.svg"
         note="10,000 elo demon"
     />
     <UserPill
         name="n0_wT0"
         color="#4a4721"
-        src="/thirdparty/users/n0_wT0.jpg"
+        src="/thirdparty/images/users/n0_wT0.jpg"
         href="https://www.youtube.com/@n0_wT0"
         note="worlds biggest geek"
     />
     <UserPill
         name="luvminks"
         color="#253436"
-        src="/thirdparty/users/luvminks.jpg"
+        src="/thirdparty/images/users/luvminks.jpg"
         href="https://www.youtube.com/@luvminks"
         note="akitokisser123"
     />
     <UserPill
         name="W1nnp0p"
         color="#4b224f"
-        src="/thirdparty/users/W1nnp0p.jpg"
+        src="/thirdparty/images/users/W1nnp0p.jpg"
         href="https://www.youtube.com/@W1nnp0p"
         note="Continnue to grow its really cool actually"
     />
     <UserPill
         name="K."
         color="#1b343b"
-        src="/assets/svg/broken.svg"
+        src="/assets/images/broken.svg"
         note="2fort is the only map ever"
     />
     <UserPill
         name="F."
         color="#42341c"
-        src="/assets/svg/broken.svg"
+        src="/assets/images/broken.svg"
         note="Opsec level: 0"
     />
     <p class="credits-delimiter">The list of Notable people</p>
@@ -129,7 +129,7 @@
             <UserPill
                 name=""
                 color="#000"
-                src="/assets/svg/black.svg"
+                src="/assets/images/black.svg"
                 href="/people"
                 target="_self"
                 note=""

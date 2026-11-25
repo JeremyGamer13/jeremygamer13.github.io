@@ -1,11 +1,16 @@
 <script>
     import { page } from "$app/state";
+    import { beforeNavigate } from '$app/navigation';
 
     // Components
     import Footer from "$lib/components/Footer.svelte";
     import NavigationBar from "$lib/components/NavigationBar/Component.svelte";
+    import NavigationBarLegacy from "$lib/components/NavigationBar/Legacy.svelte";
+    
+    import { consumeFullReload } from '$lib/resources/navigation-reload.js';
     
     import stateApplication from '$lib/state/app.svelte.js';
+    import stateLegacy from '$lib/state/legacy.svelte.js';
 
     let props = $props();
 
@@ -20,15 +25,27 @@
     };
     rerenderElements();
     $effect(() => rerenderElements());
+    
+    // DISCLOSURE: ai generate
+    beforeNavigate((navigation) => {
+        if (consumeFullReload()) {
+            window.location.href = navigation.to.url.href;
+        }
+    });
 </script>
 
-<main>
+<main data-legacy={stateLegacy.enabled}>
     <div class="app-background"></div>
     {#if navigationBar}
-        <NavigationBar />
-        <div style="height:3rem;"></div>
+        {#if !stateLegacy.navigationBar}
+            <NavigationBar />
+            <div style="height:3rem;"></div>
+        {:else}
+            <NavigationBarLegacy />
+            <div style="height:64px;"></div>
+        {/if}
     {/if}
-    <div class="app-content" data-margin={navigationBar}>
+    <div class="app-content" data-margin={navigationBar} data-margin-legacy={navigationBar && stateLegacy.navigationBar}>
         {@render props.children?.()}
         {#if footer}
             <Footer />
@@ -56,9 +73,16 @@
         background: black;
         z-index: -999999;
     }
+    main[data-legacy="true"] .app-background {
+        background: rgb(20, 20, 20);
+    }
+
     .app-content {
         height: calc(100% - 3rem);
         overflow: auto;
+    }
+    .app-content[data-margin-legacy="true"] {
+        height: calc(100% - 64px);
     }
     .app-content[data-margin="false"] {
         height: calc(100%);

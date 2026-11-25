@@ -1,6 +1,25 @@
 <script>
+    import { page } from "$app/state";
+
     import Webring from "$lib/components/Webring.svelte";
     import Icon from "$lib/components/Icon/Component.svelte";
+
+    let webringsAppropriate = $state(true);
+    let secretsAppropriate = $state(true);
+    const rerenderElements = () => {
+        webringsAppropriate = true;
+        secretsAppropriate = true;
+        if (
+            page.url.pathname === "/terms"
+            || page.url.pathname === "/privacy"
+            || page.url.pathname === "/disclaimer"
+        ) {
+            webringsAppropriate = false;
+            secretsAppropriate = false;
+        }
+    };
+    rerenderElements();
+    $effect(() => rerenderElements());
 </script>
 
 <div class="footer">
@@ -27,23 +46,25 @@
             <a href="/disclaimer">General Disclaimer</a>
         </div>
     </div>
-    <!-- TODO: 0Greatness Webring -->
-    <!-- <div class="footer-row">
-        <Webring
-            hrefPrevious="https://steve0greatness.github.io/webring/sites/:slug:/prev.xhtml"
-            hrefNext="https://steve0greatness.github.io/webring/sites/:slug:/next.xhtml"
-            filter="hue-rotate(180deg) brightness(1.7)"
-        >
-            <a target="_blank" href="https://steve0greatness.github.io/webring">
-                <img
-                    src="https://steve0greatness.github.io/webring/logo2-light-500.webp"
-                    draggable="false"
-                    title="0Greatness Webring"
-                    alt="0Greatness Webring"
-                />
-            </a>
-        </Webring>
-    </div> -->
+    {#if webringsAppropriate}
+        <!-- TODO: 0Greatness Webring -->
+        <!-- <div class="footer-row">
+            <Webring
+                hrefPrevious="https://steve0greatness.github.io/webring/sites/:slug:/prev.xhtml"
+                hrefNext="https://steve0greatness.github.io/webring/sites/:slug:/next.xhtml"
+                filter="hue-rotate(180deg) brightness(1.7)"
+            >
+                <a target="_blank" href="https://steve0greatness.github.io/webring">
+                    <img
+                        src="https://steve0greatness.github.io/webring/logo2-light-500.webp"
+                        draggable="false"
+                        title="0Greatness Webring"
+                        alt="0Greatness Webring"
+                    />
+                </a>
+            </Webring>
+        </div> -->
+    {/if}
     <p><a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13">
         See the source code for <b>jeremygamer13.github.io</b>
     </a></p>
@@ -74,6 +95,10 @@
 
         pointer-events: none;
         user-select: none;
+    }
+    :global(main[data-legacy="true"]) .footer,
+    :global(main[data-legacy="true"]) .footer::before {
+        background: transparent;
     }
 
     .footer-row {

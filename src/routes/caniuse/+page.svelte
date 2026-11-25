@@ -10,7 +10,7 @@
     <Card color="rgb(0, 80, 0)">
         <h1>
             <img
-                src="/assets/svg/check.svg"
+                src="/assets/images/icons/check.svg"
                 alt="✓"
                 title="Allowed"
                 height="64"
@@ -77,7 +77,7 @@
     <Card color="rgb(80, 0, 0)">
         <h1>
             <img
-                src="/assets/svg/cross.svg"
+                src="/assets/images/icons/cross.svg"
                 alt="X"
                 title="Disallowed"
                 height="64"

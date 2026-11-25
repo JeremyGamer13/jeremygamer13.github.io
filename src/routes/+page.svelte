@@ -10,6 +10,11 @@
     import ClockJeremy from "$lib/components/ClockJeremy.svelte";
     import Webamp from "$lib/components/Webamp/Component.svelte";
 
+    import EffectHandler from "$lib/resources/effects.js";
+    import { requireFullReload } from '$lib/resources/navigation-reload.js';
+    
+    import stateLegacy from '$lib/state/legacy.svelte.js';
+
     // webamp display
     let webampDisplay = $state(false);
     let webampSong = $state("");
@@ -34,13 +39,33 @@
             case "active":
                 showingText = "Active Projects";
                 break;
+            case "artifacts":
+                showingText = "Artifacts";
+                break;
             case "dead":
                 showingText = "Dead/Complete Projects";
                 break;
+            case "graveyard":
+                showingText = "Graveyard";
+                break;
             default:
-                showingText = "All Projects";
+                showingText = "All Creations";
                 break;
         }
+    };
+
+    // fun buttons
+    let funLegacyApplied = $state(false);
+    const funBloomApply = () => {
+        EffectHandler.pulsate();
+        EffectHandler.bloomStdDeviation += 4;
+        EffectHandler.bloomAdditive += 0.5;
+    };
+    const funLegacyApply = () => {
+        requireFullReload();
+        funLegacyApplied = true;
+        stateLegacy.enabled = true;
+        stateLegacy.navigationBar = true;
     };
 </script>
 
@@ -48,7 +73,7 @@
 <div class="section-background">
     {#if webampDisplay}
         <Webamp src={webampSong} />
-    {:else}
+    {:else if !funLegacyApplied}
         <img
             class="section-background-image"
             src="/cc-assets/images/background.png"
@@ -59,6 +84,9 @@
 </div>
 <!-- intro segment -->
 <div class="section-intro">
+    {#if funLegacyApplied}
+        <h1 style="font-size:400%;margin-top:64px;">Welcome</h1>
+    {/if}
     <div class="section-intro-content">
         <!-- svelte-ignore a11y_img_redundant_alt -->
         <div class="section-intro-content-header">
@@ -92,7 +120,7 @@
                     <a href={href} target="_blank" class="section-intro-content-socials-link">
                         <button>
                             <img
-                                src={`thirdparty/logos/${name.toLowerCase()}.svg`}
+                                src={`thirdparty/images/logos/${name.toLowerCase()}.svg`}
                                 alt={name}
                                 draggable="false"
                             />
@@ -113,11 +141,16 @@
         </p>
         <ClockJeremy />
         <p style="text-align:center;">
+            <button class="section-intro-content-modifier" onclick={funBloomApply}>✨</button>
+            <button class="section-intro-content-modifier" onclick={funLegacyApply}>🏛️</button>
+            ・
             <a href="/caniuse"><b>Can I Use</b></a>
             ・
             <a href="/about"><b>Learn more about me</b></a>
             ・
             <a href="/walloffame"><b>Wall of Fame</b></a>
+            ・
+            <a href="/socials"><b>More Socials</b></a>
         </p>
     </div>
 </div>
@@ -133,8 +166,14 @@
         <button onclick={() => showingSwitch("active")} style="background: #5cd12a;">
             Active Projects
         </button>
+        <button onclick={() => showingSwitch("artifacts")} style="background: dodgerblue;">
+            Artifacts
+        </button>
         <button onclick={() => showingSwitch("dead")} style="background: #ba3a1a;">
             Dead/Complete Projects
+        </button>
+        <button onclick={() => showingSwitch("graveyard")} style="background: #888888;">
+            Graveyard
         </button>
     </div>
     <div class="section-projects-content">
@@ -153,7 +192,7 @@
             </Project>
             <Project
                 title="PenguinMod"
-                thumbnail="/thirdparty/images/penguinmod.png"
+                thumbnail="/thirdparty/images/projects/thumbnails/penguinmod.png"
                 icon="https://penguinmod.com/favicon.svg"
                 href="https://penguinmod.com/"
                 target="_blank"
@@ -174,12 +213,38 @@
                     A game of battling constant enemies and defeating bosses as the game gets harder and harder.
                 </p>
             </Project>
+            <Project
+                title="A-90"
+                thumbnail="/thirdparty/images/projects/thumbnails/a90.png"
+                icon="/thirdparty/images/projects/icons/a90.png"
+                href="https://github.com/JeremyGamer13/A90/releases"
+                target="_blank"
+                color="#851010"
+            >
+                <p>
+                    Based around A-90 from Roblox DOORS, this unofficial program brings his behavior to Windows
+                    and attacks you as you use your computer.
+                </p>
+            </Project>
+        {/if}
+        {#if showingToggle === "all" || showingToggle === "artifacts"}
+            <Project
+                title="goober drawing"
+                thumbnail="/assets/images/projects/thumbnails/gooberdrawing.png"
+                href="https://goober-drawing.vercel.app/"
+                target="_blank"
+                color="#003d54"
+            >
+                <p>
+                    drawing!!!!!!! in html
+                </p>
+            </Project>
         {/if}
         {#if showingToggle === "all" || showingToggle === "dead"}
             <Project
                 title="Baller Battle"
-                thumbnail="/cc-assets/images/projects/thumbnails/baller-battle.webp"
-                icon="/cc-assets/images/projects/icons/megashowdown.png"
+                thumbnail="/cc-assets/images/projects/thumbnails/ballerbattle.webp"
+                icon="/assets/images/projects/icons/ballerbattle.png"
                 href="https://www.roblox.com/games/11330719361/Baller-Battle"
                 target="_blank"
                 color="#851010"
@@ -188,6 +253,18 @@
                     Inspired by the "Roblox Baller" meme in October 2022, Baller Battle
                     was an experimental "trend-chasing" game made to play with multiplayer
                     features on Roblox.
+                </p>
+            </Project>
+            <Project
+                title="E.G.M."
+                thumbnail="/thirdparty/images/projects/thumbnails/epicgamerminigames.webp"
+                href="https://www.roblox.com/games/8919365057/Epic-Gamer-Minigames"
+                target="_blank"
+                color="#491E00"
+            >
+                <p>
+                    Inspired by "Epic Minigames" on Roblox, Epic Gamer Minigames was my own
+                    fun minigame set to play with friends.
                 </p>
             </Project>
             <Project
@@ -200,6 +277,31 @@
                 <p>
                     Mega Showdown was an animated web-series inspired by BFDI, and had marshmellow characters
                     compete for Orlomination, an island with an actual place to live.
+                </p>
+            </Project>
+        {/if}
+        {#if showingToggle === "all" || showingToggle === "graveyard"}
+            <Project
+                title="SKRINKLE DINKLES"
+                thumbnail="/assets/images/projects/thumbnails/skrinkledinkles.png"
+                href="https://skrinkle-dinkles.vercel.app/"
+                target="_blank"
+                color="#404069"
+            >
+                <p>
+                    Just existed for a Project Sekai tool
+                </p>
+            </Project>
+            <Project
+                title="SnailTool"
+                thumbnail="/thirdparty/images/projects/thumbnails/snailtool.png"
+                icon="/assets/images/projects/icons/snailtool.png"
+                href="https://github.com/JeremyGamer13/SnailTool-Executable"
+                target="_blank"
+                color="rgb(36,0,36)"
+            >
+                <p>
+                    Was an unofficial program to quickly edit and convert content for the game "Will You Snail?"
                 </p>
             </Project>
         {/if}
@@ -264,6 +366,13 @@
         border-radius: 2026px;
         margin-right: 8px;
     }
+    :global(main[data-legacy="true"]) .section-intro-content {
+        margin-top: 16px;
+        border: 0;
+        
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 30px;
+    }
 
     .section-intro-content-username {
         color: white;
@@ -290,6 +399,27 @@
         0% { background-position: 0% 0%; }
         50% { background-position: 0% 50%; }
         100% { background-position: 0% 0%; }
+    }
+
+    .section-intro-content-music {
+        width: 3.5em;
+        height: 3.5em;
+        margin-left: 8px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        color: black;
+        background: #ffaa00;
+        border: 1px solid rgba(0, 0, 0, 0.5);
+        border-radius: 2026px;
+        
+        cursor: pointer;
+    }
+    .section-intro-content-music:active {
+        filter: brightness(0.8);
     }
 
     .section-intro-content-socials {
@@ -384,26 +514,16 @@
     .section-intro-content-socials-link:last-of-type::after {
         left: calc(100% + 8px);
     }
-    
-    .section-intro-content-music {
-        width: 3.5em;
-        height: 3.5em;
-        margin-left: 8px;
 
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
+    .section-intro-content-modifier {
+        border: 0;
+        margin: 0;
+        padding: 0;
 
-        color: black;
-        background: #ffaa00;
-        border: 1px solid rgba(0, 0, 0, 0.5);
-        border-radius: 2026px;
-        
+        background: transparent;
+        font-size: 1em;
+
         cursor: pointer;
-    }
-    .section-intro-content-music:active {
-        filter: brightness(0.8);
     }
 
     .section-header {
@@ -520,5 +640,16 @@
 
     .section-projects-content p {
         font-style: italic;
+    }
+    
+    :global(main[data-legacy="true"] h1),
+    :global(main[data-legacy="true"] h2),
+    :global(main[data-legacy="true"] h3),
+    :global(main[data-legacy="true"] h4),
+    :global(main[data-legacy="true"] h5),
+    :global(main[data-legacy="true"] h6),
+    :global(main[data-legacy="true"] .footer-column-title),
+    :global(main[data-legacy="true"] .clock-time > span) {
+        transform: scaleX(0.75);
     }
 </style>

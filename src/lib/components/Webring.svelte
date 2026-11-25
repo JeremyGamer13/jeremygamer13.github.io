@@ -14,7 +14,7 @@
 
 <div class="webring" style={`--filter: ${props.filter};${props.style || ""}`}>
     <img
-        src="/assets/svg/webring.svg"
+        src="/assets/images/webring.svg"
         alt="Webring"
         class="webring-background"
         draggable="false"
