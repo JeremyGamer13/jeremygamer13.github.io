@@ -31,7 +31,7 @@
         color="#383200"
         src="/thirdparty/users/OS_CheeseSquad.jpg"
         href="https://www.youtube.com/@OS_CheeseSquad"
-        note="Top ten horrible ideas"
+        note="Top 5 People Who Should Be KILLED"
     />
     <p class="credits-delimiter">The Coolestest People (you will never be here haha)</p>
     <UserPill

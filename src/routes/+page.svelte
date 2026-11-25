@@ -4,6 +4,8 @@
     // Components
     import Card from "$lib/components/Card.svelte";
     import Footer from "$lib/components/Footer.svelte";
+    import Project from "$lib/components/Project.svelte";
+    import Hover3d from "$lib/components/Hover3D.svelte.js";
     import Icon from "$lib/components/Icon/Component.svelte";
     import ClockJeremy from "$lib/components/ClockJeremy.svelte";
     import Webamp from "$lib/components/Webamp/Component.svelte";
@@ -22,8 +24,27 @@
         webampSong = songs[Math.floor(Math.random() * songs.length)];
         webampDisplay = !webampDisplay;
     };
+
+    // projects
+    let showingToggle = $state("active");
+    let showingText = $state("Active Projects");
+    const showingSwitch = (newToggle) => {
+        showingToggle = newToggle;
+        switch (showingToggle) {
+            case "active":
+                showingText = "Active Projects";
+                break;
+            case "dead":
+                showingText = "Dead/Complete Projects";
+                break;
+            default:
+                showingText = "All Projects";
+                break;
+        }
+    };
 </script>
 
+<!-- background -->
 <div class="section-background">
     {#if webampDisplay}
         <Webamp src={webampSong} />
@@ -36,6 +57,7 @@
         />
     {/if}
 </div>
+<!-- intro segment -->
 <div class="section-intro">
     <div class="section-intro-content">
         <!-- svelte-ignore a11y_img_redundant_alt -->
@@ -99,8 +121,91 @@
         </p>
     </div>
 </div>
-<h1 style="text-align:center;font-size: 3rem">Projects</h1>
-<p>Todo</p>
+<!-- projects -->
+<h1 class="section-header" style="margin-block-end: 8px;">
+    {showingText}
+</h1>
+<div class="section-projects">
+    <div class="section-projects-switcher">
+        <button onclick={() => showingSwitch("all")} style="background: #ffaa00;">
+            All Creations
+        </button>
+        <button onclick={() => showingSwitch("active")} style="background: #5cd12a;">
+            Active Projects
+        </button>
+        <button onclick={() => showingSwitch("dead")} style="background: #ba3a1a;">
+            Dead/Complete Projects
+        </button>
+    </div>
+    <div class="section-projects-content">
+        {#if showingToggle === "all" || showingToggle === "active"}
+            <Project
+                title="WALLS"
+                thumbnail="/cc-assets/images/projects/thumbnails/walls.png"
+                icon="/cc-assets/images/projects/icons/walls.png"
+                href="/projects/walls"
+                color="rgb(58, 30, 0)"
+            >
+                <p>
+                    A roblox game where you travel through a facility filled with
+                    characters created for horror experiences that try to attack you.
+                </p>
+            </Project>
+            <Project
+                title="PenguinMod"
+                thumbnail="/thirdparty/images/penguinmod.png"
+                icon="https://penguinmod.com/favicon.svg"
+                href="https://penguinmod.com/"
+                target="_blank"
+                color="#002e3d"
+            >
+                <p>
+                    An expanded version of Scratch with tons of new features and updates.
+                </p>
+            </Project>
+            <Project
+                title="E.X. Boss"
+                thumbnail="/cc-assets/images/projects/thumbnails/exboss.png"
+                icon="/cc-assets/images/projects/icons/exboss.png"
+                href="/projects/exboss"
+                color="#450061"
+            >
+                <p>
+                    A game of battling constant enemies and defeating bosses as the game gets harder and harder.
+                </p>
+            </Project>
+        {/if}
+        {#if showingToggle === "all" || showingToggle === "dead"}
+            <Project
+                title="Baller Battle"
+                thumbnail="/cc-assets/images/projects/thumbnails/baller-battle.webp"
+                icon="/cc-assets/images/projects/icons/megashowdown.png"
+                href="https://www.roblox.com/games/11330719361/Baller-Battle"
+                target="_blank"
+                color="#851010"
+            >
+                <p>
+                    Inspired by the "Roblox Baller" meme in October 2022, Baller Battle
+                    was an experimental "trend-chasing" game made to play with multiplayer
+                    features on Roblox.
+                </p>
+            </Project>
+            <Project
+                title="Mega Showdown"
+                thumbnail="/cc-assets/images/projects/thumbnails/megashowdown.png"
+                icon="/cc-assets/images/projects/icons/megashowdown.png"
+                href="/projects/megashowdown"
+                color="#593900"
+            >
+                <p>
+                    Mega Showdown was an animated web-series inspired by BFDI, and had marshmellow characters
+                    compete for Orlomination, an island with an actual place to live.
+                </p>
+            </Project>
+        {/if}
+    </div>
+</div>
+<div style="height: 20px"></div>
 
 <style>
     .section-background {
@@ -299,5 +404,121 @@
     }
     .section-intro-content-music:active {
         filter: brightness(0.8);
+    }
+
+    .section-header {
+        font-size: 3rem;
+        text-align: center;
+        
+        animation-name: header-glint;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+    }
+    @keyframes header-glint {
+        0% {
+            text-shadow: 0px 0px 16px rgba(0, 89, 255, 0.199),
+                 2px  2px 2px black,
+                -2px -2px 2px black,
+                 2px -2px 2px black,
+                -2px  2px 2px black,
+                 0px  2px 2px black,
+                 0px -2px 2px black,
+                 2px  0px 2px black,
+                -2px  0px 2px black
+                ;
+        }
+        25% {
+            text-shadow: 0px 0px 16px rgba(0, 89, 255, 0.651),
+                 2px  2px 2px black,
+                -2px -2px 2px black,
+                 2px -2px 2px black,
+                -2px  2px 2px black,
+                 0px  2px 2px black,
+                 0px -2px 2px black,
+                 2px  0px 2px black,
+                -2px  0px 2px black
+                ;
+        }
+        50% {
+            text-shadow: 0px 0px 16px rgb(82, 186, 255),
+                 2px  2px 2px black,
+                -2px -2px 2px black,
+                 2px -2px 2px black,
+                -2px  2px 2px black,
+                 0px  2px 2px black,
+                 0px -2px 2px black,
+                 2px  0px 2px black,
+                -2px  0px 2px black
+                ;
+        }
+        75% {
+            text-shadow: 0px 0px 16px rgba(0, 89, 255, 0.651),
+                 2px  2px 2px black,
+                -2px -2px 2px black,
+                 2px -2px 2px black,
+                -2px  2px 2px black,
+                 0px  2px 2px black,
+                 0px -2px 2px black,
+                 2px  0px 2px black,
+                -2px  0px 2px black
+                ;
+        }
+        100% {
+            text-shadow: 0px 0px 16px rgba(0, 89, 255, 0.199),
+                 2px  2px 2px black,
+                -2px -2px 2px black,
+                 2px -2px 2px black,
+                -2px  2px 2px black,
+                 0px  2px 2px black,
+                 0px -2px 2px black,
+                 2px  0px 2px black,
+                -2px  0px 2px black
+                ;
+        }
+    }
+
+    .section-projects {
+        width: calc(100% - 48px * 2);
+        padding: 0 48px;
+        
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .section-projects-switcher {
+        margin: 8px 0;
+    }
+    .section-projects-switcher button {
+        padding: 4px 16px;
+
+        border: 1px solid rgba(0, 0, 0, 0.5);
+        border-radius: 4px;
+        font-size: 1em;
+        font-weight: bold;
+
+        cursor: pointer;
+    }
+    .section-projects-switcher button:active {
+        filter: brightness(0.9);
+    }
+
+    .section-projects-content {
+        width: 100%;
+        
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .section-projects-content :global([data-card="true"]) {
+        width: calc(400px - ((16px * 2) + (1px * 2)));
+    }
+
+    .section-projects-content p {
+        font-style: italic;
     }
 </style>

@@ -1,5 +1,7 @@
 <script>
     import * as cssColor from "@asamuzakjp/css-color";
+
+    import { composeAttachments } from "$lib/resources/compose-attachments";
     
     /**
      * @typedef {Object} Properties
@@ -25,30 +27,41 @@
     $effect(updated);
 </script>
 
-{#snippet card()}
-    <div class="card" style={`background-color: ${color};border-color: ${borderColor};${props.style || ""}`}>
-        {@render props.children?.()}
-    </div>
-{/snippet}
 {#if props.href}
-    <a href={props.href} target={props.target}>
-        {@render card()}
+    <a
+        href={props.href}
+        target={props.target}
+        class="card"
+        data-card="true"
+        style={`background-color: ${color};border-color: ${borderColor};${props.style || ""}`}
+        {@attach composeAttachments(props.attachments || [])}
+    >
+        {@render props.children?.()}
     </a>
 {:else}
-    {@render card()}
+    <div
+        class="card"
+        data-card="true"
+        style={`background-color: ${color};border-color: ${borderColor};${props.style || ""}`}
+        {@attach composeAttachments(props.attachments || [])}
+    >
+        {@render props.children?.()}
+    </div>
 {/if}
 
 <style>
-    a {
-        text-decoration: inherit;
-        color: inherit;
-    }
-    
     .card {
+        display: block;
         padding: 8px 16px;
         
         background: rgb(0, 100, 0);
         border-radius: 8px;
         border: 1px solid hsl(120, 73%, 75%);
+        
+        text-decoration: inherit;
+        color: inherit;
+    }
+    a:active {
+        filter: brightness(0.8);
     }
 </style>

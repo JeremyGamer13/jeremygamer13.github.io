@@ -25,26 +25,33 @@
 </script>
 
 <div class="navigation-bar">
-    <NavigationButton onclick={toggleNavigationMenu}>
-        <Icon>menu</Icon>
-    </NavigationButton>
-    <NavigationButton href="/">
-        <img
-            src="/favicon.png"
-            alt="Home"
-            style="height:calc(3rem - 4px)"
-        />
-    </NavigationButton>
+    <div class="navigation-bar-left">
+        <NavigationButton onclick={toggleNavigationMenu}>
+            <Icon>menu</Icon>
+        </NavigationButton>
+        <NavigationButton href="/">
+            <img
+                src="/favicon.png"
+                alt="Home"
+                style="height:calc(3rem - 4px)"
+            />
+        </NavigationButton>
 
-    <NavigationButton href="https://github.com/JeremyGamer13" target="_blank">
-        <span class="navigation-button-text">GitHub</span>
-    </NavigationButton>
-    <NavigationButton href="https://www.youtube.com/@JeremyGamer13" target="_blank">
-        <span class="navigation-button-text">YouTube</span>
-    </NavigationButton>
-    <NavigationButton href="https://discord.com/users/462098932571308033" target="_blank">
-        <span class="navigation-button-text">Discord</span>
-    </NavigationButton>
+        <NavigationButton href="https://github.com/JeremyGamer13" target="_blank">
+            <span class="navigation-button-text">GitHub</span>
+        </NavigationButton>
+        <NavigationButton href="https://www.youtube.com/@JeremyGamer13" target="_blank">
+            <span class="navigation-button-text">YouTube</span>
+        </NavigationButton>
+        <NavigationButton href="https://discord.com/users/462098932571308033" target="_blank">
+            <span class="navigation-button-text">Discord</span>
+        </NavigationButton>
+    </div>
+    <div class="navigation-bar-right">
+        <NavigationButton href="/achievements">
+            <span class="navigation-button-text">Achievements</span>
+        </NavigationButton>
+    </div>
 </div>
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <!-- svelte-ignore a11y_click_events_have_key_events -->
@@ -145,17 +152,25 @@
         position: fixed;
         left: 0;
         top: 0;
-        width: 100%;
+        width: calc(100% - 8px);
         height: calc(3rem);
         padding: 0 4px;
 
         display: flex;
         align-items: center;
+        justify-content: space-between;
 
         background: #111;
         overflow: hidden;
 
         z-index: 999999;
+    }
+    .navigation-bar-left,
+    .navigation-bar-right {
+        height: 100%;
+        
+        display: flex;
+        align-items: center;
     }
     .navigation-button-text {
         padding: 0 8px;
