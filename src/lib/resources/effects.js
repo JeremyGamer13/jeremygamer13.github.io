@@ -153,18 +153,21 @@ class EffectHandler {
         return this._brightness;
     }
     static set brightness(brightness) {
+        this.initialize();
         this._brightness = brightness;
     }
     static get saturate() {
         return this._saturate;
     }
     static set saturate(saturate) {
+        this.initialize();
         this._saturate = saturate;
     }
     static get contrast() {
         return this._contrast;
     }
     static set contrast(contrast) {
+        this.initialize();
         this._contrast = contrast;
     }
 
@@ -175,6 +178,7 @@ class EffectHandler {
         return this._bloomStdDeviation;
     }
     static set bloomStdDeviation(stdDeviation) {
+        this.initialize();
         this._bloomStdDeviation = stdDeviation;
     }
 
@@ -185,6 +189,7 @@ class EffectHandler {
         return this._bloomAdditive;
     }
     static set bloomAdditive(additive) {
+        this.initialize();
         this._bloomAdditive = additive;
     }
 
