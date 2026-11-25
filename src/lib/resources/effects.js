@@ -86,7 +86,7 @@ class EffectHandler {
         this._pulsateBrightness = Math.max(1, this._pulsateBrightness - (delta * 0.05));
         this._pulsateSaturate = Math.max(1, this._pulsateSaturate - (delta * 0.05));
 
-        console.log("updated frame", delta);
+        // NOTE: If _scheduleFrame is never reached then the loop breaks
         this._scheduleFrame();
     }
     /**
