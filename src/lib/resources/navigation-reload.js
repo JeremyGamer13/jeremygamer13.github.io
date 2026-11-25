@@ -2,6 +2,7 @@
 let forceReload = false;
 
 export function requireFullReload() {
+    console.log("requireFullReload")
     forceReload = true;
 }
 

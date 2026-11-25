@@ -535,6 +535,9 @@
         animation-iteration-count: infinite;
         animation-timing-function: linear;
     }
+    :global(main[data-legacy="true"]) .section-header {
+        animation: none;
+    }
     @keyframes header-glint {
         0% {
             text-shadow: 0px 0px 16px rgba(0, 89, 255, 0.199),
@@ -651,5 +654,8 @@
     :global(main[data-legacy="true"] .footer-column-title),
     :global(main[data-legacy="true"] .clock-time > span) {
         transform: scaleX(0.75);
+    }
+    :global(main[data-legacy="true"] a) {
+        color: white;
     }
 </style>
