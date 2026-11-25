@@ -186,7 +186,7 @@
                 color="rgb(58, 30, 0)"
             >
                 <p>
-                    A roblox game where you travel through a facility filled with
+                    A Roblox game where you travel through a facility filled with
                     characters created for horror experiences that try to attack you.
                 </p>
             </Project>
