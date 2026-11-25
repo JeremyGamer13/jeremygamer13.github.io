@@ -19,6 +19,10 @@
     const rerenderElements = () => {
         navigationBar = true;
         footer = true;
+        if (page.status === 500) {
+            navigationBar = false;
+            footer = false;
+        }
         if (page.error) {
             footer = false;
         }
