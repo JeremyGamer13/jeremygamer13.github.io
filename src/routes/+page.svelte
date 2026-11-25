@@ -4,6 +4,7 @@
     // Components
     import Card from "$lib/components/Card.svelte";
     import Footer from "$lib/components/Footer.svelte";
+    import Lottie from "$lib/components/Lottie.svelte";
     import Project from "$lib/components/Project.svelte";
     import Hover3d from "$lib/components/Hover3D.svelte.js";
     import Icon from "$lib/components/Icon/Component.svelte";
@@ -306,6 +307,15 @@
             </Project>
         {/if}
     </div>
+</div>
+<div class="section-running">
+    <button tabindex="-1">
+        <Lottie
+            src="/assets/images/lottie/jeremy-run.json"
+            autoplay
+            speed={8}
+        />
+    </button>
 </div>
 <div style="height: 20px"></div>
 
@@ -643,6 +653,43 @@
 
     .section-projects-content p {
         font-style: italic;
+    }
+
+    .section-running {
+        position: relative;
+        width: 100%;
+        height: 256px;
+
+        overflow: hidden;
+    }
+    .section-running button {
+        position: absolute;
+        left: -256px;
+        top: 0;
+        width: 256px;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+        border: 0;
+
+        background: transparent;
+        animation-name: button-walking;
+        animation-duration: 2s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+
+        cursor: pointer;
+    }
+    .section-running button :global([data-lottie="true"]) {
+        transform: translateY(5%);
+    }
+    @keyframes button-walking {
+        0% {
+            left: -256px;
+        }
+        100% {
+            left: 100%;
+        }
     }
     
     :global(main[data-legacy="true"] h1),
