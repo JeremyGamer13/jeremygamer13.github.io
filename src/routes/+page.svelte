@@ -1,5 +1,5 @@
 <script>
-    import { onMount } from "svelte";
+    import { onMount, tick } from "svelte";
 
     // Components
     import Card from "$lib/components/Card.svelte";
@@ -82,8 +82,21 @@
         // get the position we are at in the animation & make it scale too width
         const rect = jeremyButton.getBoundingClientRect();
         const pageWidth = document.documentElement.clientWidth;
-        jeremyButton.style.left = `${(rect.left / pageWidth) * 100}%`;
+        const leftPercentage = (rect.left / pageWidth) * 100;
+        jeremyButton.style.left = `${leftPercentage}%`;
         jeremyPosition = true;
+        
+        // throw him forwards
+        tick().then(() => {
+            jeremyButton.animate([
+                { left: `${leftPercentage}%` },
+                { left: `${leftPercentage + 12}%` },
+            ], {
+                duration: 300,
+                easing: "ease-out",
+                fill: "forwards",
+            });
+        });
 
         // reward
         await AchievementHandler.awardAchievement("tripped");
