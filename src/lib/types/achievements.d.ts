@@ -1,10 +1,15 @@
 declare namespace AchievementTypes {
     /**
+     * All the achievement IDs implemented at the moment
+     */
+    type AchievementId = "tripped"
+        | "404"
+    /**
      * Represents an achievement.
      */
     interface Achievement {
         /** The unique identifier for this achievement. */
-        id: string;
+        id: AchievementId;
         /** The name of this achievement. */
         name: string;
         /** The icon src of this achievement. */

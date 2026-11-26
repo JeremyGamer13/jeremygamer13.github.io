@@ -22,7 +22,7 @@ const createAchievement = (achievement) => {
 };
 
 /**
- * @type {Map<string, AchievementTypes.Achievement>}
+ * @type {Map<AchievementTypes.AchievementId, AchievementTypes.Achievement>}
  */
 export const Achievements = new Map([
     ["tripped", createAchievement({
@@ -31,5 +31,13 @@ export const Achievements = new Map([
         rating: 1,
         description: "Knock Jeremy over.",
         note: "Well that wasn't very nice was it?",
+    })],
+    ["404", createAchievement({
+        id: "404",
+        name: "404: NOT FOUND",
+        rating: 1,
+        description: "Visit any path that doesn't exist.",
+        descriptionLocked: "Go somewhere you shouldn't.",
+        note: "How did you get here anyways?",
     })],
 ]);

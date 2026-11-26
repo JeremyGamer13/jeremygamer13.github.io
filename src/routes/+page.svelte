@@ -13,6 +13,7 @@
 
     import EffectHandler from "$lib/resources/effects.js";
     import { requireFullReload } from '$lib/resources/navigation-reload.js';
+    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
     
     import stateLegacy from '$lib/state/legacy.svelte.js';
 
@@ -74,7 +75,7 @@
     let jeremyButton = null;
     let jeremyRunning = $state(true);
     let jeremyPosition = $state(false);
-    const jeremyTrip = () => {
+    const jeremyTrip = async () => {
         if (!jeremyRunning) return;
         jeremyRunning = false;
 
@@ -83,6 +84,9 @@
         const pageWidth = document.documentElement.clientWidth;
         jeremyButton.style.left = `${(rect.left / pageWidth) * 100}%`;
         jeremyPosition = true;
+
+        // reward
+        await AchievementHandler.awardAchievement("tripped");
     };
 </script>
 

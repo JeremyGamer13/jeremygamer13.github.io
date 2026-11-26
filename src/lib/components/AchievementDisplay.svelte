@@ -12,16 +12,24 @@
     import stateApplication from '$lib/state/app.svelte.js';
     
     import StoreSettings from "$lib/stores/settings.js";
+    
+    const achievementPlaySound = () => {
+        const audio = new Audio("/cc-assets/audio/achievement_get.mp3");
+        audio.volume = 0.25;
+        audio.currentTime = 0;
+        audio.play();
+    };
 
     const achievements = $state([]);
     const achievementElements = $state([]);
-    const createDisplay = async (event) => {
+    const achievementDisplay = async (event) => {
         // NOTE: we need to use a manual reference because Svelte doesnt like us using the achievement reference over ticks
         const achievement = event.detail;
         const reference = uuidv4();
         
         // add the achievement to the DOM
         achievements.push({ ...achievement, reference });
+        achievementPlaySound();
         await tick();
 
         // find where the achieevement ended up
@@ -58,9 +66,9 @@
             achievements.splice(achievementDefinitionIdx, 1);
     };
     onMount(() => {
-        document.addEventListener("jg-achievements-display", createDisplay);
+        document.addEventListener("jg-achievements-display", achievementDisplay);
         return () => {
-            document.removeEventListener("jg-achievements-display", createDisplay);
+            document.removeEventListener("jg-achievements-display", achievementDisplay);
         };
     });
 </script>

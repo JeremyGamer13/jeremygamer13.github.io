@@ -22,7 +22,7 @@ const signature = 'amcTEw==';
 class AchievementHandler {
     /**
      * Reads the list of user's achievements
-     * @returns {Promise<string[]>}
+     * @returns {Promise<AchievementTypes.AchievementId[]>}
      */
     static async getAchievements() {
         if (!browser) throw new Error("Achievements found in SSR");
@@ -38,7 +38,7 @@ class AchievementHandler {
      * Awards the user with an achievement.
      * 
      * Does nothing if the user already has it
-     * @param {string} id The achievement ID
+     * @param {AchievementTypes.AchievementId} id The achievement ID
      * @param {boolean?} visual Whether or not to show the achievement display
      */
     static async awardAchievement(id, visual = true) {
@@ -78,7 +78,7 @@ class AchievementHandler {
     }
     /**
      * Display an achievement on-screen
-     * @param {string} id The achievement ID
+     * @param {AchievementTypes.AchievementId} id The achievement ID
      */
     static displayAchievement(id) {
         if (!id) throw new Error("Invalid ID");
