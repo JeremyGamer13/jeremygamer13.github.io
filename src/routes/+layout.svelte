@@ -7,13 +7,17 @@
     import NavigationBar from "$lib/components/NavigationBar/Component.svelte";
     import NavigationBarLegacy from "$lib/components/NavigationBar/Legacy.svelte";
     
+    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
     import { consumeFullReload } from '$lib/resources/navigation-reload.js';
     
-    import stateApplication from '$lib/state/app.svelte.js';
     import stateLegacy from '$lib/state/legacy.svelte.js';
+    import stateApplication from '$lib/state/app.svelte.js';
+    
+    import StoreSettings from "$lib/stores/settings.js";
 
     let props = $props();
 
+    // some pages should avoid rendering the navbar & footer like Seecrets eyes emoji
     let navigationBar = $state(true);
     let footer = $state(true);
     const rerenderElements = () => {
@@ -30,6 +34,7 @@
     rerenderElements();
     $effect(() => rerenderElements());
     
+    // full reload if SPA is borked by effects or other stuff
     // DISCLOSURE: ai generate
     beforeNavigate((navigation) => {
         if (consumeFullReload()) {

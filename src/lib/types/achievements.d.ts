@@ -1,0 +1,32 @@
+declare namespace AchievementTypes {
+    /**
+     * Represents an achievement.
+     */
+    interface Achievement {
+        /** The unique identifier for this achievement. */
+        id: string;
+        /** The name of this achievement. */
+        name: string;
+        /** The icon src of this achievement. */
+        src: string;
+        /** The difficulty rating of this achievement (1-5) */
+        rating: number;
+
+        /** How to get this achievement, hidden when locked if descriptionLocked is set. */
+        description: string;
+        /** Replaces the description field when the achievement is not owned. */
+        descriptionLocked: string|null;
+
+        /** Some flavor text to go alongside the achievement, hidden when locked if noteLocked is set. */
+        note: string;
+        /** Replaces the note field when the achievement is not owned. */
+        noteLocked: string|null;
+
+        /** The CSS style for the name of this achievement. */
+        styleName: string | null;
+        /** The CSS style for the icon of this achievement. */
+        styleIcon: string | null;
+        /** The CSS style for the icon border of this achievement. */
+        styleIconBorder: string | null;
+    }
+}
