@@ -4,10 +4,10 @@
 
     // Components
     import Footer from "$lib/components/Footer.svelte";
+    import AchievementDisplay from "$lib/components/AchievementDisplay.svelte";
     import NavigationBar from "$lib/components/NavigationBar/Component.svelte";
     import NavigationBarLegacy from "$lib/components/NavigationBar/Legacy.svelte";
-    
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+
     import { consumeFullReload } from '$lib/resources/navigation-reload.js';
     
     import stateLegacy from '$lib/state/legacy.svelte.js';
@@ -20,15 +20,26 @@
     // some pages should avoid rendering the navbar & footer like Seecrets eyes emoji
     let navigationBar = $state(true);
     let footer = $state(true);
+    let achievementDisplay = $state(true);
     const rerenderElements = () => {
         navigationBar = true;
         footer = true;
+        achievementDisplay = true;
         if (page.status === 500) {
             navigationBar = false;
             footer = false;
+            achievementDisplay = false;
         }
         if (page.error) {
             footer = false;
+        }
+
+        if (
+            page.url.pathname === "/terms"
+            || page.url.pathname === "/privacy"
+            || page.url.pathname === "/disclaimer"
+        ) {
+            achievementDisplay = false;
         }
     };
     rerenderElements();
@@ -53,6 +64,10 @@
             <NavigationBarLegacy />
             <div style="height:64px;"></div>
         {/if}
+    {/if}
+
+    {#if achievementDisplay}
+        <AchievementDisplay />
     {/if}
     <div class="app-content" data-margin={navigationBar} data-margin-legacy={navigationBar && stateLegacy.navigationBar}>
         {@render props.children?.()}
