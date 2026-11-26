@@ -4,7 +4,7 @@
 
     // Components
     import Footer from "$lib/components/Footer.svelte";
-    import AchievementDisplay from "$lib/components/AchievementDisplay.svelte";
+    import AchievementDisplay from "$lib/components/Achievement/AchievementDisplay.svelte";
     import NavigationBar from "$lib/components/NavigationBar/Component.svelte";
     import NavigationBarLegacy from "$lib/components/NavigationBar/Legacy.svelte";
 

@@ -1,12 +1,10 @@
 <script>
     import { onMount } from "svelte";
     import { page } from "$app/state";
-    import { beforeNavigate } from "$app/navigation";
 
     // Components
     import Icon from "$lib/components/Icon/Component.svelte";
-
-    import stateApplication from "$lib/state/app.svelte";
+    import Achievement404 from "$lib/components/Achievement/Achievement404.svelte";
 
     const errorCustomMessage = (status) => {
         switch (status) {
@@ -36,6 +34,9 @@
     <h3>
         <a href="/">Back to Home</a>
     </h3>
+    {#if page.status === 404}
+        <Achievement404 />
+    {/if}
 </main>
 
 <style>
