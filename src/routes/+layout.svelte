@@ -30,7 +30,10 @@
             footer = false;
             achievementDisplay = false;
         }
-        if (page.error) {
+        if (
+            page.error
+            || page.url.pathname === "/achievements"
+        ) {
             footer = false;
         }
 
