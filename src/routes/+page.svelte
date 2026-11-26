@@ -58,16 +58,18 @@
 
     // fun buttons
     let funLegacyApplied = $state(false);
-    const funBloomApply = () => {
+    const funBloomApply = async () => {
         EffectHandler.pulsate();
         EffectHandler.bloomStdDeviation += 4;
         EffectHandler.bloomAdditive += 0.5;
+        await AchievementHandler.awardAchievement("bloom");
     };
-    const funLegacyApply = () => {
+    const funLegacyApply = async () => {
         requireFullReload();
         funLegacyApplied = true;
         stateLegacy.enabled = true;
         stateLegacy.navigationBar = true;
+        await AchievementHandler.awardAchievement("legacy");
     };
 
     // running jeremy

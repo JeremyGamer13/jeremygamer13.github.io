@@ -4,6 +4,8 @@ declare namespace AchievementTypes {
      */
     type AchievementId = "tripped"
         | "404"
+        | "bloom"
+        | "legacy"
     /**
      * Represents an achievement.
      */

@@ -40,4 +40,20 @@ export const Achievements = new Map([
         descriptionLocked: "Go somewhere you shouldn't.",
         note: "How did you get here anyways?",
     })],
+    ["bloom", createAchievement({
+        id: "bloom",
+        name: "My Eyes!",
+        rating: 1,
+        description: "Enable the bloom filter on the main page.",
+        descriptionLocked: "Click a shiny button.",
+        note: "Since I locked myself into designing in dark mode anyway",
+    })],
+    ["legacy", createAchievement({
+        id: "legacy",
+        name: "Blast to the Past",
+        rating: 1,
+        description: "Enable the legacy theme.",
+        descriptionLocked: "Click something of old value.",
+        note: "I'm not bothering to be 100% accurate because id get annoyed",
+    })],
 ]);

@@ -102,6 +102,7 @@
     </div>
 {/if}
 
+<!-- TODO: Legacy style achievements also -->
 <style>
     .achievement-column {
         position: absolute;
