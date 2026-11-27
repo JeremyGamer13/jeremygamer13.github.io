@@ -13,7 +13,7 @@
 <div class="section-background">
     <img
         class="section-background-image"
-        src="/cc-assets/images/background.png"
+        src="/cc-assets/images/background-about.png"
         alt="Background"
         loading="lazy"
     />
@@ -43,8 +43,6 @@
 
         <h1>Languages</h1>
         <p>
-            I am an American currently. I am <b>not interested</b> in politics or political discussion.
-            <br />
             I am actually trying to learn some languages, i think it'll be fun and let me talk to more people :)
         </p>
         <SliderDisplay color="#111" header="🇺🇸 English skill (0% to 100%)" value="94">
@@ -106,22 +104,41 @@
             <li><b>I will NEVER intentionally use AI-generated imagery/music in a real piece of work.</b></li>
             <li><b>I will NEVER intentionally support the use of AI-generated imagery in a real piece of work.</b></li>
             <li><b>I will NEVER intentionally support the use of AI-generated videos. 🤢</b></li>
-            <li><b>
-                I will NEVER allow an AI agent to genuinely "vibe code" one of my projects that i release to the public.
-                <br />
-                (I mean "vibe code" as in, i tell the AI to do everything, sometimes even run terminal commands,
-                and i just glance at the final output and nothing else)
-            </b></li>
+            <li>
+                <b>I will NEVER allow an AI agent to genuinely "vibe code" one of my projects that i release to the public.</b>
+                <ul>
+                    <li>
+                        (I mean "vibe code" as in, i tell the AI to do everything, sometimes even run terminal commands,
+                        and i just glance at the final output and nothing else)
+                    </li>
+                    <li>
+                        I have tinkered around with vibecoding before. To be transparent, it was done for <i>importing</i> some
+                        Adobe Animate animations onto the website. It's not fun or interesting, doesn't allow me to learn anything,
+                        and it just dehumanizes the feeling of making stuff.
+                    </li>
+                </ul>
+            </li>
             <li><b>I will ALWAYS inspect and tinker with AI-generated code to make sure it is safe and reliable (to my understanding).</b></li>
             <li>
                 I am slowly making my own tooling that will allow me <i>(and possibly others?)</i>
                 to use local AI models easier, rather than rely on companies with massive data-centers
                 running AI servers 24/7.
-                <br />
-                It's already possible to run AI locally with public tools, i just have some specific
-                use-cases that I want to make my own tools for
+                <ul>
+                    <li>
+                        It's already possible to run AI locally with public tools, i just have some specific
+                        use-cases that I want to make my own tools for
+                    </li>
+                </ul>
             </li>
-            <li>This website used <b>very minimal</b> amounts of AI-generated code (like some small generic functions)</li>
+            <li>
+                This website used <b>very minimal</b> amounts of AI-generated code (like some small generic functions, and bug-fixes.)
+                <ul>
+                    <li>
+                        Generated segments are marked with "DISCLOSURE" comments in code.
+                        This disclosure schema is consistent across all of my projects (at least, since I started doing it.)
+                    </li>
+                </ul>
+            </li>
         </ul>
         <p>
             Please be understanding here, I don't mean to say that <i>"the future will use AI for everything"</i>😒 or something.
@@ -211,7 +228,6 @@
         height: 100%;
 
         object-fit: cover;
-        object-position: right;
     }
 
     main {
@@ -220,7 +236,7 @@
 
         display: flex;
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
 
         overflow: hidden;
     }
