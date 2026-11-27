@@ -21,7 +21,7 @@
     </h1>
 {/snippet}
 
-<!-- GitHub -->
+<!-- platforms -->
 <div class="section-platform" style="background: #043812;">
     <Card color="#043812">
         {@render platformHeader("GitHub")}
@@ -126,6 +126,9 @@
         />
     </Card>
 </div>
+<!-- TODO: Instagram -->
+<!-- TODO: TikTok -->
+<!-- TODO: Threads -->
 <div class="section-platform" style="background: #4f3006;">
     <Card color="#4f3006">
         {@render platformHeader("Scratch")}
