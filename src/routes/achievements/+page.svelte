@@ -48,7 +48,7 @@
 <div class="section-background">
     <img
         class="section-background-image"
-        src="/cc-assets/images/background.png"
+        src="/cc-assets/images/background-achievements.png"
         alt="Background"
         loading="lazy"
     />
@@ -151,7 +151,7 @@
 
         display: flex;
         flex-direction: column;
-        justify-content: center;
+        justify-content: flex-start;
     }
     main h1 {
         display: flex;
