@@ -45,9 +45,10 @@
             achievementDisplay = false;
         }
         
-        // secrets
+        // secrets & games
         if (
             page.url.pathname === "/secret"
+            || page.url.pathname === "/epicfood"
         ) {
             navigationBar = false;
             footer = false;

@@ -127,4 +127,18 @@ export const Achievements = new Map([
         descriptionLocked: "In a secret box somewhere, write JavaScript to return a function that returns the result of inputs x and y added, then multiplied by two.",
         note: "@claude kill everyone",
     })],
+    ["good_cook", createAchievement({
+        id: "good_cook",
+        name: "Good cook TEMP name",
+        rating: 2,
+        description: "In epic food simulator, end the game with 200 points or more.",
+        note: "He CAN cook...",
+    })],
+    ["horrible_cook", createAchievement({
+        id: "horrible_cook",
+        name: "Horrible cook TEMP NAME",
+        rating: 1,
+        description: "In epic food simulator, end the game with -200 points or less.",
+        note: "Bro thought he was working at wendys",
+    })],
 ]);

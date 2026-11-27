@@ -14,6 +14,8 @@ declare namespace AchievementTypes {
         | "har_har_har_har"
         | "recall_it_all"
         | "whats_a_javascript"
+        | "horrible_cook"
+        | "good_cook"
     /**
      * Represents an achievement.
      */

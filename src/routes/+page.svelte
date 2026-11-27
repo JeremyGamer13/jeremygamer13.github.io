@@ -268,6 +268,16 @@
         {/if}
         {#if showingToggle === "all" || showingToggle === "artifacts"}
             <Project
+                title="epic food simulator"
+                thumbnail="/assets/images/projects/thumbnails/epicfood.png"
+                href="/epicfood"
+                color="#003b1c"
+            >
+                <p>
+                    was a rushed school project BUT now its a COMPLETE little minigame
+                </p>
+            </Project>
+            <Project
                 title="goober drawing"
                 thumbnail="/assets/images/projects/thumbnails/gooberdrawing.png"
                 href="https://goober-drawing.vercel.app/"
