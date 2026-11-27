@@ -124,13 +124,13 @@
         note="Imagine being unc"
     />
     <!-- trollface -->
-    {#each Array(20).fill(null) as _, i}
+    {#each Array(20) as _, i}
         {#if i === 7}
             <UserPill
                 name=""
                 color="#000"
                 src="/assets/images/black.svg"
-                href="/people"
+                href="/secret"
                 target="_self"
                 note=""
             />

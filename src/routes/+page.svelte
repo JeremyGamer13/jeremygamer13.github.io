@@ -176,6 +176,9 @@
             To compare below:
         </p>
         <ClockJeremy />
+        {#if funLegacyApplied}
+            <p>if you ever get the chance, dont type banana! (worst mistake ever)</p>
+        {/if}
         <p style="text-align:center;">
             <button class="section-intro-content-modifier" onclick={funBloomApply}>✨</button>
             <button class="section-intro-content-modifier" onclick={funLegacyApply}>🏛️</button>

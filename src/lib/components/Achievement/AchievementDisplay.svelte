@@ -133,7 +133,7 @@
         backdrop-filter: blur(10px) brightness(0.35);
         border-radius: 24px;
         border: 4px solid #ffffff;
-        font-size: 24px;
+        font-size: 20px;
     }
     .achievement-column-achievement-icon {
         width: 150px;

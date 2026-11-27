@@ -6,6 +6,14 @@ declare namespace AchievementTypes {
         | "404"
         | "bloom"
         | "legacy"
+        | "code"
+        | "jeremy_teaches_typing"
+        | "genius"
+        | "jake"
+        | "super_secret_password"
+        | "har_har_har_har"
+        | "recall_it_all"
+        | "whats_a_javascript"
     /**
      * Represents an achievement.
      */

@@ -44,6 +44,14 @@
         ) {
             achievementDisplay = false;
         }
+        
+        // secrets
+        if (
+            page.url.pathname === "/secret"
+        ) {
+            navigationBar = false;
+            footer = false;
+        }
     };
     rerenderElements();
     $effect(() => rerenderElements());
