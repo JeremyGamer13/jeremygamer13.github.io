@@ -5,6 +5,7 @@
     // Components
     import Icon from "$lib/components/Icon/Component.svelte";
     import Achievement404 from "$lib/components/Achievement/Achievement404.svelte";
+    import Achievement418 from "$lib/components/Achievement/Achievement418.svelte";
 
     const errorCustomMessage = (status) => {
         switch (status) {
@@ -30,6 +31,9 @@
         <p style={errorCustomStyle(page.status)}>
             {errorCustomMessage(page.status) || page.error.message}
         </p>
+        {#if page.status === 418}
+            <Achievement418 />
+        {/if}
     </div>
     <h3>
         <a href="/">Back to Home</a>

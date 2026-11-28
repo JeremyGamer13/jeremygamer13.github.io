@@ -19,6 +19,7 @@ declare namespace AchievementTypes {
         | "i_love_lua"
         | "one_step_away"
         | "just_hacked_it"
+        | "im_a_teapot"
     /**
      * Represents an achievement.
      */

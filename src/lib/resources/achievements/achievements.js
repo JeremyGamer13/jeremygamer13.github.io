@@ -173,4 +173,13 @@ export const Achievements = new Map([
         description: "Complete /puzzle.",
         note: "Now find the nuclear codes cant be that hard",
     })],
+    ["im_a_teapot", createAchievement({
+        id: "im_a_teapot",
+        name: "I'm a teapot",
+        src: "/assets/images/achievements/im_a_teapot.png",
+        rating: 1,
+        description: "Find the 418 page.",
+        descriptionLocked: "Find a secret URL related to teapots.",
+        note: "What is this, some kind of power of two?",
+    })],
 ]);
