@@ -253,6 +253,16 @@
                 </p>
             </Project>
             <Project
+                title="Final Prototype"
+                thumbnail="/cc-assets/images/projects/thumbnails/finalprototype.png"
+                href="/projects/finalprototype"
+                color="#184f3e"
+            >
+                <p>
+                    An RPG-like game with a unique battle system and characters.
+                </p>
+            </Project>
+            <Project
                 title="A-90"
                 thumbnail="/thirdparty/images/projects/thumbnails/a90.png"
                 icon="/thirdparty/images/projects/icons/a90.png"
