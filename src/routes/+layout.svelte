@@ -49,6 +49,8 @@
         if (
             page.url.pathname === "/secret"
             || page.url.pathname === "/puzzle"
+            || page.url.pathname === "/nerd"
+            || page.url.pathname === "/cheese"
             || page.url.pathname === "/epicfood"
         ) {
             navigationBar = false;

@@ -20,6 +20,8 @@ declare namespace AchievementTypes {
         | "one_step_away"
         | "just_hacked_it"
         | "im_a_teapot"
+        | "meet_the_nerd"
+        | "cheese_disturbance"
     /**
      * Represents an achievement.
      */

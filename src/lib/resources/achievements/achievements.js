@@ -182,4 +182,20 @@ export const Achievements = new Map([
         descriptionLocked: "Find a secret URL related to teapots.",
         note: "What is this, some kind of power of two?",
     })],
+    ["meet_the_nerd", createAchievement({
+        id: "meet_the_nerd",
+        name: "Meet the Nerd",
+        src: "/assets/images/achievements/meet_the_nerd.png",
+        rating: 1,
+        description: "Find the nerd.",
+        note: "It's Me",
+    })],
+    ["cheese_disturbance", createAchievement({
+        id: "cheese_disturbance",
+        name: "Cheese Disturbance",
+        src: "/assets/images/achievements/cheese_disturbance.png",
+        rating: 1,
+        description: "Find and disturb the cheese.",
+        note: "whats wrong with you",
+    })],
 ]);
