@@ -60,7 +60,7 @@
             inputCodeCorrectAndReset();
             return await AchievementHandler.awardAchievement("super_secret_password");
         }
-        if (normalizedCode.startsWith("3.14159265359")) {
+        if (normalizedCode.startsWith("3.14159265358") || normalizedCode.startsWith("3.14159265359")) {
             inputCodeCorrectAndReset();
             return await AchievementHandler.awardAchievement("recall_it_all");
         }
