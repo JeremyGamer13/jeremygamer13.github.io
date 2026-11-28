@@ -37,10 +37,11 @@
         }
     };
     onMount(async () => {
-        const achievements = await AchievementHandler.getAchievements();
-        achievementListUnlocked = achievements;
+        const achievementIdsUnlocked = await AchievementHandler.getAchievements();
+        achievementListUnlocked = achievementIdsUnlocked;
 
-        achievementListContent = Array.from(Achievements.values());
+        const achievements = Array.from(Achievements.values());
+        achievementListContent = achievements.sort((a, b) => (a.rating - b.rating) || a.name.localeCompare(b.name));
         achievementListLoaded = true;
     });
 </script>
