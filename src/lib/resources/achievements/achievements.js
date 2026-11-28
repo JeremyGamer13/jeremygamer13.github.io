@@ -28,6 +28,7 @@ export const Achievements = new Map([
     ["tripped", createAchievement({
         id: "tripped",
         name: "Tripped",
+        src: "/cc-assets/images/achievements/tripped.png",
         rating: 1,
         description: "Knock Jeremy over.",
         note: "Well that wasn't very nice was it?",
@@ -35,6 +36,7 @@ export const Achievements = new Map([
     ["404", createAchievement({
         id: "404",
         name: "404: NOT FOUND",
+        src: "/assets/images/achievements/404.png",
         rating: 1,
         description: "Visit any path that doesn't exist.",
         descriptionLocked: "Go somewhere you shouldn't.",
@@ -43,6 +45,7 @@ export const Achievements = new Map([
     ["bloom", createAchievement({
         id: "bloom",
         name: "My Eyes!",
+        src: "/cc-assets/images/achievements/bloom.png",
         rating: 1,
         description: "Enable the bloom filter on the main page.",
         descriptionLocked: "Click a shiny button.",
@@ -51,6 +54,7 @@ export const Achievements = new Map([
     ["legacy", createAchievement({
         id: "legacy",
         name: "Blast to the Past",
+        src: "/cc-assets/images/achievements/legacy.png",
         rating: 1,
         description: "Enable the legacy theme.",
         descriptionLocked: "Click something of old value.",
@@ -113,6 +117,7 @@ export const Achievements = new Map([
     ["recall_it_all", createAchievement({
         id: "recall_it_all",
         name: "Recall it all",
+        src: "/thirdparty/images/achievements/recall_it_all.png",
         rating: 2,
         description: "Enter at least 12 digits of π in the C O D E.",
         descriptionLocked: "Insert a small string of a famously long number somewhere secret.",
@@ -129,15 +134,17 @@ export const Achievements = new Map([
     })],
     ["good_cook", createAchievement({
         id: "good_cook",
-        name: "Good cook TEMP name",
-        rating: 2,
+        name: "A Light Snack",
+        src: "/assets/images/achievements/good_cook.png",
+        rating: 3,
         description: "In epic food simulator, end the game with 200 points or more.",
         note: "He CAN cook...",
     })],
     ["horrible_cook", createAchievement({
         id: "horrible_cook",
-        name: "Horrible cook TEMP NAME",
-        rating: 1,
+        name: "Not Sharing",
+        src: "/assets/images/achievements/horrible_cook.png",
+        rating: 2,
         description: "In epic food simulator, end the game with -200 points or less.",
         note: "Bro thought he was working at wendys",
     })],
