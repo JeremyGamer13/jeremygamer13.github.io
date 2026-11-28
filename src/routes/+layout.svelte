@@ -48,6 +48,7 @@
         // secrets & games
         if (
             page.url.pathname === "/secret"
+            || page.url.pathname === "/puzzle"
             || page.url.pathname === "/epicfood"
         ) {
             navigationBar = false;

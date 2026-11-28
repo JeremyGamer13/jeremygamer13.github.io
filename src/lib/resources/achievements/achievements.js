@@ -132,6 +132,15 @@ export const Achievements = new Map([
         descriptionLocked: "In a secret box somewhere, write JavaScript to return a function that returns the result of inputs x and y added, then multiplied by two.",
         note: "@claude kill everyone",
     })],
+    ["i_love_lua", createAchievement({
+        id: "i_love_lua",
+        name: "I LOVE LUA",
+        src: "/assets/images/achievements/i_love_lua.png",
+        rating: 3,
+        description: "In the C O D E, write Lua to return a function that returns both the result of inputs x and y added, and inputs x and y multiplied.",
+        descriptionLocked: "In a secret box somewhere, write Lua to return a function that returns both the result of inputs x and y added, and inputs x and y multiplied.",
+        note: "And nobody likes Python, just the way it should be",
+    })],
     ["good_cook", createAchievement({
         id: "good_cook",
         name: "A Light Snack",
@@ -147,5 +156,21 @@ export const Achievements = new Map([
         rating: 2,
         description: "In epic food simulator, end the game with -200 points or less.",
         note: "Bro thought he was working at wendys",
+    })],
+    ["one_step_away", createAchievement({
+        id: "one_step_away",
+        name: "One step away",
+        src: "/assets/images/achievements/one_step_away.png",
+        rating: 2,
+        description: "Miss the last math step in /puzzle.",
+        note: "Ohio cries",
+    })],
+    ["just_hacked_it", createAchievement({
+        id: "just_hacked_it",
+        name: "Just Hacked it",
+        src: "/thirdparty/images/achievements/just_hacked_it.png",
+        rating: 3,
+        description: "Complete /puzzle.",
+        note: "Now find the nuclear codes cant be that hard",
     })],
 ]);

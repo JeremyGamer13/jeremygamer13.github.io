@@ -16,6 +16,9 @@ declare namespace AchievementTypes {
         | "whats_a_javascript"
         | "horrible_cook"
         | "good_cook"
+        | "i_love_lua"
+        | "one_step_away"
+        | "just_hacked_it"
     /**
      * Represents an achievement.
      */

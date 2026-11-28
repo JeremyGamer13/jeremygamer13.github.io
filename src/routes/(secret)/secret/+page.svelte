@@ -47,6 +47,7 @@
     };
     const inputCodeSubmission = async () => {
         const normalizedCode = inputCode.toLowerCase().trim().replace(/\s/g, "");
+        const programmingCode = normalizedCode.replace(/;/g, "");
         if (inputCode === "C O D E ?") {
             inputCodeCorrectAndReset();
             return await AchievementHandler.awardAchievement("genius");
@@ -69,31 +70,44 @@
         }
         if (
             // yandere dev competitor
-            normalizedCode.replace(/;/g, "") === "((x,y)=>{return(x+y)*2})" ||
-            normalizedCode.replace(/;/g, "") === "(function(x,y){return(x+y)*2})" ||
-            normalizedCode.replace(/;/g, "") === "(x,y)=>(x+y)*2" ||
-            normalizedCode.replace(/;/g, "") === "(x,y)=>{return(x+y)*2}" ||
-            normalizedCode.replace(/;/g, "") === "(x,y)=>{return2*(x+y)}" ||
-            normalizedCode.replace(/;/g, "") === "(x,y)=>{return2*x+2*y}" ||
-            normalizedCode.replace(/;/g, "") === "(x,y)=>2*(x+y)" ||
-            normalizedCode.replace(/;/g, "") === "(x,y)=>2*x+2*y" ||
-            normalizedCode.replace(/;/g, "") === "function(x,y){return(x+y)*2}" ||
-            normalizedCode.replace(/;/g, "") === "function(x,y){return2*(x+y)}" ||
-            normalizedCode.replace(/;/g, "") === "function(x,y){return2*x+2*y}" ||
-            normalizedCode.replace(/;/g, "") === "return((function(x,y){return(x+y)*2}))" ||
-            normalizedCode.replace(/;/g, "") === "return((x,y)=>(x+y)*2)" ||
-            normalizedCode.replace(/;/g, "") === "return((x,y)=>{return(x+y)*2})" ||
-            normalizedCode.replace(/;/g, "") === "return((x,y)=>2*(x+y))" ||
-            normalizedCode.replace(/;/g, "") === "return(function(x,y){return(x+y)*2})" ||
-            normalizedCode.replace(/;/g, "") === "return(x,y)=>(x+y)*2" ||
-            normalizedCode.replace(/;/g, "") === "return(x,y)=>{return(x+y)*2}" ||
-            normalizedCode.replace(/;/g, "") === "return(x,y)=>2*(x+y)" ||
-            normalizedCode.replace(/;/g, "") === "return(x,y)=>2*x+2*y" ||
-            normalizedCode.replace(/;/g, "") === "returnfunction(x,y){return(x+y)*2}" ||
-            normalizedCode.replace(/;/g, "") === "returnfunction(x,y){return2*(x+y)}"
+            programmingCode === "((x,y)=>{return(x+y)*2})" ||
+            programmingCode === "(function(x,y){return(x+y)*2})" ||
+            programmingCode === "(x,y)=>(x+y)*2" ||
+            programmingCode === "(x,y)=>{return(x+y)*2}" ||
+            programmingCode === "(x,y)=>{return2*(x+y)}" ||
+            programmingCode === "(x,y)=>{return2*x+2*y}" ||
+            programmingCode === "(x,y)=>2*(x+y)" ||
+            programmingCode === "(x,y)=>2*x+2*y" ||
+            programmingCode === "function(x,y){return(x+y)*2}" ||
+            programmingCode === "function(x,y){return2*(x+y)}" ||
+            programmingCode === "function(x,y){return2*x+2*y}" ||
+            programmingCode === "return((function(x,y){return(x+y)*2}))" ||
+            programmingCode === "return((x,y)=>(x+y)*2)" ||
+            programmingCode === "return((x,y)=>{return(x+y)*2})" ||
+            programmingCode === "return((x,y)=>2*(x+y))" ||
+            programmingCode === "return(function(x,y){return(x+y)*2})" ||
+            programmingCode === "return(x,y)=>(x+y)*2" ||
+            programmingCode === "return(x,y)=>{return(x+y)*2}" ||
+            programmingCode === "return(x,y)=>2*(x+y)" ||
+            programmingCode === "return(x,y)=>2*x+2*y" ||
+            programmingCode === "returnfunction(x,y){return(x+y)*2}" ||
+            programmingCode === "returnfunction(x,y){return2*(x+y)}"
         ) {
             inputCodeCorrectAndReset();
             return await AchievementHandler.awardAchievement("whats_a_javascript");
+        }
+        if (
+            programmingCode === "returnfunction(x,y)returnx+y,x*yend" ||
+            programmingCode === "returnfunction(x,y)return(x+y),x*yend" ||
+            programmingCode === "returnfunction(x,y)returnx+y,(x*y)end" ||
+            programmingCode === "returnfunction(x,y)return(x+y),(x*y)end" ||
+            programmingCode === "return(function(x,y)returnx+y,x*yend)" ||
+            programmingCode === "return(function(x,y)return(x+y),x*yend)" ||
+            programmingCode === "return(function(x,y)returnx+y,(x*y)end)" ||
+            programmingCode === "return(function(x,y)return(x+y),(x*y)end)"
+        ) {
+            inputCodeCorrectAndReset();
+            return await AchievementHandler.awardAchievement("i_love_lua");
         }
         if (normalizedCode === "ijustwannahearthesound")
             return inputCodeSoundCorrect();
