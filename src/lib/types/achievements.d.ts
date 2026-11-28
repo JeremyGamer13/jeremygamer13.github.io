@@ -22,6 +22,7 @@ declare namespace AchievementTypes {
         | "im_a_teapot"
         | "meet_the_nerd"
         | "cheese_disturbance"
+        | "the_prism_holder"
     /**
      * Represents an achievement.
      */

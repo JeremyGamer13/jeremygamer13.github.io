@@ -198,4 +198,12 @@ export const Achievements = new Map([
         description: "Find and disturb the cheese.",
         note: "whats wrong with you",
     })],
+    ["the_prism_holder", createAchievement({
+        id: "the_prism_holder",
+        name: "The Prism Holder",
+        src: "/assets/images/achievements/the_prism_holder.png",
+        rating: 1,
+        description: "Find the cave.",
+        note: "something suspicious isnt it",
+    })],
 ]);

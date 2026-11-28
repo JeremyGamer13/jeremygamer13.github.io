@@ -64,6 +64,10 @@ class EffectHandler {
     static _contrast = 1;
     static _bloomStdDeviation = 0;
     static _bloomAdditive = 0;
+    static _shake = 0;
+    static _shakeSmack = 0;
+    static _zoom = 1;
+    static _zoomSmack = 1;
 
     static _pulsateBrightness = 1;
     static _pulsateSaturate = 1;
@@ -72,8 +76,22 @@ class EffectHandler {
         if (!this.initialized) return;
 
         // apply filters
+        let transformed = false;
+        const shakeValue = this._shake + this._shakeSmack;
+        const shakeRandom = ((Math.random() - 0.5) * 2) * shakeValue;
+
+        const zoomValue = this._zoom * this._zoomSmack;
+
+        transformed = shakeRandom !== 0 || zoomValue !== 1;
+        if (transformed)
+            document.body.dataset.transformed = true;
+
         this._bloomBlurElement.setAttribute("stdDeviation", this._bloomStdDeviation);
         this._bloomCompositeElement.setAttribute("k3", this._bloomAdditive);
+        this._mainElement.style.transform = `scale(${zoomValue})`
+            + " " + `translateX(${shakeRandom}px)`
+            + " " + `translateY(${shakeRandom}px)`
+            + " " + `rotateZ(${shakeRandom / 2}deg)`;
         this._mainElement.style.filter = `brightness(${this._brightness})`
             + " " + `saturate(${this._saturate})`
             + " " + `contrast(${this._contrast})`
@@ -84,6 +102,8 @@ class EffectHandler {
             + " " + `saturate(${this._pulsateSaturate})`;
         
         // increment/decrement stuff
+        this._shakeSmack *= 0.7 ** delta;
+        this._zoomSmack = 1 + (this._zoomSmack - 1) * (0.7 ** delta);
         this._pulsateBrightness = Math.max(1, this._pulsateBrightness - (delta * 0.05));
         this._pulsateSaturate = Math.max(1, this._pulsateSaturate - (delta * 0.05));
 
@@ -132,8 +152,13 @@ class EffectHandler {
         this._contrast = 1;
         this._bloomStdDeviation = 0;
         this._bloomAdditive = 0;
+        this._shake = 0;
+        this._shakeSmack = 0;
+        this._zoom = 1;
+        this._zoomSmack = 1;
         this._pulsateBrightness = 1;
         this._pulsateSaturate = 1;
+        document.body.dataset.transformed = false;
         if (this._mainElement) {
             this._mainElement.style.transform = "";
             this._mainElement.style.filter = "";
@@ -171,6 +196,20 @@ class EffectHandler {
         this.initialize();
         this._contrast = contrast;
     }
+    static get shake() {
+        return this._shake;
+    }
+    static set shake(shake) {
+        this.initialize();
+        this._shake = shake;
+    }
+    static get zoom() {
+        return this._zoom;
+    }
+    static set zoom(zoom) {
+        this.initialize();
+        this._zoom = zoom;
+    }
 
     /**
      * The strength of the bloom blur
@@ -201,6 +240,20 @@ class EffectHandler {
         this.initialize();
         this._pulsateBrightness += amount;
         this._pulsateSaturate += amount;
+    }
+    /**
+     * Shake the screen like a sudden shake that fades quickly
+     */
+    static smack(amount = 40) {
+        this.initialize();
+        this._shakeSmack += amount;
+    }
+    /**
+     * Zoom suddenly
+     */
+    static zoomSmack(amount = 2) {
+        this.initialize();
+        this._zoomSmack *= amount;
     }
 }
 

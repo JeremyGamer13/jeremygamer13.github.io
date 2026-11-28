@@ -68,10 +68,19 @@
     <p><a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13">
         See the source code for <b>jeremygamer13.github.io</b>
     </a></p>
-    <p class="footer-notice">
-        © 2026 JeremyGamer13 — 
-        <a href="/caniuse">Licensing & Usage</a>
-    </p>
+    <div class="footer-notice">
+        <p>
+            © 2026 JeremyGamer13 — 
+            <a href="/caniuse">Licensing & Usage</a>
+        </p>
+        {#if secretsAppropriate}
+            <p>
+                <a href="/prism">
+                    ?
+                </a>
+            </p>
+        {/if}
+    </div>
 </div>
 
 <style>
@@ -120,8 +129,16 @@
     }
 
     .footer-notice {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+
         font-size: small;
         font-style: italic;
         opacity: 0.7;
+    }
+    .footer-notice p {
+        margin-block-start: 0;
     }
 </style>
