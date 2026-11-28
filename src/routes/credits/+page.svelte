@@ -18,6 +18,21 @@
         src="/cc-assets/images/pfp.png"
         note="JeremyGamer13"
     />
+    <p class="credits-delimiter">Sounds</p>
+    <UserPill
+        name="qubodup"
+        color="#541116"
+        src="https://freesound.org/data/avatars/71/71257_L.jpg"
+        href="https://freesound.org/people/qubodup/"
+        note="CC0 Sounds from freesound.org"
+    />
+    <UserPill
+        name="PenguinMod Sounds Library"
+        color="#002e3d"
+        src="/thirdparty/images/users/penguinmod_sounds.svg"
+        href="https://studio.penguinmod.com/credits.html"
+        note="PenguinMod project sounds"
+    />
     <p class="credits-delimiter">Inspiration</p>
     <UserPill
         name="aster"
@@ -57,6 +72,10 @@
             <a href="https://webamp.org/" target="_blank">Webamp</a>
             and
             <a href="https://butterchurnviz.com/" target="_blank">Butterchurn</a>.
+        </p>
+        <p>
+            Sounds within PenguinMod playables may be from the PenguinMod sounds library,
+            under the <a href="https://github.com/PenguinMod/PenguinMod-ObjectLibraries/blob/main/LICENSE" target="_blank">MIT license</a>.
         </p>
         <p>
             Walk-cycle animations are heavily based on BFDI walk-cycle animations
