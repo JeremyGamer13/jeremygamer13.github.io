@@ -1,3 +1,4 @@
+/* NOTE: THIS WEBSITE DOES NOT CRASH UNPACKAGED PROJECTS! This is just a silly extension i made a while ago and left in the files of the old website so it stays here */
 (function (Scratch) {
     'use strict';
 
