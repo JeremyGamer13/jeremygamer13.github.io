@@ -206,4 +206,23 @@ export const Achievements = new Map([
         description: "Find the cave.",
         note: "something suspicious isnt it",
     })],
+    ["completionist", createAchievement({
+        id: "completionist",
+        name: "Completionist",
+        src: "/assets/images/achievements/completionist.png",
+        rating: 5,
+        description: "Unlock all achievements on any version of the site.",
+        note: "you try too hard",
+        srcAudio: "/cc-assets/audio/achievement_max.mp3",
+        styleName: "color: white;"
+            + "-webkit-text-stroke: 4px transparent;"
+            + "background: linear-gradient(90deg, hsl(0, 100%, 50%), hsl(30, 100%, 50%), hsl(60, 100%, 50%), hsl(90, 100%, 50%), hsl(120, 100%, 50%), hsl(150, 100%, 50%), hsl(180, 100%, 50%), hsl(210, 100%, 50%), hsl(240, 100%, 50%), hsl(270, 100%, 50%), hsl(300, 100%, 50%), hsl(330, 100%, 50%), hsl(360, 100%, 50%));"
+            + "background-clip: text;"
+            + "-webkit-background-clip: text;"
+            + "paint-order: stroke fill;",
+        styleIconBorder: "left: -4px;"
+            + "top: -4px;"
+            + "border: 4px solid transparent;"
+            + "background: linear-gradient(180deg, hsl(0, 100%, 50%), hsl(30, 100%, 50%), hsl(60, 100%, 50%), hsl(90, 100%, 50%), hsl(120, 100%, 50%), hsl(150, 100%, 50%), hsl(180, 100%, 50%), hsl(210, 100%, 50%), hsl(240, 100%, 50%), hsl(270, 100%, 50%), hsl(300, 100%, 50%), hsl(330, 100%, 50%), hsl(360, 100%, 50%)) border-box;",
+    })],
 ]);

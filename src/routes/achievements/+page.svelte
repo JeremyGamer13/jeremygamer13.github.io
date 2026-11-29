@@ -6,6 +6,7 @@
     import Lottie from "$lib/components/Lottie.svelte";
     import Icon from "$lib/components/Icon/Component.svelte";
     
+    import Locale from "$lib/resources/locale.js";
     import { Achievements } from "$lib/resources/achievements/achievements.js";
     import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
 
@@ -23,6 +24,8 @@
     let achievementListContent = $state([]);
     /** @type {string[]} */
     let achievementListUnlocked = $state([]);
+    /** @type {Record<AchievementTypes.AchievementId, AchievementTypes.AchievementSaved>} */
+    let achievementListUnlockedInfo = $state({});
     const achievementSelect = (achievementId) => {
         const achievementData = Achievements.get(achievementId);
         achievement = achievementData;
@@ -37,8 +40,12 @@
         }
     };
     onMount(async () => {
-        const achievementIdsUnlocked = await AchievementHandler.getAchievements();
+        const achievementsUnlocked = await AchievementHandler.getAchievements();
+        const achievementIdsUnlocked = achievementsUnlocked.map(achievement => achievement.id);
         achievementListUnlocked = achievementIdsUnlocked;
+        achievementListUnlockedInfo = {};
+        for (const achievement of achievementsUnlocked)
+            achievementListUnlockedInfo[achievement.id] = achievement;
 
         const achievements = Array.from(Achievements.values());
         achievementListContent = achievements.sort((a, b) => (a.rating - b.rating) || a.name.localeCompare(b.name));
@@ -59,15 +66,20 @@
         <div class="section-achievements">
             <div class="section-achievements-row">
                 <div class="section-achievements-row-icon">
+                    <div
+                        class="section-achievements-row-icon-border"
+                        style={achievement.styleIconBorder}
+                    ></div>
                     <img
                         src={achievement.src}
                         alt={achievement.name}
                         title={achievement.name}
+                        style={achievement.styleIcon}
                     />
                 </div>
                 <div class="section-achievements-row-details">
                     <h1>
-                        <span>{achievement.name}</span>
+                        <span style={achievement.styleName}>{achievement.name}</span>
                         <span>
                             {#if achievementSelected}
                                 {#each Array(achievement.rating) as _}
@@ -89,7 +101,7 @@
                             data-unlocked={achievementListUnlocked.includes(achievement.id)}
                         >
                             {#if achievementListUnlocked.includes(achievement.id)}
-                                You own this achievement.
+                                You own this achievement as of {Locale.timestampToDateWithTime(achievementListUnlockedInfo[achievement.id].date)}.
                             {:else}
                                 You do not own this achievement.
                             {/if}
@@ -173,16 +185,24 @@
         font-size: 24px;
     }
     .section-achievements-row-icon {
+        position: relative;
         width: 150px;
         height: 150px;
         
         flex-shrink: 0;
     }
-    .section-achievements-row-icon img {
+    .section-achievements-row-icon img,
+    .section-achievements-row-icon-border {
+        position: absolute;
+        left: 0;
+        top: 0;
         width: 100%;
         height: 100%;
 
         border-radius: 100%;
+    }
+    .section-achievements-row-icon-border {
+        background: transparent;
     }
     .section-achievements-row-details {
         width: calc(100% - (8px + 150px));

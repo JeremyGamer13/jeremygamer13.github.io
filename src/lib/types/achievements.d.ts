@@ -23,6 +23,7 @@ declare namespace AchievementTypes {
         | "meet_the_nerd"
         | "cheese_disturbance"
         | "the_prism_holder"
+        | "completionist"
     /**
      * Represents an achievement.
      */
@@ -46,11 +47,22 @@ declare namespace AchievementTypes {
         /** Replaces the note field when the achievement is not owned. */
         noteLocked: string|null;
 
+        /** The audio src for this achievement, if unique. */
+        srcAudio: string | null;
         /** The CSS style for the name of this achievement. */
         styleName: string | null;
         /** The CSS style for the icon of this achievement. */
         styleIcon: string | null;
         /** The CSS style for the icon border of this achievement. */
         styleIconBorder: string | null;
+    }
+    /**
+     * Represents a locally saved achievement
+     */
+    interface AchievementSaved {
+        /** The unique identifier for this achievement. */
+        id: AchievementId;
+        /** The date that the achievement was obtained. */
+        date: number;
     }
 }

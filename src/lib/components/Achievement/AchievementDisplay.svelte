@@ -13,8 +13,8 @@
     
     import StoreSettings from "$lib/stores/settings.js";
     
-    const achievementPlaySound = () => {
-        const audio = new Audio("/cc-assets/audio/achievement_get.mp3");
+    const achievementPlaySound = (srcAudio) => {
+        const audio = new Audio(srcAudio || "/cc-assets/audio/achievement_get.mp3");
         audio.volume = 0.25;
         audio.currentTime = 0;
         audio.play();
@@ -24,12 +24,13 @@
     const achievementElements = $state([]);
     const achievementDisplay = async (event) => {
         // NOTE: we need to use a manual reference because Svelte doesnt like us using the achievement reference over ticks
+        /** @type {AchievementTypes.Achievement} */
         const achievement = event.detail;
         const reference = uuidv4();
         
         // add the achievement to the DOM
         achievements.push({ ...achievement, reference });
-        achievementPlaySound();
+        achievementPlaySound(achievement.srcAudio);
         await tick();
 
         // find where the achieevement ended up
@@ -79,15 +80,20 @@
         {#each achievements as achievement, i (achievement.reference)}
             <div class="achievement-column-achievement" style="transform: translateX(calc(100% + 16px));" bind:this={achievementElements[i]}>
                 <div class="achievement-column-achievement-icon">
+                    <div
+                        class="achievement-column-achievement-icon-border"
+                        style={achievement.styleIconBorder}
+                    ></div>
                     <img
                         src={achievement.src}
                         alt={achievement.name}
+                        style={achievement.styleIcon}
                         draggable="false"
                     />
                 </div>
                 <div class="achievement-column-achievement-details">
                     <h1>
-                        <span>{achievement.name}</span>
+                        <span style={achievement.styleName}>{achievement.name}</span>
                         <span>
                             {#each Array(achievement.rating) as _}
                                 <Icon filled="true">star</Icon>
@@ -136,16 +142,24 @@
         font-size: 20px;
     }
     .achievement-column-achievement-icon {
+        position: relative;
         width: 150px;
         height: 150px;
         
         flex-shrink: 0;
     }
-    .achievement-column-achievement-icon img {
+    .achievement-column-achievement-icon img,
+    .achievement-column-achievement-icon-border {
+        position: absolute;
+        left: 0;
+        top: 0;
         width: 100%;
         height: 100%;
 
         border-radius: 100%;
+    }
+    .achievement-column-achievement-icon-border {
+        background: transparent;
     }
     .achievement-column-achievement-details {
         width: calc(100% - (8px + 150px));

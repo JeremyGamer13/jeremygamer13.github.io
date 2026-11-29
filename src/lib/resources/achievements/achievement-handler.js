@@ -22,7 +22,7 @@ const signature = 'amcTEw==';
 class AchievementHandler {
     /**
      * Reads the list of user's achievements
-     * @returns {Promise<AchievementTypes.AchievementId[]>}
+     * @returns {Promise<AchievementTypes.AchievementSaved[]>}
      */
     static async getAchievements() {
         if (!browser) throw new Error("Achievements found in SSR");
@@ -35,46 +35,23 @@ class AchievementHandler {
         return await this._queue.push(action);
     }
     /**
-     * Awards the user with an achievement.
+     * Awards the user with an achievement, and any connected achievements.
      * 
      * Does nothing if the user already has it
      * @param {AchievementTypes.AchievementId} id The achievement ID
-     * @param {boolean?} visual Whether or not to show the achievement display
+     * @param {boolean?} visual Whether or not to show the achievement display (hides connected displays also)
+     * @returns {boolean} false if the user already has it 
      */
     static async awardAchievement(id, visual = true) {
-        if (!id) throw new Error("Invalid ID");
-        if (!Achievements.has(id)) throw new Error("Invalid ID");
-        if (!browser) throw new Error("Achievements found in SSR");
+        const awarded = await this._awardAchievement(id, visual);
+        if (!awarded) return false;
 
-        const action = async () => {
-            await this._setupIfNotDone();
-
-            // check that we dont have this achievement already
-            // NOTE: Apparently some types of encryption can differ even if the key & id are the same so we have to decrypt achievements first
-            const decryptedAchievements = await this._decryptAchievements();
-            if (decryptedAchievements.includes(id))
-                return;
-
-            // encrypt the achievement ID
-            const oldAchievementSettings = get(StoreSettings);
-            const encryptedAchievement = await AESCryptor.encrypt(id, oldAchievementSettings.achievementKey);
-
-            // push the achievement
-            const achievementSettings = get(StoreSettings);
-            StoreSettings.set({
-                ...achievementSettings,
-                achievements: [...new Set([
-                    ...achievementSettings.achievements,
-                    encryptedAchievement
-                ])],
-            });
-
-            if (visual)
-                this.displayAchievement(id);
-        };
-
-        // Lock queue so other achievements cant be added in the middle of us doing things
-        await this._queue.push(action);
+        const achievements = await this.getAchievements();
+        const achievementIds = achievements.map(achievement => achievement.id);
+        // TODO: Check achievementIds for all 4 guardian achievements and give the "all guardians found" achievmeent
+        if (achievementIds.length >= Achievements.size - 1)
+            await this.awardAchievement("completionist", visual);
+        return true;
     }
     /**
      * Display an achievement on-screen
@@ -97,6 +74,50 @@ class AchievementHandler {
     static get _currentOrigin() {
         // NOTE: server should never try to make keys but whatever
         return browser ? location.origin : "serverside";
+    }
+    /**
+     * Awards the user with a single achievement
+     * @private
+     * @param {AchievementTypes.AchievementId} id The achievement ID
+     * @param {boolean?} visual Whether or not to show the achievement display
+     * @returns {Promise<boolean>} false if the user already has it
+     */
+    static async _awardAchievement(id, visual = true) {
+        if (!id) throw new Error("Invalid ID");
+        if (!Achievements.has(id)) throw new Error("Invalid ID");
+        if (!browser) throw new Error("Achievements found in SSR");
+
+        const action = async () => {
+            await this._setupIfNotDone();
+
+            // check that we dont have this achievement already
+            // NOTE: Apparently some types of encryption can differ even if the key & id are the same so we have to decrypt achievements first
+            const decryptedAchievements = await this._decryptAchievements();
+            if (decryptedAchievements.find((achievement) => achievement.id === id))
+                return false;
+
+            // encrypt the achievement
+            const oldAchievementSettings = get(StoreSettings);
+            const achievementSaved = JSON.stringify({ id, date: Date.now() });
+            const encryptedAchievement = await AESCryptor.encrypt(achievementSaved, oldAchievementSettings.achievementKey);
+
+            // push the achievement
+            const achievementSettings = get(StoreSettings);
+            StoreSettings.set({
+                ...achievementSettings,
+                achievements: [
+                    ...achievementSettings.achievements,
+                    encryptedAchievement
+                ],
+            });
+
+            if (visual)
+                this.displayAchievement(id);
+            return true;
+        };
+
+        // Lock queue so other achievements cant be added in the middle of us doing things
+        return await this._queue.push(action);
     }
     /** @private NOTE: A lot of this could definitely be unnecessarily complicated but im proud of it this way so */
     static async _setup() {
@@ -123,12 +144,14 @@ class AchievementHandler {
         if (!hasAchievementKey)
             await this._setup();
     }
-    /** @private Assumes achievements are setup already */
+    /** @private @returns {AchievementTypes.AchievementSaved[]} Assumes achievements are setup already */
     static async _decryptAchievements() {
         const achievementSettings = get(StoreSettings);
         const decryptedAchievements = [];
-        for (const encryptedAchievementId of achievementSettings.achievements)
-            decryptedAchievements.push(await AESCryptor.decrypt(encryptedAchievementId, achievementSettings.achievementKey));
+        for (const encryptedAchievement of achievementSettings.achievements) {
+            const decryptedAchievement = await AESCryptor.decrypt(encryptedAchievement, achievementSettings.achievementKey);
+            decryptedAchievements.push(JSON.parse(decryptedAchievement));
+        }
         return decryptedAchievements;
     }
     /** @private @param {string} origin */

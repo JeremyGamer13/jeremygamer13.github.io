@@ -22,7 +22,7 @@
 
         // check if we can claim
         const achievements = await AchievementHandler.getAchievements();
-        shouldBeAchievable = !achievements.includes("404");
+        shouldBeAchievable = !achievements.find((achievement) => achievement.id === "404");
     });
 </script>
 
