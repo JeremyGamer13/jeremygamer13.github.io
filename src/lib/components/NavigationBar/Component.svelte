@@ -72,10 +72,51 @@
         <span class="navigation-button-text">Home</span>
     </NavigationButton>
     <NavigationButton
+        href="/about"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">About Me</span>
+    </NavigationButton>
+    <NavigationButton
+        href="/caniuse"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Can I Use</span>
+    </NavigationButton>
+    <NavigationButton
         href="/achievements"
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Achievements</span>
+    </NavigationButton>
+    
+    <!-- Projects -->
+    <br />
+    <p class="navigation-menu-title">Projects</p>
+    <NavigationButton
+        href="/projects/walls"
+        data-navigationmenu-separated={true}
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">WALLS</span>
+    </NavigationButton>
+    <NavigationButton
+        href="/projects/exboss"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">E.X. Boss</span>
+    </NavigationButton>
+    <NavigationButton
+        href="/projects/finalprototype"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Final Prototype</span>
+    </NavigationButton>
+    <NavigationButton
+        href="/projects/megashowdown"
+        data-navigationmenu-button={true}
+    >
+        <span class="navigation-button-text">Mega Showdown</span>
     </NavigationButton>
     
     <!-- Socials -->
@@ -88,6 +129,7 @@
         data-navigationmenu-separated={true}
     >
         <span class="navigation-button-text">GitHub</span>
+        <Icon>open_in_new</Icon>
     </NavigationButton>
     <NavigationButton
         href="https://youtube.com/@JeremyGamer13"
@@ -95,6 +137,7 @@
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">YouTube</span>
+        <Icon>open_in_new</Icon>
     </NavigationButton>
     <NavigationButton
         href="https://discord.com/users/462098932571308033"
@@ -102,6 +145,7 @@
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Discord</span>
+        <Icon>open_in_new</Icon>
     </NavigationButton>
     <NavigationButton
         href="https://www.roblox.com/users/92780775/profile"
@@ -109,6 +153,7 @@
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Roblox</span>
+        <Icon>open_in_new</Icon>
     </NavigationButton>
     <NavigationButton
         href="/socials"
