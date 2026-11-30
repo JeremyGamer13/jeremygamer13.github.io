@@ -22,6 +22,7 @@
                 You can use the <i>code</i> for this website under the terms of the
                 <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/LICENSE">Repository LICENSE</a>.
             </li>
+            <!-- TODO: Need to clarify asset licensing under /static/assets because its pretty unclear rn (most of them are MIT or just public domain or "i dont care" licensed) -->
             <li>
                 You can use the <i>drawn assets, music, and other media</i> from this website
                 (all of my <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/tree/main/static/cc-assets">CC (Creative Commons) assets</a>)

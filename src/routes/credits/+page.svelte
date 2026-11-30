@@ -55,6 +55,7 @@
         href="https://gen1x.imsogay.me/"
         note="Hey i wanna make a personal site too"
     />
+    <!-- TODO: devonsoft (goanna & firefox renderer testing) -->
     <!-- TODO: 0Greatness Webring -->
     <!-- <p class="credits-delimiter">Webrings (the rings of the web)</p>
     <UserPill

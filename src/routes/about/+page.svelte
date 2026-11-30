@@ -163,6 +163,7 @@
                 <ul>
                     <li>
                         My favorite games currently are
+                        <!-- TODO: add item asylum -->
                         <a href="https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/" target="_blank">Cult of the Lamb</a>
                         and
                         <a href="https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/" target="_blank">Zenless Zone Zero</a>
@@ -173,6 +174,7 @@
                 </ul>
             </li>
             <li>I like(d) making Roblox games</li>
+            <!-- TODO: maybe apage explaining why? -->
             <li>I like interacting with people with similar personality / traits</li>
             <li>I like playing around with computers, stuff like installing new programs and seeing what they can do</li>
             <li>
@@ -185,15 +187,18 @@
                     <li>
                         I usually listen to Vocaloid and Nerdcore; they make up most of my favorite songs
                     </li>
+                    <!-- TODO: This might be kinda oout of date -->
                     <li>
                         Favorite "normal person" song (currently)?
                         <a href="https://www.youtube.com/watch?v=4JkIs37a2JE" target="_blank">Jamiroquai - Virtual Insanity</a>
                     </li>
+                    <!-- TODO: This might be kinda oout of date -->
                     <li>
                         Favorite Vocaloid song (currently)?
                         <a href="https://www.youtube.com/watch?v=2ALF_3aUgJA" target="_blank">john - rabbit</a>
                         (no i don't speak japanese well at all sorry)
                     </li>
+                    <!-- TODO: This might be kinda oout of date -->
                     <li>
                         Favorite Nerdcore song (currently)?
                         <a href="https://www.youtube.com/watch?v=k80LWbEkqRE" target="_blank">Chazington - NIGHTMARE NIGHTSHIFT</a>
@@ -202,6 +207,7 @@
                 </ul>
             </li>
             <li>I am starting to genuinely try out anime rather than just hear about it (currently watching My Hero Academia, reading Re-Zero)</li>
+            <!-- TODO: my  favoritefood -->
         </ul>
         
         <h1>My Personality</h1>
@@ -243,6 +249,7 @@
     .section-container {
         width: 70%;
         padding: 48px 48px;
+        border-left: 4px solid #444;
         border-right: 4px solid #444;
 
         background: #111111e5;

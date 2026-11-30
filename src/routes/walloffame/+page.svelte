@@ -123,6 +123,8 @@
         href="https://dogeiscut.nekoweb.org/"
         note="Imagine being unc"
     />
+    <!-- TODO: soup -->
+    <!-- TODO: catto -->
     <!-- trollface -->
     {#each Array(20) as _, i}
         {#if i === 7}

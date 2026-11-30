@@ -216,6 +216,9 @@
     </div>
     <div class="section-projects-content">
         {#if showingToggle === "all" || showingToggle === "active"}
+            <!-- TODO: Clamp -->
+            <!-- TODO: Quoton -->
+            <!-- TODO: Jeremy Stream Bot -->
             <Project
                 title="WALLS"
                 thumbnail="/cc-assets/images/projects/thumbnails/walls.png"

@@ -14,6 +14,7 @@ const calculateTransform = (targetElement, mouseX, mouseY, strength, scale) => {
  * Creates a 3D tilt effect attachment that responds to mouse movement.
  * @returns {import('svelte/attachments').Attachment}
  */
+// TODO: Disable this on mobile
 function hover3d(strength = 0.01, scale = 1.2) {
     return (node) => {
         let animationFrame;
