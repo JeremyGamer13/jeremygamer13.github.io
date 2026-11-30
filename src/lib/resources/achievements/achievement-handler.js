@@ -1,8 +1,9 @@
 import { browser } from "$app/env";
 import { get } from "svelte/store";
 
-import { v4 as uuidv4, validate as uuidValidate } from 'uuid';
+import * as base64 from 'base64-js';
 import { AESCryptor } from 'aescryptor-ts';
+import { v4 as uuidv4, validate as uuidValidate } from 'uuid';
 
 import StoreSettings from "#lib/stores/settings.js";
 
@@ -164,13 +165,13 @@ class AchievementHandler {
     static async _generateAchievementKey(origin) {
         // NOTE: We put the signature, a random num from 1-9, then write (random num) bytes of noise
         const noiseAmount = ((uuidv4().split("").map(char => char.charCodeAt(0)).reduce((a, b) => a + b)) % 9) + 1;
-        const encodedNoiseAmount = (new Uint8Array([ noiseAmount ])).toBase64();
+        const encodedNoiseAmount = base64.fromByteArray(new Uint8Array([noiseAmount]));
         const noise = new Uint8Array(noiseAmount);
         for (let i = 0; i < noiseAmount; i++)
             noise[i] = Math.floor(Math.random() * 256);
 
         // <signature><num><noise>
-        const prefix = `${signature}${encodedNoiseAmount}${noise.toBase64()}`;
+        const prefix = `${signature}${encodedNoiseAmount}${base64.fromByteArray(noise)}`;
         const encryptionKey = uuidv4();
 
         // encrypt the origin with the key
@@ -198,7 +199,7 @@ class AchievementHandler {
 
         // grab the noise value (4 chars)
         const encodedNoiseAmount = slicedSignature.slice(0, 4);
-        const encodedNoiseAmountBuffer = Uint8Array.fromBase64(encodedNoiseAmount);
+        const encodedNoiseAmountBuffer = base64.toByteArray(encodedNoiseAmount);
         const noiseAmount = encodedNoiseAmountBuffer[0];
         if (!noiseAmount || noiseAmount < 1 || noiseAmount > 9)
             throw new Error("Invalid noise amount");
@@ -207,7 +208,7 @@ class AchievementHandler {
         const payloadWithNoise = slicedSignature.slice(4);
         if (!payloadWithNoise) throw new Error("No more data beyond noise amount left to read");
         const calculatedNoise = new Uint8Array(noiseAmount);
-        const calculatedNoiseBase64 = calculatedNoise.toBase64();
+        const calculatedNoiseBase64 = base64.fromByteArray(calculatedNoise);
         const skippedPrefix = payloadWithNoise.slice(calculatedNoiseBase64.length);
         if (!skippedPrefix) throw new Error("No more data beyond noise left to read");
 
