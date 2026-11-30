@@ -1,6 +1,6 @@
 <script>
-    import Card from "$lib/components/Card.svelte";
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
     
     /**
      * @typedef {Object} Properties

@@ -1,5 +1,5 @@
 <script>
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     let guardianText = $state(false);
     const guardianClicked = async () => {

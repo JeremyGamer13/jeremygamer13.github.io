@@ -4,7 +4,5 @@ export const prerender = false;
 
 /** @type {import('./$types').LayoutServerLoad} */
 export function load() {
-    error(418, {
-        message: "I'm a teapot",
-    });
+    error(418, "I'm a teapot");
 }

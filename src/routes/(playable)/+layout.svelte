@@ -2,7 +2,7 @@
     import { onMount } from "svelte";
     import { page } from "$app/state";
     
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
     
     let props = $props();
     

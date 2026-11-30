@@ -3,10 +3,10 @@
     import { goto } from '$app/navigation';
 
     // Components
-    import EnterSubmit from "$lib/components/EnterSubmit.svelte.js";
+    import EnterSubmit from "#lib/components/EnterSubmit.svelte.js";
 
-    import delay from "$lib/resources/delay.js";
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import delay from "#lib/resources/delay.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     // achievement for visiting the page triggers when clicking on the input box
     let achievementVisitedTriggered = $state(false);

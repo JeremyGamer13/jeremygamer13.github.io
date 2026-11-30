@@ -1,7 +1,7 @@
 <script>
     import * as cssColor from "@asamuzakjp/css-color";
 
-    import { composeAttachments } from "$lib/resources/compose-attachments";
+    import { composeAttachments } from "#lib/resources/compose-attachments.js";
     
     /**
      * @typedef {Object} Properties

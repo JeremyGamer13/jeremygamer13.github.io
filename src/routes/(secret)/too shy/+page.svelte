@@ -1,6 +1,6 @@
 <script>
-    import delay from "$lib/resources/delay.js";
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import delay from "#lib/resources/delay.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     let guardianState = $state(0);
     let guardianScared = $state(false);

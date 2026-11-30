@@ -2,11 +2,11 @@
     import { onMount } from "svelte";
     
     // Components
-    import Lottie from "$lib/components/Lottie.svelte";
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Lottie from "#lib/components/Lottie.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
 
-    import EffectHandler from "$lib/resources/effects.js";
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import EffectHandler from "#lib/resources/effects.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     const getNumberNotIn = (upToExcluding, list = []) => {
         let result = null;

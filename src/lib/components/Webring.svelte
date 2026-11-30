@@ -1,5 +1,5 @@
 <script>
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
     
     /**
      * @typedef {Object} Properties

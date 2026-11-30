@@ -1,6 +1,6 @@
 <script>
     // Components
-    import GameCard from "$lib/components/GameCard.svelte";
+    import GameCard from "#lib/components/GameCard.svelte";
 
     let gameReady = $state(false);
 </script>

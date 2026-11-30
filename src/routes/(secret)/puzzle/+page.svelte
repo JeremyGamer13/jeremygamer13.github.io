@@ -2,10 +2,10 @@
     import { onMount } from "svelte";
 
     // Components
-    import EnterSubmit from "$lib/components/EnterSubmit.svelte.js";
+    import EnterSubmit from "#lib/components/EnterSubmit.svelte.js";
 
-    import delay from "$lib/resources/delay.js";
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import delay from "#lib/resources/delay.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     /** @type {HTMLDivElement} */
     let background = $state(null);

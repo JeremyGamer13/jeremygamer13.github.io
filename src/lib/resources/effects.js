@@ -1,6 +1,6 @@
 import { v4 as uuidv4 } from 'uuid';
 
-import { requireFullReload } from '$lib/resources/navigation-reload.js';
+import { requireFullReload } from '#lib/resources/navigation-reload.js';
 
 /**
  * @fileoverview Effects to put on the page like just random whatever

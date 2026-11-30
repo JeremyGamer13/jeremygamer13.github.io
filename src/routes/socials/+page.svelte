@@ -2,8 +2,8 @@
     import { onMount } from "svelte";
 
     // Components
-    import Card from "$lib/components/Card.svelte";
-    import UserPill from "$lib/components/UserPill.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import UserPill from "#lib/components/UserPill.svelte";
 </script>
 
 <!-- heasders -->

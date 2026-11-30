@@ -3,9 +3,9 @@
     import { page } from "$app/state";
 
     // Components
-    import Icon from "$lib/components/Icon/Component.svelte";
-    import Achievement404 from "$lib/components/Achievement/Achievement404.svelte";
-    import Achievement418 from "$lib/components/Achievement/Achievement418.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
+    import Achievement404 from "#lib/components/Achievement/Achievement404.svelte";
+    import Achievement418 from "#lib/components/Achievement/Achievement418.svelte";
 
     const errorCustomMessage = (status) => {
         switch (status) {

@@ -1,7 +1,7 @@
-import { browser } from '$app/environment';
+import { browser } from "$app/env";
 import { writable } from 'svelte/store';
 
-import tryCatch from '$lib/resources/try-catch';
+import tryCatch from '#lib/resources/try-catch.js';
 
 /**
  * @type {StoreSettingsInterface}

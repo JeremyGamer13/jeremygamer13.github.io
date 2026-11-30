@@ -1,6 +1,6 @@
 <script>
     // Components
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
     
     let props = $props();
 </script>

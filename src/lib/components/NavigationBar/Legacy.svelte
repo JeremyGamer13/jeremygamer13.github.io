@@ -1,7 +1,7 @@
 <script>
     import { onMount } from 'svelte';
 
-    import stateApplication from '$lib/state/app.svelte.js';
+    import stateApplication from '#lib/state/app.svelte.js';
     
     let props = $props();
 </script>

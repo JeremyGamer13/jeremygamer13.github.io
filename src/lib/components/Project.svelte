@@ -1,7 +1,7 @@
 <script>
-    import Card from "$lib/components/Card.svelte";
-    import Hover3D from "$lib/components/Hover3D.svelte.js";
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import Hover3D from "#lib/components/Hover3D.svelte.js";
+    import Icon from "#lib/components/Icon/Component.svelte";
     
     /**
      * @typedef {Object} Properties

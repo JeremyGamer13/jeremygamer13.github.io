@@ -1,8 +1,8 @@
 <script>
     // Components
-    import Card from "$lib/components/Card.svelte";
-    import Icon from "$lib/components/Icon/Component.svelte";
-    import SliderDisplay from "$lib/components/SliderDisplay.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
+    import SliderDisplay from "#lib/components/SliderDisplay.svelte";
 </script>
 
 <!-- sliders -->

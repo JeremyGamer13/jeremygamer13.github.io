@@ -1,7 +1,7 @@
 <script>
     import { onMount } from "svelte";
     
-    import { timeLocal, timeMountainTime } from "$lib/resources/time";
+    import { timeLocal, timeMountainTime } from "#lib/resources/time.js";
 
     let timeCurrentlyLocal = $state(timeLocal());
     let timeCurrentlyMountainTime = $state(timeMountainTime());

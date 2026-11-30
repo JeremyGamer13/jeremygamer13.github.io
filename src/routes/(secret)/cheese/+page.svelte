@@ -1,5 +1,5 @@
 <script>
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     let cheeseText = $state(false);
     const cheeseClicked = async () => {

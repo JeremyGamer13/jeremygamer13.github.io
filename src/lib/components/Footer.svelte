@@ -1,10 +1,10 @@
 <script>
     import { page } from "$app/state";
 
-    import Webring from "$lib/components/Webring.svelte";
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Webring from "#lib/components/Webring.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
 
-    import stateLegacy from "$lib/state/legacy.svelte";
+    import stateLegacy from "#lib/state/legacy.svelte.js";
 
     let webringsAppropriate = $state(true);
     let secretsAppropriate = $state(true);

@@ -1,13 +1,13 @@
-import { browser } from "$app/environment";
+import { browser } from "$app/env";
 import { get } from "svelte/store";
 
 import { v4 as uuidv4, validate as uuidValidate } from 'uuid';
 import { AESCryptor } from 'aescryptor-ts';
 
-import StoreSettings from "$lib/stores/settings.js";
+import StoreSettings from "#lib/stores/settings.js";
 
-import Queue from "$lib/resources/queue.js";
-import { Achievements } from "$lib/resources/achievements/achievements.js";
+import Queue from "#lib/resources/queue.js";
+import { Achievements } from "#lib/resources/achievements/achievements.js";
 
 // NOTE: new Uint8Array([0x6a, 0x67, 0x13, 0x13])
 const signature = 'amcTEw==';

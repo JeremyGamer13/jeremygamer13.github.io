@@ -18,7 +18,7 @@
     };
     onMount(async () => {
         // import
-        AchievementHandler = (await import("$lib/resources/achievements/achievement-handler.js")).default;
+        AchievementHandler = (await import("#lib/resources/achievements/achievement-handler.js")).default;
 
         // check if we can claim
         const achievements = await AchievementHandler.getAchievements();

@@ -2,9 +2,9 @@
     import { onMount } from "svelte";
 
     // Components
-    import Card from "$lib/components/Card.svelte";
-    import UserPill from "$lib/components/UserPill.svelte";
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import UserPill from "#lib/components/UserPill.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
 </script>
 
 <main>

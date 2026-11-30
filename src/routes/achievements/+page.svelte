@@ -2,13 +2,13 @@
     import { onMount } from "svelte";
 
     // Components
-    import Card from "$lib/components/Card.svelte";
-    import Lottie from "$lib/components/Lottie.svelte";
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import Lottie from "#lib/components/Lottie.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
     
-    import Locale from "$lib/resources/locale.js";
-    import { Achievements } from "$lib/resources/achievements/achievements.js";
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import Locale from "#lib/resources/locale.js";
+    import { Achievements } from "#lib/resources/achievements/achievements.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     /** @type {AchievementTypes.Achievement} */
     let achievement = $state({

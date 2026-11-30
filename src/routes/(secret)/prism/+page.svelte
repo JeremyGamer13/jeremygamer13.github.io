@@ -1,8 +1,8 @@
 <script>
     import { onMount } from "svelte";
 
-    import EffectHandler from "$lib/resources/effects.js";
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import EffectHandler from "#lib/resources/effects.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
 
     let prismText = $state(false);
     const prismCrackEffect = () => {

@@ -3,17 +3,17 @@
     import { beforeNavigate } from '$app/navigation';
 
     // Components
-    import Footer from "$lib/components/Footer.svelte";
-    import AchievementDisplay from "$lib/components/Achievement/AchievementDisplay.svelte";
-    import NavigationBar from "$lib/components/NavigationBar/Component.svelte";
-    import NavigationBarLegacy from "$lib/components/NavigationBar/Legacy.svelte";
+    import Footer from "#lib/components/Footer.svelte";
+    import AchievementDisplay from "#lib/components/Achievement/AchievementDisplay.svelte";
+    import NavigationBar from "#lib/components/NavigationBar/Component.svelte";
+    import NavigationBarLegacy from "#lib/components/NavigationBar/Legacy.svelte";
 
-    import { consumeFullReload } from '$lib/resources/navigation-reload.js';
+    import { consumeFullReload } from '#lib/resources/navigation-reload.js';
     
-    import stateLegacy from '$lib/state/legacy.svelte.js';
-    import stateApplication from '$lib/state/app.svelte.js';
+    import stateLegacy from '#lib/state/legacy.svelte.js';
+    import stateApplication from '#lib/state/app.svelte.js';
     
-    import StoreSettings from "$lib/stores/settings.js";
+    import StoreSettings from "#lib/stores/settings.js";
 
     let props = $props();
 
@@ -70,6 +70,8 @@
     // full reload if SPA is borked by effects or other stuff
     // DISCLOSURE: ai generate
     beforeNavigate((navigation) => {
+        // NOTE: shallow doesnt replace the page
+        if (navigation.shallow && navigation.type === 'goto') return;
         if (consumeFullReload()) {
             window.location.href = navigation.to.url.href;
         }

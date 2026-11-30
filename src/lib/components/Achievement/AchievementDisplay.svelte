@@ -4,14 +4,14 @@
     import { v4 as uuidv4 } from 'uuid';
 
     // Components
-    import Icon from "$lib/components/Icon/Component.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
 
-    import delay from "$lib/resources/delay.js";
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import delay from "#lib/resources/delay.js";
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
     
-    import stateApplication from '$lib/state/app.svelte.js';
+    import stateApplication from '#lib/state/app.svelte.js';
     
-    import StoreSettings from "$lib/stores/settings.js";
+    import StoreSettings from "#lib/stores/settings.js";
     
     const achievementPlaySound = (srcAudio) => {
         const audio = new Audio(srcAudio || "/cc-assets/audio/achievement_get.mp3");

@@ -2,7 +2,7 @@
     import { onMount } from "svelte";
 
     // Components
-    import Card from "$lib/components/Card.svelte";
+    import Card from "#lib/components/Card.svelte";
 </script>
 
 <div class="section-allowed">

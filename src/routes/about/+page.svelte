@@ -2,10 +2,10 @@
     import { onMount } from "svelte";
 
     // Components
-    import Card from "$lib/components/Card.svelte";
-    import Footer from "$lib/components/Footer.svelte";
-    import Icon from "$lib/components/Icon/Component.svelte";
-    import SliderDisplay from "$lib/components/SliderDisplay.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import Footer from "#lib/components/Footer.svelte";
+    import Icon from "#lib/components/Icon/Component.svelte";
+    import SliderDisplay from "#lib/components/SliderDisplay.svelte";
 
     import PersonalitySliders from "./PersonalitySliders.svelte";
 </script>

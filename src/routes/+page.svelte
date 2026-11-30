@@ -2,20 +2,20 @@
     import { onMount, tick } from "svelte";
 
     // Components
-    import Card from "$lib/components/Card.svelte";
-    import Footer from "$lib/components/Footer.svelte";
-    import Lottie from "$lib/components/Lottie.svelte";
-    import Project from "$lib/components/Project.svelte";
-    import Hover3d from "$lib/components/Hover3D.svelte.js";
-    import Icon from "$lib/components/Icon/Component.svelte";
-    import ClockJeremy from "$lib/components/ClockJeremy.svelte";
-    import Webamp from "$lib/components/Webamp/Component.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import Footer from "#lib/components/Footer.svelte";
+    import Lottie from "#lib/components/Lottie.svelte";
+    import Project from "#lib/components/Project.svelte";
+    import Hover3d from "#lib/components/Hover3D.svelte.js";
+    import Icon from "#lib/components/Icon/Component.svelte";
+    import ClockJeremy from "#lib/components/ClockJeremy.svelte";
+    import Webamp from "#lib/components/Webamp/Component.svelte";
 
-    import EffectHandler from "$lib/resources/effects.js";
-    import { requireFullReload } from '$lib/resources/navigation-reload.js';
-    import AchievementHandler from "$lib/resources/achievements/achievement-handler.js";
+    import EffectHandler from "#lib/resources/effects.js";
+    import { requireFullReload } from '#lib/resources/navigation-reload.js';
+    import AchievementHandler from "#lib/resources/achievements/achievement-handler.js";
     
-    import stateLegacy from '$lib/state/legacy.svelte.js';
+    import stateLegacy from '#lib/state/legacy.svelte.js';
 
     // webamp display
     let webampDisplay = $state(false);
