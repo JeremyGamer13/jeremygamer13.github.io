@@ -27,6 +27,13 @@
         note="CC0 Sounds from freesound.org"
     />
     <UserPill
+        name="SilverDubloons"
+        color="#541116"
+        src="https://freesound.org/data/avatars/15868/15868577_L.jpg"
+        href="https://freesound.org/people/SilverDubloons/"
+        note="CC0 Sounds from freesound.org"
+    />
+    <UserPill
         name="PenguinMod Sounds Library"
         color="#002e3d"
         src="/thirdparty/images/users/penguinmod_sounds.svg"

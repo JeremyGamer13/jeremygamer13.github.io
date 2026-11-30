@@ -48,7 +48,13 @@ class AchievementHandler {
 
         const achievements = await this.getAchievements();
         const achievementIds = achievements.map(achievement => achievement.id);
-        // TODO: Check achievementIds for all 4 guardian achievements and give the "all guardians found" achievmeent
+        if (
+            achievementIds.includes("too_shy_to_meet_her")
+            && achievementIds.includes("finky_dinky")
+            && achievementIds.includes("lumbys_friend")
+            && achievementIds.includes("im_gonna_watch_him_sleep")
+        )
+            await this.awardAchievement("found_them_all", visual);
         if (achievementIds.length >= Achievements.size - 1)
             await this.awardAchievement("completionist", visual);
         return true;

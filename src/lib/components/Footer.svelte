@@ -4,6 +4,8 @@
     import Webring from "$lib/components/Webring.svelte";
     import Icon from "$lib/components/Icon/Component.svelte";
 
+    import stateLegacy from "$lib/state/legacy.svelte";
+
     let webringsAppropriate = $state(true);
     let secretsAppropriate = $state(true);
     const rerenderElements = () => {
@@ -41,6 +43,9 @@
         <div class="footer-column">
             <span class="footer-column-title">Informational</span>
             <a href="/credits">Credits</a>
+            {#if secretsAppropriate && stateLegacy.enabled}
+                <a href="/oracle">The Oracle</a>
+            {/if}
             <a href="/terms">Terms of Service</a>
             <a href="/privacy">Privacy Policy</a>
             <a href="/disclaimer">General Disclaimer</a>

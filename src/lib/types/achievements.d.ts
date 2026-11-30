@@ -24,6 +24,11 @@ declare namespace AchievementTypes {
         | "cheese_disturbance"
         | "the_prism_holder"
         | "completionist"
+        | "too_shy_to_meet_her"
+        | "finky_dinky"
+        | "lumbys_friend"
+        | "im_gonna_watch_him_sleep"
+        | "found_them_all"
     /**
      * Represents an achievement.
      */

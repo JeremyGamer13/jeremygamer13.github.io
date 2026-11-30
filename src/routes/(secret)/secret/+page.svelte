@@ -1,5 +1,6 @@
 <script>
     import { onMount } from "svelte";
+    import { goto } from '$app/navigation';
 
     // Components
     import EnterSubmit from "$lib/components/EnterSubmit.svelte.js";
@@ -121,6 +122,10 @@
                 await delay(1000);
                 await AchievementHandler.awardAchievement("jake");
             };
+        }
+        if (normalizedCode === "tooshy") {
+            inputCodeCorrectAndReset();
+            return await goto('/too shy');
         }
         
         return inputCodeSoundIncorrect();

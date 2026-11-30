@@ -104,8 +104,8 @@ class EffectHandler {
         // increment/decrement stuff
         this._shakeSmack *= 0.7 ** delta;
         this._zoomSmack = 1 + (this._zoomSmack - 1) * (0.7 ** delta);
-        this._pulsateBrightness = Math.max(1, this._pulsateBrightness - (delta * 0.05));
-        this._pulsateSaturate = Math.max(1, this._pulsateSaturate - (delta * 0.05));
+        this._pulsateBrightness = 1 + (this._pulsateBrightness - 1) * (0.95 ** delta);
+        this._pulsateSaturate = 1 + (this._pulsateSaturate - 1) * (0.95 ** delta);
 
         // NOTE: If _scheduleFrame is never reached then the loop breaks
         this._scheduleFrame();

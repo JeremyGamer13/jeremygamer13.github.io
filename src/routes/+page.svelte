@@ -177,7 +177,7 @@
         </p>
         <ClockJeremy />
         {#if funLegacyApplied}
-            <p>if you ever get the chance, dont type banana! (worst mistake ever)</p>
+            <p>if you ever get the chance, dont type <span class="hint">banana</span>! (worst mistake ever)</p>
         {/if}
         <p style="text-align:center;">
             <button class="section-intro-content-modifier" onclick={funBloomApply}>✨</button>
@@ -395,6 +395,11 @@
 <div style="height: 20px"></div>
 
 <style>
+    .hint {
+        text-decoration: underline dotted;
+        cursor: help;
+    }
+
     .section-background {
         position: fixed;
         left: 0;

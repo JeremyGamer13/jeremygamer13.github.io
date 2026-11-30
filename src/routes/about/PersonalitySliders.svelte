@@ -18,7 +18,7 @@
 <SliderDisplay color="#008" header="Morning person 🢀🢂 Night owl"
 value="100" styleSlider="width:105%">
     <p>
-        You could offer me 1 thousand dollars or the ability to never sleep and be perfectly fine and im choosing the latter.
+        You could offer me 1 thousand dollars or the ability to never <span class="hint">sleep</span> and be perfectly fine and im choosing the latter.
         I do still prefer light mode way over dark mode though
     </p>
 </SliderDisplay>
@@ -80,3 +80,10 @@ value="-683" styleSlider="width:107%;transform:translateX(-7%)">
 <SliderDisplay color="#902" header="I think im normal 🢀🢂 I think im weird" value="82">
     <p>I am probably very weird, not sure if i should be proud of that or not. I dont think i share many things in common with most people</p>
 </SliderDisplay>
+
+<style>
+    .hint {
+        text-decoration: underline dotted;
+        cursor: help;
+    }
+</style>

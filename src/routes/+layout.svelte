@@ -52,6 +52,12 @@
             || page.url.pathname === "/nerd"
             || page.url.pathname === "/cheese"
             || page.url.pathname === "/prism"
+            || page.url.pathname === "/oracle"
+            || page.url.pathname === "/finky"
+            || page.url.pathname === "/banana"
+            || page.url.pathname === "/sleep"
+            || page.url.pathname === "/too shy"
+            || page.url.pathname === "/too%20shy"
             || page.url.pathname === "/epicfood"
         ) {
             navigationBar = false;
