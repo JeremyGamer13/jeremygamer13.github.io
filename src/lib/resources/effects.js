@@ -21,6 +21,7 @@ class EffectHandler {
         console.log("EffectHandler triggered!");
         requireFullReload();
         this.reset();
+        this._fillSupports();
 
         // target the main element cuz body itself doesnt work
         this._mainElement = document.body.querySelector("main");
@@ -44,6 +45,8 @@ class EffectHandler {
     /** @private */
     static _lastTimestamp = 0;
     /** @private */
+    static _supports = {};
+    /** @private */
     static _scheduleFrame() {
         this._animationFrame = requestAnimationFrame((timestamp) => {
             if (!this.initialized) return;
@@ -53,8 +56,21 @@ class EffectHandler {
             this._update(delta);
         });
     }
+    /** @private */
+    static _fillSupports() {
+        const isGecko = navigator.userAgent.includes('Gecko/') && !navigator.userAgent.includes('like Gecko');
+        const isGoanna = navigator.userAgent.includes("Goanna/");
+        const isWebKit = navigator.userAgent.includes("AppleWebKit/");
+
+        this._supports = {};
+        // NOTE: As of now, Goanna/6.7 and Firefox/158.0 dont play nicely with mixed filters & url() filters
+        // NOTE: Not sure if WebKit renders bloom with extreme lag or not? (playwright's webkit on Windows does.) if it does then we should also disable it there
+        this._supports.bloom = !(isGecko || isGoanna);
+    }
 
     // EFFECTS
+    static _transformed = false;
+
     static _bloomId = "";
     static _bloomBlurElement = null;
     static _bloomCompositeElement = null;
@@ -83,8 +99,10 @@ class EffectHandler {
         const zoomValue = this._zoom * this._zoomSmack;
 
         transformed = shakeRandom !== 0 || zoomValue !== 1;
-        if (transformed)
+        if (transformed && !this._transformed) {
+            this._transformed = true;
             document.body.dataset.transformed = true;
+        }
 
         this._bloomBlurElement.setAttribute("stdDeviation", this._bloomStdDeviation);
         this._bloomCompositeElement.setAttribute("k3", this._bloomAdditive);
@@ -96,7 +114,7 @@ class EffectHandler {
             + " " + `saturate(${this._saturate})`
             + " " + `contrast(${this._contrast})`
             // bloom
-            + " " + `url(#${this._bloomId})`
+            + " " + (!this._supports.bloom ? "" : `url(#${this._bloomId})`)
             // pulsate
             + " " + `brightness(${this._pulsateBrightness})`
             + " " + `saturate(${this._pulsateSaturate})`;
@@ -147,6 +165,7 @@ class EffectHandler {
      * Undoes intialization
      */
     static reset() {
+        this._transformed = false;
         this._brightness = 1;
         this._saturate = 1;
         this._contrast = 1;
