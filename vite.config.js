@@ -19,6 +19,9 @@ export default defineConfig({
                 precompress: true,
                 strict: true
             }),
+            paths: {
+                origin: 'https://jeremygamer13.github.io',
+            },
             prerender: {
                 handleHttpError: "warn"
             }

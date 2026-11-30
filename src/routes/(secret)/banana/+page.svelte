@@ -14,9 +14,6 @@
     };
 </script>
 
-<svelte:head>
-    <title>not what i meant</title>
-</svelte:head>
 <main>
     {#if guardianText}
         <h1>spidor</h1>

@@ -147,9 +147,6 @@
     };
 </script>
 
-<svelte:head>
-    <title>The Oracle</title>
-</svelte:head>
 <main>
     {#if oracleText}
         <h1>{@html oracleText}</h1>

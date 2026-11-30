@@ -15,9 +15,6 @@
     };
 </script>
 
-<svelte:head>
-    <title>the nerd</title>
-</svelte:head>
 <main>
     {#if nerdText}
         <h1>boy what the</h1>

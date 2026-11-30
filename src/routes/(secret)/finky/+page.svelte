@@ -14,9 +14,6 @@
     };
 </script>
 
-<svelte:head>
-    <title>hmmm</title>
-</svelte:head>
 <main>
     {#if guardianText}
         <h1>hello there!</h1>

@@ -68,10 +68,6 @@
     });
 </script>
 
-<svelte:head>
-    <title>The Prism</title>
-</svelte:head>
-
 <main>
     <div class="prism-gradient"></div>
     <button onclick={prismCrackClicked}>

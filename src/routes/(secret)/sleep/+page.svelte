@@ -8,9 +8,6 @@
     };
 </script>
 
-<svelte:head>
-    <title>sleepy sleepy</title>
-</svelte:head>
 <main>
     {#if guardianText}
         <h1>you're being weird here</h1>

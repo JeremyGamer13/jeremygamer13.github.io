@@ -6,10 +6,9 @@
     import Footer from "#lib/components/Footer.svelte";
     import Lottie from "#lib/components/Lottie.svelte";
     import Project from "#lib/components/Project.svelte";
-    import Hover3d from "#lib/components/Hover3D.svelte.js";
     import Icon from "#lib/components/Icon/Component.svelte";
-    import ClockJeremy from "#lib/components/ClockJeremy.svelte";
     import Webamp from "#lib/components/Webamp/Component.svelte";
+    import ClockJeremy from "#lib/components/ClockJeremy.svelte";
 
     import EffectHandler from "#lib/resources/effects.js";
     import { requireFullReload } from '#lib/resources/navigation-reload.js';

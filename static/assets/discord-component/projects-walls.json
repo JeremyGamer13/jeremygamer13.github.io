@@ -1,0 +1,39 @@
+{
+    "component": {
+        "type": 17,
+        "accent_color": 16767663,
+        "components": [
+            {
+                "type": 10,
+                "content": "# WALLS\nA Roblox game where you travel through a facility filled with characters created for horror experiences that try to attack you."
+            },
+            {
+                "type": 12,
+                "items": [
+                    {
+                        "media": {
+                            "url": "https://jeremygamer13.github.io/cc-assets/images/projects/thumbnails/walls.png"
+                        }
+                    }
+                ]
+            },
+            {
+                "type": 1,
+                "components": [
+                    {
+                        "type": 2,
+                        "style": 5,
+                        "label": "Play on Roblox",
+                        "url": "https://www.roblox.com/games/11219669059"
+                    },
+                    {
+                        "type": 2,
+                        "style": 5,
+                        "label": "See details",
+                        "url": "https://jeremygamer13.github.io/projects/walls"
+                    }
+                ]
+            }
+        ]
+    }
+}

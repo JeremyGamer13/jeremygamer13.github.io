@@ -25,9 +25,6 @@
     };
 </script>
 
-<svelte:head>
-    <title>wow!</title>
-</svelte:head>
 <main>
     {#if guardianState >= 1 && guardianState <= 2}
         <h1>{guardianState === 1 ? "shes so shy! maybe click on her again?" : "cmon, let her see your face!"}</h1>

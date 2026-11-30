@@ -20,9 +20,6 @@
     };
 </script>
 
-<svelte:head>
-    <title>cheese</title>
-</svelte:head>
 <main>
     {#if cheeseText}
         <h1>Don't disturb him!</h1>

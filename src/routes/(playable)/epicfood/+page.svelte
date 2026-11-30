@@ -5,9 +5,6 @@
     let gameReady = $state(false);
 </script>
 
-<svelte:head>
-    <title>epic food simulator</title>
-</svelte:head>
 <main data-card={!gameReady}>
     {#if !gameReady}
         <GameCard

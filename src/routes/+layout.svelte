@@ -16,6 +16,11 @@
     import StoreSettings from "#lib/stores/settings.js";
 
     let props = $props();
+    let pageMetadata = $derived({ ...(page?.data?.metadata || {}) });
+    const absoluteUrl = (pathname) => {
+        const urlObj = new URL(pathname, page.url.origin);
+        return urlObj.href;
+    };
 
     // some pages should avoid rendering the navbar & footer like Seecrets eyes emoji
     let navigationBar = $state(true);
@@ -80,6 +85,38 @@
     });
 </script>
 
+<!-- SEO; pages can opt-in with +page.js -->
+<svelte:head>
+    <link rel="canonical" href={absoluteUrl(page.url.pathname)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="JeremyGamer13" />
+    <meta property="og:url" content={absoluteUrl(page.url.pathname)} />
+    <meta name="twitter:url" content={absoluteUrl(page.url.pathname)} />
+    <meta name="twitter:card" content={pageMetadata.hrefImageCard ? "summary_large_image" : "summary"} />
+
+    <link rel="icon" href={absoluteUrl(pageMetadata.hrefImageFavicon || "/favicon.png")} />
+    <meta name="theme-color" content={pageMetadata.colorTheme || "#ffaa00"} />
+
+    <title>{pageMetadata.title || "JeremyGamer13"}</title>
+    <meta name="title" content={pageMetadata.title || "JeremyGamer13"} />
+    <meta property="og:title" content={pageMetadata.title || "JeremyGamer13"} />
+    <meta name="twitter:title" content={pageMetadata.title || "JeremyGamer13"} />
+        
+    {#if pageMetadata.description}
+        <meta name="description" content={pageMetadata.description} />
+        <meta property="og:description" content={pageMetadata.description} />
+        <meta name="twitter:description" content={pageMetadata.description} />
+    {/if}
+    {#if pageMetadata.hrefImageCard}
+        <meta property="og:image" content={absoluteUrl(pageMetadata.hrefImageCard)} />
+		<meta name="twitter:image" content={absoluteUrl(pageMetadata.hrefImageCard)} />
+    {/if}
+
+    {#if pageMetadata.hrefDiscordComponent}
+        <link rel="discord:component-embed" type="application/json" href={absoluteUrl(pageMetadata.hrefDiscordComponent)} />
+    {/if}
+</svelte:head>
+<!-- the actual page -->
 <main data-legacy={stateLegacy.enabled}>
     <div class="app-background"></div>
     {#if navigationBar}
