@@ -13303,7 +13303,6 @@ Also minimized a lot of stuff only used in the editor
       }
 
       tickRate = 30;
-      // todo: delete joins?
     }
 
     /**

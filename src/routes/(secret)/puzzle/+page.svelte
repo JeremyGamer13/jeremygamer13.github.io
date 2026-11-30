@@ -87,7 +87,6 @@
     };
     
     const inputCodeSubmission = async () => {
-        // TODO:  answer & achievemnet
         if (inputCodeWaiting) {
             // add both numbers to the total, and subtract the last number used
             let answer = 0;
