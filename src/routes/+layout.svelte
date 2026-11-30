@@ -71,10 +71,12 @@
     // DISCLOSURE: ai generate
     beforeNavigate((navigation) => {
         // NOTE: shallow doesnt replace the page
-        if (navigation.shallow && navigation.type === 'goto') return;
-        if (consumeFullReload()) {
-            window.location.href = navigation.to.url.href;
-        }
+        if (navigation.shallow) return;
+        
+        const destination = navigation.to?.url;
+        if (!destination) return;
+        if (!consumeFullReload()) return;
+        window.location.assign(destination.href);
     });
 </script>
 
