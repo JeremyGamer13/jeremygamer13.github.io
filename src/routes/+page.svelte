@@ -3,7 +3,6 @@
 
     // Components
     import Card from "#lib/components/Card.svelte";
-    import Footer from "#lib/components/Footer.svelte";
     import Lottie from "#lib/components/Lottie.svelte";
     import Project from "#lib/components/Project.svelte";
     import Icon from "#lib/components/Icon/Component.svelte";
