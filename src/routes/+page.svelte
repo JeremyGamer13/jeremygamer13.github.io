@@ -153,7 +153,7 @@
             <div class="section-intro-content-socials-buttons">
                 {#snippet socialButton(name, href)}
                     <a href={href} target="_blank" class="section-intro-content-socials-link">
-                        <button>
+                        <button tabindex="-1">
                             <img
                                 src={`thirdparty/images/logos/${name.toLowerCase()}.svg`}
                                 alt={name}

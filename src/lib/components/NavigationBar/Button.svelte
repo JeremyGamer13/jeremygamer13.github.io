@@ -2,13 +2,13 @@
     // Components
     import Icon from "#lib/components/Icon/Component.svelte";
     
-    let props = $props();
+    let { tabindex, ...props } = $props();
 </script>
 
 {#snippet button(href)}
     <button
         class={`button-${href ? "href" : "alone"}`}
-        tabindex={href ? "-1" : "0"}
+        tabindex={href ? "-1" : tabindex}
         data-jg-navigationbutton-button={true}
         data-jg-navigationbutton-button-alone={!href}
         data-jg-navigationbutton-button-href={href}
@@ -22,6 +22,7 @@
     <a
         href={props.href}
         target={props.target}
+        tabindex={tabindex}
         data-jg-navigationbutton-link={true}
     >
         {@render button(props.href)}

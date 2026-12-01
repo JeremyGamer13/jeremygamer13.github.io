@@ -60,12 +60,17 @@
     data-visible={navigationMenuOpen}
     onclick={closeNavigationMenu}
 ></div>
-<!-- TODO: These elements shiuldnt be tabbable when not visible -->
-<div class="navigation-menu" data-visible={navigationMenuOpen}>
+<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+<div
+    class="navigation-menu"
+    tabindex={navigationMenuOpen ? "0" : "-1"}
+    data-visible={navigationMenuOpen}
+>
     <!-- Pages -->
     <p class="navigation-menu-title">Pages</p>
     <NavigationButton
         href="/"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
         data-navigationmenu-separated={true}
     >
@@ -73,18 +78,21 @@
     </NavigationButton>
     <NavigationButton
         href="/about"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">About Me</span>
     </NavigationButton>
     <NavigationButton
         href="/caniuse"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Can I Use</span>
     </NavigationButton>
     <NavigationButton
         href="/achievements"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Achievements</span>
@@ -95,6 +103,7 @@
     <p class="navigation-menu-title">Projects</p>
     <NavigationButton
         href="/projects/walls"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-separated={true}
         data-navigationmenu-button={true}
     >
@@ -102,18 +111,21 @@
     </NavigationButton>
     <NavigationButton
         href="/projects/exboss"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">E.X. Boss</span>
     </NavigationButton>
     <NavigationButton
         href="/projects/finalprototype"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Final Prototype</span>
     </NavigationButton>
     <NavigationButton
         href="/projects/megashowdown"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Mega Showdown</span>
@@ -125,6 +137,7 @@
     <NavigationButton
         href="https://github.com/JeremyGamer13"
         target="_blank"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
         data-navigationmenu-separated={true}
     >
@@ -134,6 +147,7 @@
     <NavigationButton
         href="https://youtube.com/@JeremyGamer13"
         target="_blank"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">YouTube</span>
@@ -142,6 +156,7 @@
     <NavigationButton
         href="https://discord.com/users/462098932571308033"
         target="_blank"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Discord</span>
@@ -150,6 +165,7 @@
     <NavigationButton
         href="https://www.roblox.com/users/92780775/profile"
         target="_blank"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">Roblox</span>
@@ -157,6 +173,7 @@
     </NavigationButton>
     <NavigationButton
         href="/socials"
+        tabindex={navigationMenuOpen ? "0" : "-1"}
         data-navigationmenu-button={true}
     >
         <span class="navigation-button-text">(more...)</span>

@@ -55,7 +55,13 @@
         href="https://gen1x.imsogay.me/"
         note="Hey i wanna make a personal site too"
     />
-    <!-- TODO: devonsoft (goanna & firefox renderer testing) -->
+    <UserPill
+        name="devonSoft"
+        color="#244a2b"
+        src="/thirdparty/images/users/devonSoft.png"
+        href="https://devonsoft.nekoweb.org/"
+        note="Notifying about Goanna & Firefox debugging"
+    />
     <!-- TODO: 0Greatness Webring -->
     <!-- <p class="credits-delimiter">Webrings (the rings of the web)</p>
     <UserPill

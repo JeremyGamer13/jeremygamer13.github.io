@@ -45,7 +45,7 @@
         color="#4a4721"
         src="/thirdparty/images/users/n0_wT0.jpg"
         href="https://www.youtube.com/@n0_wT0"
-        note="worlds biggest geek"
+        note="worlds biggest larping geek"
     />
     <UserPill
         name="luvminks"
@@ -123,8 +123,20 @@
         href="https://dogeiscut.nekoweb.org/"
         note="Imagine being unc"
     />
-    <!-- TODO: soup -->
-    <!-- TODO: catto -->
+    <UserPill
+        name="the-can-of-soup"
+        color="#4a2424"
+        src="https://github.com/the-can-of-soup.png"
+        href="https://github.com/the-can-of-soup"
+        note="The no penguinslop person"
+    />
+    <UserPill
+        name="catto.4"
+        color="#40244a"
+        src="/thirdparty/images/users/catto4.webp"
+        href="https://penguinmod.com/profile?user=catto4"
+        note="Breaks everything"
+    />
     <!-- trollface -->
     {#each Array(20) as _, i}
         {#if i === 7}
