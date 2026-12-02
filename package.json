@@ -10,6 +10,18 @@
 		"prepare": "svelte-kit sync || echo ''"
 	},
 	"devDependencies": {
+		"@mdsvex/plugin-anchors": "^0.1.0",
+		"@mdsvex/plugin-callouts": "^0.1.0",
+		"@mdsvex/plugin-code-blocks": "^0.1.0",
+		"@mdsvex/plugin-elements": "^0.1.0",
+		"@mdsvex/plugin-external-links": "^0.1.0",
+		"@mdsvex/plugin-figures": "^0.1.0",
+		"@mdsvex/plugin-numbering": "^0.1.0",
+		"@mdsvex/plugin-page-data": "^0.1.0",
+		"@mdsvex/plugin-references": "^0.1.0",
+		"@mdsvex/plugin-steps": "^0.1.0",
+		"@mdsvex/plugin-tabs": "^0.1.0",
+		"@mdsvex/plugin-toc": "^0.1.0",
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.4.1",
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
