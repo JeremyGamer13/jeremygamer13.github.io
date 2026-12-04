@@ -1,14 +1,31 @@
 <script>
+    import { page } from "$app/state";
+    import { goto } from "$app/navigation";
+
     const props = $props();
     let holderFirst = $derived(
         Object.keys(props)
             .filter((key) => key.startsWith("swap"))[0]
             .slice(4),
     );
-    let holderSelected = $derived(holderFirst);
-    const holderSelect = (holderName) => {
-        holderSelected = holderName;
-        if (props.onchange) props.onchange(holderName);
+    let holderSelected = $derived(props.slug
+            ? page.url.searchParams.get(props.slug) ?? holderFirst
+            : holderFirst);
+    const holderSelect = async (holderName) => {
+        if (props.slug) {
+            const url = new URL(page.url);
+            url.searchParams.set(props.slug, holderName);
+
+            await goto(url, {
+                replace: true,
+                reset: false,
+            });
+        } else {
+            holderSelected = holderName;
+        }
+
+        if (props.onchange)
+            props.onchange(holderName);
     };
 </script>
 

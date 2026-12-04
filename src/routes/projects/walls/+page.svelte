@@ -3,20 +3,27 @@
     import TabHolder from "#lib/components/TabHolder.svelte";
 
     import Intro from "./intro.svx";
+    import Dev from "./dev.svx";
+    import DevSewers from "./dev-sewers.svx";
 </script>
 
-<TabHolder>
+<TabHolder slug={"tab"}>
     {#snippet swapIntro()}
         Introduction
     {/snippet}
     {#snippet swapDev()}
         Development
     {/snippet}
+    {#snippet swapDevSewers()}
+        Development (The Sewers)
+    {/snippet}
     {#snippet holderIntro()}
         <Intro />
     {/snippet}
     {#snippet holderDev()}
-        <h1>Development</h1>
-        <h1>There will be information here soon!</h1>
+        <Dev />
+    {/snippet}
+    {#snippet holderDevSewers()}
+        <DevSewers />
     {/snippet}
 </TabHolder>

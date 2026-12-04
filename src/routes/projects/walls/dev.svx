@@ -1,0 +1,160 @@
+# Development
+**There are going to be spoilers for WALLS Sector 1 & 2 in this section!**
+
+Development of WALLS is done under the [Breakdoor Studios](https://www.roblox.com/communities/4103750) group (formerly _Jeremy's Super Group!_).
+I had began development in solo, but eventually placed the game under a group to allow for more people to
+help work on things if they wanted.
+
+## The unspecified hiatus
+The last update to the game was on December 2025, before the game was placed in an indefinite and unspecified
+hiatus due to controversial Roblox updates
+[&lbrack;1&rbrack;](https://devforum.roblox.com/t/age-checks-to-access-chat-studio-team-create-and-links-on-roblox/4079702)
+[&lbrack;2&rbrack;](https://devforum.roblox.com/t/age-check-to-chat-update-fast-follow-roadmap/4238626)
+[&lbrack;3&rbrack;](https://devforum.roblox.com/t/new-requirements-to-publish-and-update-public-experiences/4143953)
+[&lbrack;4&rbrack;](https://devforum.roblox.com/t/new-publishing-requirements-evaluation-process-for-games/4573166)
+[&lbrack;5&rbrack;](https://devforum.roblox.com/t/introducing-the-open-source-studio-mcp-server/3649365)
+[&lbrack;6&rbrack;](https://devforum.roblox.com/t/full-release-procedural-models-build-parametrized-3d-models-with-code-or-ai/4642542)
+[&lbrack;7&rbrack;](https://devforum.roblox.com/t/building-stronger-protections-and-a-more-consistent-marketplace-unifying-2d-and-3d-avatar-item-publishing/4722717)
+that made me question whether or not it was worth continuing to work on my passion project anymore.
+
+In June of 2026, Roblox had also pushed an update to age verification that had officially *blocked access from 83.8% of WALLS players from playing the game again*
+(according to Roblox Creator Dashboard) unless they'd give up their own personal privacy to play. Most users just couldn't play anymore regardless.
+
+To quote my own words that I had posted in the [Breakdoor Studios Discord server](https://discord.gg/TFvAXbBenU):
+> _I have serious doubts that in 3-4 years from now, any aspiring creators will be able to get anything from Roblox just by making passion projects._
+> _It seems like the platform is heavily moving towards supporting small, bite-sized "slop" that can be made in a week or two._
+
+In retrospect as of December 2026, _I think I was completely correct with my guess._ The frontpage is flooded with AI slop that serves
+no real value, no passion, and doesn't give me any feeling that someone actually cared about what they were making.
+
+I still don't have much motivation to continue working on this project, but I might come back to it every now and then.
+
+## Early development
+Early development of WALLS had started as just a friends-only fun project in October of 2022.
+It was very much a parody of DOORS from the beginning, with breaking objects being the main reason to play.
+
+You can still [play an early version of WALLS here](https://www.roblox.com/games/106944010859412), released to my friends around
+November 23rd of 2022.
+
+It was my first attempt at making a large-scale Roblox game, and I mostly just wanted to make something to mess around with for friends.
+
+The original idea for the game was "WINDOWS," where you would break each _window_ in each room to get to the next room.
+My friend had told me instead to go for "WALLS" and have you break _walls_ to get to the next room.
+
+<video height="320" src="/thirdparty/video/projects/walls/early-development-1.mp4" controls />
+<video height="320" src="/thirdparty/video/projects/walls/early-development-2.mp4" controls />
+
+I was not very good with FL Studio or making sound effects, so to this day the _death sound effect_ is still *taken from DOORS directly*.
+_Hopefully they are okay with that as long as I credit, sorry..._
+
+WALLS also "had modifiers before DOORS" in the earliest versions of the game if you'd play in a private server.
+Before the lobby was added, the host could specify *Game Rules* in the elevator to the right of the ingame elevator.
+
+<img height="320" src="/thirdparty/images/projects/walls/settings-elevator.png" alt="Game Rules in elevator" />
+
+These were removed after the lobby was added because of difficulties learning the TeleportService API in Roblox at the time.
+Most settings returned as modifiers, and others like _Endless Run_ didn't return because of complexity. They will all likely make it back one day.
+
+Achievements were added in March of 2023, but they were concepted _much earlier_ on paper with some ideas that never really got used.
+
+<img height="320" src="/cc-assets/images/projects/walls/early-achievements.png" alt="Early achievement icon designs" />
+
+From left-to-right, this is my guess for each achievement's icon:
+- _Likely_ some achievement for going out of bounds, like Unknown Error in the current game.
+- No idea.
+- No idea.
+- 1 death.
+- 10 deaths.
+- 100 deaths.
+- No idea.
+- No idea.
+- Breaking ALL objects possible in the map, similar to Terrible Worker in the current game.
+- _Likely_ dying to Look.
+
+### Early monsters
+The first monster in the game was going to be named "Aster." This is different from the Aster monster currently in the game.
+
+I can't find the original image of the monster anymore, however I wanted to make it a little glitchy sounding so this is the ambient sound for it:
+
+<audio src="/cc-assets/audio/projects/walls/aster_main.mp3" loop="true" controls />
+
+The first actually implemented monster is *Look*, and was only slightly different from today:
+
+<video height="320" src="/thirdparty/video/projects/walls/early-look-1.mp4" controls />
+
+There were also two scrapped monsters named *Track* (different from current game) and *Void.*
+- Track would *slowly kill you* for going back too far in the map, which was necessary when people would move through rooms ahead of you in multiplayer.
+- Void would *instantly kill you* for falling out of bounds, which was removed because it felt unfair from physics bugs.
+
+These are both replaced by *[REDACTED]* (canon name) in the current game.
+
+### Early ending
+The game originally ended with the final lever in The Office breaking the floor in the final room. It was supposed to be like "breaking reality"
+since the game was about _breaking things._ I retconned this in later updates because it made no sense.
+
+The ending screen would show you winning with "Broke Reality" as the completion note.
+
+## Mid development trivia
+Since development was varied from early WALLS to pre-modifiers update, this is just a bullet point list.
+- Wires were going to be more interesting than they ended up being. There's a scrapped broken UI for fixing the wires similar to a task in [Among Us](https://www.innersloth.com/games/among-us/).
+- The Board used to be a held item, which listed a "20% chance you die from Look or Rerun" only because it was entirely based on their movement. There was literally no statistical chance, it was just based on if they saw you behind the item.
+
+<img height="240" src="/thirdparty/images/projects/walls/old-crafting.png" alt="Old crafting UI" />
+
+- I posted a potion teaser in January 2023 which teased... something. I have literally no idea what this mechanic would've been.
+
+<img height="240" src="/thirdparty/images/projects/walls/potion-teaser.png" alt="Potion Teaser" />
+
+- Early paintings were just random images with stained-glass filters on them to make it harder to tell what it was. One of them was Rick Astley.
+- The second sector was teased for a July 2023 release in an early painting. It's safe to say that absolutely did not happen
+- The original Super Hard Mode was developed in 2 hours on April 3rd of 2023.
+- The first YouTuber we noticed play the game was [xDemon](https://www.youtube.com/@DemonRBLX) (watch [his second video on the game instead](https://www.youtube.com/watch?v=YbnwpVffYrk)) and as such, Snowdrop mentions his red-pumpkin avatar in a voice line.
+- The "MISSING" posters in the lobby are references to YouTubers who had played the game. The first person to get a poster was [Mercury](https://www.youtube.com/@MercuryBlox) for his video _["Roblox DOORS but you SMASH EVERYTHING..."](https://www.youtube.com/watch?v=42XeE9Pzm1w)_.
+- On maximum graphics levels, there used to be a huge giant glowing yellow orb out of bounds because it was actually just the default Roblox sun-rays left behind that I forgot to disable
+
+- A lot of random [Friday Night Funkin'](https://en.wikipedia.org/wiki/Friday_Night_Funkin%27) references exist for this game that were never used...
+
+<audio src="/thirdparty/audio/projects/walls/walls-funkin-unknown.mp3" controls />
+
+_Listen vs WinnPop_
+
+<audio src="/thirdparty/audio/projects/walls/round2.mp3" controls />
+
+_Super Hard Mode Listen vs The Player_
+
+- The game was essentially considered dying by me between March 2023 and March 2024 since I had started making trailers & advertisements (for an arguably bad & worse version of DOORS)
+- The game got a large jump in players (1-8 to 44-100) around March 2024 thanks to plenty of improvements & rebranding (the _iconic_ ominous red Listen icon was in place at the start of March)
+- [Thinknoodles](https://www.youtube.com/@thinknoodles) [played the game](https://www.youtube.com/watch?v=01lUyxZ25Yk) in May 2024 while I was on vacation and is probably the largest YouTuber to have played
+
+<img height="240" src="/cc-assets/images/projects/walls/bump-2024.png" alt="WALLS on Roblox with 44 players" />
+
+## The first development hell
+Modifiers were stuck in limbo for basically one full year, as they'd began development around August 2023 but weren't officially released until
+August 2024. There was a little hint of the system as in May 2024, Hard Mode returned and internally used the modifiers system for its changes.
+
+There wasn't much of a push for me to work on them before March 2024 due to the lack of players, but I started paying more attention to
+updating the game once there were.
+Unlike DOORS modifiers at the time, I wanted some extra silly and stupid modifiers (like Bouncy Balls and Subspace Tripmines) to be added alongside the
+general entity modifiers so those were the first ones implemented.
+
+Modifiers basically required going through a bunch of stuff in the game and reworking things to allow for modifications, so a lot of bug fixes and improvements
+updates were done during the development.
+
+Slowness and Bouncy Balls modifiers were the first ones implemented in April 2024 (as far as I can tell):
+
+<video height="320" src="/thirdparty/video/projects/walls/modifiers-bouncy.mp4" controls />
+
+The UI and other modifiers were worked on heavily in April 2024.
+Development for Hard Mode's returned release started in April 2024, now as a modifier:
+
+<video height="320" src="/thirdparty/video/projects/walls/hardmode-wip.mp4" controls />
+
+After this, there was a big push towards fixing the whole rest of the game for the pitstop update
+(the game was really buggy) from May to July, so modifiers had essentially been on hold to work on a ton of other game stuff.
+
+Around late May, Roblox had released a setting to enable beyond 60 FPS in any Roblox game which basically broke huge parts of the game
+and made it unfair for most people playing on 240 FPS. That was mostly the reason why development had paused on modifiers since I had to go
+back and update EVERY loop in the game that was bound to frame rate.
+
+After the pitstop update, development had basically continued on modifiers and I don't have any extra content to place here since most of the work was
+just a little bit of entity configuration being updated and code reworks.

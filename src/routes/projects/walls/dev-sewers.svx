@@ -1,0 +1,250 @@
+# Oh god, The Sewers
+**There are going to be spoilers for WALLS Sector 2 in this section!**
+
+You could easily make the argument that the development of The Sewers had *singlehandedly killed WALLS*, though in retrospect I do think
+that The Sewers are the best part of WALLS, and the most original part of it too.
+
+The Sewers were in development *hell.* Like actual hell. Development for Sector 2 was planned to start as early as March 2023, with the
+update actually releasing in December 2025 and getting plenty of improvement updates afterwards due to a _somewhat_ rushed release.
+
+## Original "plans"
+The original plans for The Sewers were messy, confusing, and not laid out at all. Essentially there were no plans.
+I was just doing stuff.
+
+<img height="320px" src="/cc-assets/images/projects/walls/sewers-deprecated.png" alt="Super early sewers first room" />
+
+When The Basement originally released, the reward for beating the challenge (the "Cool Shades") was originally going to be *required* to play
+The Sewers properly. I forgot about this idea later in development, but after remembering it, I scrapped it because it was just not fun to make an
+endurance challenge required.
+The Sewers was also made brighter later in development (and even brighter in playtesting) to account for the challenge no longer being
+necessary.
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-dark.png" alt="The Sewers if it was super dark" />
+
+I had also planned to make The Sewers its *own game on Roblox* separate from WALLS (like a sequel game), to the point of telling people that
+it was going to release that way.
+I scrapped this idea later on because, to be honest, that idea was literally _only conjured up to try and extort currency & revive purchases_ from people who'd
+_already paid for a lot of them._ That was probably one of the stupider plans and the game should've suffered if I tried to actually go through with that idea.
+
+Originally the death fairy for this sector was going to be a white death screen with purple eyes, and the fairy would actually be named "The Guardian."
+At some point probably around the pitstop update, I decided to scrap the idea of having multiple fairies and death characters
+(though The Basement kept its fairy because the playerbase liked it.)
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-guardian-death.png" alt="The Guardian death screen" />
+
+The Sewers were also just going to be a more generic cave before July 2023, when I decided that the idea was overdone by other fan-games.
+
+There was also going to be some easter egg by going out of bounds? You could ride up the back of the wall in the first room and intentionally clip
+above the map and walk across some random part bridge that would unlock "secrets". I don't remember what I was planning there but
+the entire idea got scrapped because it was another "whatever" kind of idea.
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-early-secret.png" alt="Some weird bridge in the sewers" />
+
+Some extra trivia notes:
+- The first Roblox place for The Sewers (the literal game container with all the code for The Sewers) was just plainly named "Sector 2," which confirms I had no idea where Sector 2 would even take place originally.
+- Wire rooms would return in The Sewers, but today I'm not sure how. They just appear in the old place.
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-early-wires.png" alt="Wire in The Sewers" />
+
+- Crafting was not going to be a thing in The Sewers originally.
+- Originally, hitting random walls would make small debris come out. I just never found the time to put this back in the final version.
+- The Guardian (the purple monster) was created early on with his death sound already made in 2023, so I don't know why the white death fairy was also named Guardian...
+
+### Time to think about the final boss
+No it's not
+
+For some reason I had already started making the song for the final boss?
+
+I was originally making a boss theme for something in The Office, but I ended up making something cool enough that I wanted
+to save it for The Sewers. The final song for The Sewers _does_ sound really cool, but I had an early version in the works since
+July 2023 and that version was a little less polished:
+
+<audio src="/cc-assets/audio/projects/walls/intense_battle.mp3" loop="true" controls />
+
+[Download the MIDI file](/cc-assets/audio/projects/walls/intense_battle_unlocked.mid)
+
+[Download the FL Project file](/cc-assets/audio/projects/walls/intense_battle_unlocked.flp)
+
+_I'm attaching the project files for this song because I've posted both of them in a random public & unrelated Discord server for years at this point._
+
+_This is just the project file for the early version, I'm still gatekeeping the newer one_
+
+### The "Chase"
+The Blobman chase had lasted two years before actually reaching a point of completion.
+Somewhere by the time of August 2023, I had began working on the Blobman chase.
+
+Blobman originally wasn't even a monster yet. This chase had Jump return from The Office.
+It sat dormant in a heavily broken and buggy state for at least a year before I remade everything:
+
+<video height="320" src="/thirdparty/video/projects/walls/sewers-blobman-chase-1.mp4" controls />
+
+_This clip was recorded in modern Roblox studio but the same behavior was present back in August 2023 anyway_
+
+## We need to rework Everything
+Things had basically stayed this broken way until September 2024 when I finally came back around to editing The Sewers again.
+
+Around this point was when I added [itsjivion2](https://www.roblox.com/users/400945389) to the developer team to help build parts of the rooms and
+work on new features in The Sewers.
+I don't know if I made it clear enough in the update posts back in the day, but I'm really glad he helped with concepting stuff and adding
+some of the ideas into the game even if they were rough.
+
+Before continuing to work on the chase in September, I spent some time working on the final boss theme (which was also already made prior)
+to make it nicer and polish it up a lot. This led to the version that you hear in game now.
+
+I had also spent some time in October developing a much more sophisticated "dungeon generator" for WALLS. Originally every room *had* to
+place each wall facing the same axis, but I made a smarter room spawner that supported everything the game could do before and more.
+
+<img height="320" src="/cc-assets/images/projects/walls/map-generator.png" alt="Room spawner" />
+
+I honestly think that this room spawner is under-utilized in WALLS currently.
+
+October 2024 to December 2024 was spent [working on the thanksgiving](https://devforum.roblox.com/t/runserviceheartbeat-not-running-on-the-server-but-only-sometimes/3270364)
+and scrapped christmas events. The christmas event was scrapped due to a lack of time and more time could be spent working on The Sewers.
+
+Some of that time did have some WALLS development though.
+- I made a real, proper plan for wall 150 and 200, rather than just doing stuff like before
+- itsjivion2 created the settings menu, handled some more needed QOL features, and "engagement" features? Like hammer skins and subparts ingame
+- Some more internal stuff like planning together; its like a big blob of a group chat
+
+The jist of it is that we basically created like an Actual plan for what to make for The Sewers so development could then be (re)started in late 2024 - early January 2025 
+
+## All the plans are in place
+now just to act on them isnt it
+
+### The Blobman
+Blobman was created as the main antagonist of The Sewers once the proper plans were actually made.
+Originally just "the sewer blob," the Blobman was basically the first like actual concrete monster design for The Sewers at this point.
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-blobman-1.png" alt="Blobman" />
+<img height="240" src="/cc-assets/images/projects/walls/sewers-blobman-2.png" alt="Blobman Running" />
+
+The Guardian _was_ created before, but had no concrete in-game behavior defined yet.
+
+Starting January 2025, the chases were finally revisited.
+
+<video height="320" src="/thirdparty/video/projects/walls/sewers-blobman-chase-2.mp4" controls />
+
+This was also around the time that the Blobman was teased
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-blobman-teaser-1.png" alt="Blobman teaser indev" />
+<img height="240" src="/cc-assets/images/projects/walls/sewers-blobman-teaser-2.png" alt="Blobman teaser" />
+
+The Blobman hub room had been completed in July 2025, and then the chases were actually completed in October 2025.
+
+### There's nothing to BREAK
+This is simple; basically there was literally no decorations or any objects to break in like any of the rooms
+
+For 2 years, all the rooms were literally just empty with like maybe some boxes on the side to break,
+so they got more objects and decoration to look nicer
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-early-mainroom.png" alt="The main room indev" />
+<img height="240" src="/cc-assets/images/projects/walls/sewers-mainroom.png" alt="The main room with deco" />
+
+Who knew that the game named DOORS but BREAK stuff needed stuff to BREAK
+
+### Hints of burnout
+Okay so it's like June 2025 and surely nothing else will take that long so we'll do a short eggs update n stuff
+
+Well around this time basically a ton of stuff was like still being done but also there was no way this could be considered good to release at the time
+
+I haven't mentioned so far but I had been posting tons and tons of promises of _"Sector 2 coming soon!"_ and there were also
+some trailers that tried to date or showcase The Sewers
+
+I'd been really pushing myself and not getting a lot of personal or education work done to get the update out and
+we were already planning to complete WALLS and work on something new
+
+So from May onwards basically a ton of "oh my god let's just get this done already" mood set in for me.
+
+That's also why the marketing for Sector 2 had become "the final chapter" type marketing, because I was basically ready to end WALLS here
+
+### The trailer that revealed the biggest problem ever
+In July 2025, [the "WALLS Sector 2 - Short Gameplay Teaser" released](https://www.youtube.com/watch?v=JJnHSy7dncc).
+
+This was basically my apology for missing more promises about Sector 2.
+
+This whole trailer (the rooms that spawned & monster spawns) were basically all hardcoded at the time because
+we only had like 4 rooms made (not counting bosses), and none of the spawn logic was actually done yet.
+
+In the trailer, Look Edition 25 spawns and kills the player. That's intended.
+*But where would you go if you had to hide? There's no hiding spots. There's literally no way to survive monsters in this survival game.*
+
+A couple people asked in the comments, _how do you hide from monsters?_ To be honest? I *did not have an answer.*
+
+Luckily itsjivion2 came up with a concept two days before:
+
+<img height="240" src="/thirdparty/images/projects/walls/sewers-early-hiding.png" alt="Vent for hiding" />
+
+which became the sewer fans in September:
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-hiding.png" alt="Fan under a grate for hiding" />
+
+### Rushing the stuff that took too long
+I have to admit that the behaviors for Look Edition 55 and the Guardian were rushed to meet the end of the year.
+
+This is probably why Look Edition 55 is disliked and the Guardian is teased a ton but not super important and just spam spawns at the end of the game
+
+This is also why some previously suggested monsters from the Breakdoor Studios Discord didn't make it into the game,
+since they had more elaborate behaviors that would've taken too much time to work out
+
+Sorry to the makers of [Avarice](https://discord.com/channels/1074241152343085106/1292016867354873857) and
+[Scream](https://discord.com/channels/1074241152343085106/1293144662911225898),
+I just didn't find any time to put your guys' stuff in there...
+
+## Ending the game once and for all
+It was time to make the dramatic final boss and also the final 10 rooms
+
+Basically imagine this song from the OST playing from October 2025 to December 2025 thats like what it was feeling like
+
+<audio src="/cc-assets/audio/projects/walls/riser_new.mp3" loop="true" controls />
+
+In November 2025, there was basically no clips or anything made because I was just hacking together rooms, making decorations,
+working out bugs in the bosses, etc.
+
+Public beta testing for The Sewers was opened on November 30th, 2025, which led to me taking this cool screenshot:
+
+<img height="240" src="/cc-assets/images/projects/walls/sewers-completing.png" alt="Some room in The Sewers" />
+
+and big giant bugs being found (thanks for beta testing for the people who did):
+
+<video height="320" src="/thirdparty/video/projects/walls/sewers-beta-bug-1.mp4" controls />
+
+_This bug was found by [maxoupou1](https://www.roblox.com/users/667605209), other beta testers are credited in-game._
+
+### Surprisingly flawless release (kinda)
+A pretty damn flawless release happened on December 22nd at 4 PM Mountain Time
+
+Literally nothing went horribly wrong except like
+[some mobile users had terrible lag in the final boss](https://youtu.be/19sro1cD0Rw?t=2166)
+and the final boss in general was just a bit more annoying than intended
+
+But the rest of the update was received well
+
+### Bittersweet ending
+Unfortunately like I [mentioned in the first Development section](/projects/walls?tab=Dev#the-unspecified-hiatus), this was short lived
+
+After The Sewers update, Roblox had began to crack down on their safety & everything and WALLS was heavily affected
+
+So I'm glad that for a short while there was a big celebration of the update finally being done and everything, but
+it does kinda suck that it was very short
+
+Thank EVERYONE for sticking with me and testing the game out!
+Cannot say thank you enough like
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you, thank you,
+_thank you._
+
+Thanks to everyone who has played it, liked it, said it was their favorite, and even made content for it.
+I would have never considered giving 3 years of support to this game without you guys. 
+
+♥

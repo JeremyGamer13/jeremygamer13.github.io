@@ -12,7 +12,6 @@
         .split("/")
         .filter(notTrailing => !!notTrailing)
         .at(-1));
-    $effect(() => console.log(pageCard));
 </script>
 
 

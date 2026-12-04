@@ -1,2 +1,37 @@
 # WALLS
-A Roblox game where you travel through a facility filled with characters created for horror experiences that try to attack you.
+WALLS is a chapter-based survival & escape horror game. 
+You travel through a facility filled with characters created for horror experiences that try to attack you.
+
+This game has flashing lights and jumpscare-like things.
+
+WALLS is heavily based off of [DOORS](https://www.roblox.com/games/6516141723) by [LSPLASH](https://www.lsplash.com/), being a fan-game of sorts.
+You can find a list of credits within the game itself.
+
+## Story Premise
+You are an employee at *Spooks & Scares co.*
+
+_"Clock in to your office job, but most doors have been walled off by the security.
+Whatever, surely some tools will get you through."_
+
+## Gameplay
+The gameplay has you play through randomly generated rooms and survive monsters as they try to kill you.
+You are given a *hammer* to *break things.* You can destroy objects around the map, and you need to progress by destroying the
+security *walls* in the way of each new room.
+
+Each chapter has its own map, being named after the "Sector" of the building that the map represents.
+
+_"The Office"_ is the *first* sector of the building, and is alternatively named _"Sector 1."_
+
+_"The Sewers"_ is the *second* sector of the building, and is alternatively named _"Sector 2."_
+
+To play in story event order, you should complete *The Office* before playing *The Sewers.*
+The story is currently considered finished.
+
+When a monster kills you, the game gives you small hints on how to survive them the next time.
+Generally, experiment with every monster's behavior when possible.
+
+## Events
+Events are *non-canonical* to the story and are not required to experience the intended storyline.
+Events usually get added to the game whenever a new season in the year _(ex: thanksgiving, easter)_ comes around.
+
+They are intended to bring some fun to the experience and experiment with new mechanics in the game.

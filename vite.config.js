@@ -31,7 +31,7 @@ export default defineConfig({
                 figures(),
                 anchors(),
                 toc(),
-                external_links(),
+                external_links({ target: "_blank" }),
                 references(),
                 numbering(),
                 page_data()
