@@ -35,5 +35,8 @@ vite.config.ts.timestamp-*
 !.yarn/sdks
 !.yarn/versions
 
+# indev stuff
+src/routes/indev-exclusive
+
 # other stuff
 .dev/*
