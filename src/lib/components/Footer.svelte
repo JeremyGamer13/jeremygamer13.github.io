@@ -94,6 +94,8 @@
         width: calc(100% - (48px + 48px));
         padding: 24px 48px;
         
+        flex-shrink: 0;
+        
         background: black;
     }
     .footer::before {

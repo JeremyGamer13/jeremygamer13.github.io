@@ -133,7 +133,9 @@
         <AchievementDisplay />
     {/if}
     <div class="app-content" data-margin={navigationBar} data-margin-legacy={navigationBar && stateLegacy.navigationBar}>
-        {@render props.children?.()}
+        <div class="page-content">
+            {@render props.children?.()}
+        </div>
         {#if footer}
             <Footer />
         {/if}
@@ -147,6 +149,9 @@
         top: 0;
         width: 100%;
         height: 100%;
+        
+        display: flex;
+        flex-direction: column;
 
         overflow: hidden;
     }
@@ -164,14 +169,17 @@
         background: rgb(20, 20, 20);
     }
 
+    /* DISCLOSURE: used an llm to fix footer garbage because i couldn't figure out what was wrong */
     .app-content {
-        height: calc(100% - 3rem);
+        min-height: 0;
+
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+
         overflow: auto;
     }
-    .app-content[data-margin-legacy="true"] {
-        height: calc(100% - 64px);
-    }
-    .app-content[data-margin="false"] {
-        height: calc(100%);
+    .page-content {
+        flex: 1 0 auto;
     }
 </style>
