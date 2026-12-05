@@ -1,0 +1,9 @@
+# E.X. Boss Prototype
+The prototype of E.X. Boss currently positions it as a roguelike dungeon crawler with difficulty
+tied to real time passage.
+
+## Gameplay
+The gameplay has you play through randomly generated rooms with enemies dropping down over time.
+You need to find useful tools to fight with around the map, essentially searching for what might be useful.
+
+Every 5 minutes, you are dragged into a boss battle to complete.f

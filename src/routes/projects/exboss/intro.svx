@@ -1,0 +1,12 @@
+# E.X. Boss
+E.X. Boss will be a roguelike dungeon crawler.
+
+It has not released yet and does not have any public pages other than this one.
+
+## Temporary lack of info
+I don't have much info to list on the project yet because:
+1. it has been on a long development hiatus to work on other projects
+2. the game has jumped engines twice (Scratch to GameMaker to Unity) and may jump again.
+
+For now, finer details about the game will be marked as "possible to change later" and
+they describe the "Prototype" version of the game.
