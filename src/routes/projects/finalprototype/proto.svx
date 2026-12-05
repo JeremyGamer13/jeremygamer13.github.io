@@ -1,0 +1,7 @@
+# Final Prototype, Prototype
+The prototype of Final Prototype is currently very simple. The game uses characters from [E.X. Boss](/projects/exboss)
+and simply pieces together the planned systems for overworld movement and battling.
+
+The prototype is heavily copying the gameplay of [FNaF World](https://en.wikipedia.org/wiki/FNaF_World)
+at the moment until I have some more groundwork to change things in a unique way.
+It will probably change by a substantial amount later on.

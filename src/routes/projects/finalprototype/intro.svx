@@ -1,0 +1,14 @@
+# Final Prototype
+Final Prototype _(working name)_ will be an RPG-like game with a distinctive battle system and characters.
+
+It has not released yet and does not have any public pages other than this one.
+
+Final Prototype is inspired by [FNaF World](https://en.wikipedia.org/wiki/FNaF_World) for some of its mechanics.
+
+## Temporary lack of info
+I don't have much info to list on the project yet because:
+1. it has been on a long development hiatus to work on other projects
+2. the game is being developed in Quoton, my own game engine, which means I need to develop parts of that first.
+
+For now, finer details about the game will be marked as "possible to change later" and
+they describe the "Prototype" version of the game.

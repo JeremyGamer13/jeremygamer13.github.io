@@ -260,7 +260,7 @@
                 color="#184f3e"
             >
                 <p>
-                    An RPG-like game with a unique battle system and characters.
+                    An RPG-like game with a distinctive battle system and characters.
                 </p>
             </Project>
             <Project

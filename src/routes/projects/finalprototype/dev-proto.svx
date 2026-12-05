@@ -1,0 +1,22 @@
+# Prototype Development
+Most early development of Final Prototype has basically just been testing Quoton as a game engine in general.
+Originally it was also just using [raylib](https://www.raylib.com/) directly.
+
+It's essentially more of a toy at the moment rather than a planned game. But I do want to make this into an
+actual project at some point once I have a good idea of how to take things. This will likely be the
+first game I make once Quoton is done being developed.
+
+## Early iteration
+I essentially try to make something already in FNaF World myself, and then plan to change things around later.
+
+The only idea that I really want to play with from that game is the battle system.
+I've rarely seen another game that has a battle system like it, and I think trying to make a game with it will
+be fun with balancing & such. That will probably be the one thing that stays very similar once development gets serious.
+
+Besides that, this gameplay clip is basically a carbon-copy of stuff from that game:
+
+<video height="320" src="/thirdparty/video/projects/finalprototype/early-iteration-copying-ideas.mp4" controls />
+
+_This is basically just testing if I can make an overworld + battle system work._
+
+Things will be much more unique once development gets into a more locked-in idea.

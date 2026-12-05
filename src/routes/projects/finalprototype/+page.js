@@ -6,7 +6,7 @@ export async function load({ parent }) {
             ...(data.metadata || {}),
             title: "JeremyGamer13 - Final Prototype",
             hrefImageCard: "/cc-assets/images/projects/thumbnails/finalprototype.png",
-            description: "An RPG-like game with a unique battle system and characters.",
+            description: "An RPG-like game with a distinctive battle system and characters.",
         }
     };
 }
