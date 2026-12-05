@@ -14,16 +14,16 @@
     {#snippet swapProto()}
         Prototype
     {/snippet}
-    <!-- {#snippet swapDevProto()}
+    {#snippet swapDevProto()}
         Development (Prototype)
-    {/snippet} -->
+    {/snippet}
     {#snippet holderIntro()}
         <Intro />
     {/snippet}
     {#snippet holderProto()}
         <Proto />
     {/snippet}
-    <!-- {#snippet holderDevProto()}
+    {#snippet holderDevProto()}
         <DevProto />
-    {/snippet} -->
+    {/snippet}
 </TabHolder>

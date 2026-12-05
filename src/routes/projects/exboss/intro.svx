@@ -1,5 +1,5 @@
 # E.X. Boss
-E.X. Boss will be a roguelike dungeon crawler.
+E.X. Boss will be a roguelike dungeon crawler where you are battling constant enemies and defeating bosses as the game gets harder and harder.
 
 It has not released yet and does not have any public pages other than this one.
 

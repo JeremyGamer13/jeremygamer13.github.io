@@ -1,0 +1,24 @@
+# Prototype Development
+I don't have much memory of the development of this game as it was mostly developed around 2022-2023 and
+I did a lot of the work while working on other projects.
+It hasn't been a main project since WALLS started.
+
+As such, I'll be compiling all of the information of Scratch, GameMaker, and Unity prototypes into one section below:
+
+## Early prototypes
+The game was originally developed inside of [Scratch](https://scratch.mit.edu/) under the studio [NEO Games](https://scratch.mit.edu/studios/26630080/)
+and was really prone to feature-creep. I didn't really make a plan for what the game will actually be, so the idea of a
+roguelike game just came up from how I wanted random rooms and bosses to appear after you found stuff.
+
+Basically most versions of the game only got to a stats screen:
+
+<img height="320" src="/cc-assets/images/projects/exboss/proto-scratch-statscreen.png" alt="Stats Screen" />
+
+Only the Scratch version was really playable in any form. Bosses and enemies just kind of exist without really having ideas on how
+to balance or get tools to fight against them. In general the gameplay is just "whatever" because nothing has been placed down on what to do.
+
+<img height="320" src="/cc-assets/images/projects/exboss/proto-scratch-walking.png" alt="Walking around" />
+
+## Development
+There is no further work at the moment. The game will probably be restarted from zero and planned properly before remaking it.
+Once I find a good time to work on this game then I likely will.

@@ -6,4 +6,5 @@ tied to real time passage.
 The gameplay has you play through randomly generated rooms with enemies dropping down over time.
 You need to find useful tools to fight with around the map, essentially searching for what might be useful.
 
-Every 5 minutes, you are dragged into a boss battle to complete.f
+Every 5 minutes, you are dragged into a boss battle to complete. You won't do well if you don't have a good weapon
+once the battle starts.
