@@ -1,4 +1,5 @@
 <script>
+    import { onMount, tick } from "svelte";
     import { page } from "$app/state";
     import { goto } from "$app/navigation";
 
@@ -8,9 +9,7 @@
             .filter((key) => key.startsWith("swap"))[0]
             .slice(4),
     );
-    let holderSelected = $derived(props.slug
-            ? page.url.searchParams.get(props.slug) ?? holderFirst
-            : holderFirst);
+    let holderSelected = $derived(holderFirst);
     const holderSelect = async (holderName) => {
         if (props.slug) {
             const url = new URL(page.url);
@@ -27,6 +26,20 @@
         if (props.onchange)
             props.onchange(holderName);
     };
+    onMount(async () => {
+        if (props.slug) {
+            holderSelected = page.url.searchParams.get(props.slug) ?? holderFirst;
+            
+            // DISCLOSURE: llm fix, ssr cant do the tab swap on load so for slugs we need to do this
+            await tick();
+
+            if (!location.hash) return;
+            const id = decodeURIComponent(location.hash.slice(1));
+            const header = document.getElementById(id);
+            if (!header) return;
+            header.scrollIntoView();
+        }
+    });
 </script>
 
 <div class="tabholder">
