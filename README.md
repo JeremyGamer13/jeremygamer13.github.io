@@ -1,14 +1,10 @@
-# JeremyGamer13
-dev for PenguinMod and Breakdoor Studios (Roblox) (i work on other projects sometimes)
+# jeremygamer13.github.io
+My evil website
 
-will fill this out more later but check these out
-- [PenguinMod](https://github.com/PenguinMod/)
+# Licensing notice
+All code in this repository seen in the `src` folder is under the MIT license.
+[MIT License](./LICENSE)
 
----
----
-
-## I'm looking for your website code/readme
-Perchance you are literally looking at the [JeremyGamer13/jeremygamer13](https://github.com/JeremyGamer13/jeremygamer13) repository,
-please see [README-SITE.md](./README-SITE.md) for actual information
-
-[README-SITE.md](./README-SITE.md)
+All files and assets in the `static/cc-assets` folder are under the Creative Commons CC BY-NC-SA 4.0 license.
+The CC BY-NC-SA 4.0 license can be found in [`static/cc-assets/LICENSE`](./static/cc-assets/LICENSE)
+[CC BY-NC-SA 4.0 License](./static/cc-assets/LICENSE)

@@ -20,14 +20,14 @@
         <ul>
             <li>
                 You can use the <i>code</i> for this website under the terms of the
-                <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/LICENSE">Repository LICENSE</a>.
+                <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13.github.io/blob/main/LICENSE">Repository LICENSE</a>.
             </li>
             <!-- TODO: Need to clarify asset licensing under /static/assets because its pretty unclear rn (most of them are MIT or just public domain or "i dont care" licensed) -->
             <li>
                 You can use the <i>drawn assets, music, and other media</i> from this website
-                (all of my <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/tree/main/static/cc-assets">CC (Creative Commons) assets</a>)
+                (all of my <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13.github.io/tree/main/static/cc-assets">CC (Creative Commons) assets</a>)
                 under the terms of the
-                <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/static/cc-assets/LICENSE">Creative Commons CC BY-NC-SA 4.0 license</a>.
+                <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13.github.io/blob/main/static/cc-assets/LICENSE">Creative Commons CC BY-NC-SA 4.0 license</a>.
             </li>
             <li>
                 You can create <i>reaction videos, translations/localizations, video edits, and other creative remixes</i> of any of my

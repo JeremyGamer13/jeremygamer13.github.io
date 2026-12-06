@@ -37,8 +37,8 @@
         <div class="footer-column">
             <span class="footer-column-title">Licensing</span>
             <a href="/caniuse">Can I Use</a>
-            <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/static/cc-assets/LICENSE">CC Assets</a>
-            <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13/blob/main/LICENSE">Repository LICENSE</a>
+            <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13.github.io/blob/main/static/cc-assets/LICENSE">CC Assets</a>
+            <a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13.github.io/blob/main/LICENSE">Repository LICENSE</a>
         </div>
         <div class="footer-column">
             <span class="footer-column-title">Informational</span>
@@ -70,7 +70,7 @@
             </Webring>
         </div> -->
     {/if}
-    <p><a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13">
+    <p><a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13.github.io">
         See the source code for <b>jeremygamer13.github.io</b>
     </a></p>
     <div class="footer-notice">
