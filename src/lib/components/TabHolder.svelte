@@ -9,8 +9,11 @@
             .filter((key) => key.startsWith("swap"))[0]
             .slice(4),
     );
-    let holderSelected = $derived(holderFirst);
+    // svelte-ignore state_referenced_locally
+    let holderSelected = $state(holderFirst);
     const holderSelect = async (holderName) => {
+        holderSelected = holderName;
+
         if (props.slug) {
             const url = new URL(page.url);
             url.searchParams.set(props.slug, holderName);
@@ -19,10 +22,7 @@
                 replace: true,
                 reset: false,
             });
-        } else {
-            holderSelected = holderName;
         }
-
         if (props.onchange)
             props.onchange(holderName);
     };
