@@ -253,6 +253,14 @@
 
         background: #111111e5;
     }
+    @media screen and (max-width: 600px) {
+        .section-container {
+            width: calc(100% - 48px);
+            padding: 48px 48px;
+            border-left: none;
+            border-right: none;
+        }
+    }
 
     h1 {
         font-size: 3em;

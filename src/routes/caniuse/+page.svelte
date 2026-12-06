@@ -169,4 +169,11 @@
     .section-disallowed {
         background: rgb(31, 0, 0);
     }
+    @media screen and (max-width: 500px) {
+        .section-allowed,
+        .section-disallowed {
+            width: calc(100% - 4% * 2);
+            padding: 32px 4%;
+        }
+    }
 </style>

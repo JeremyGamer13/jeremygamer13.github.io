@@ -37,18 +37,18 @@
             />
         </NavigationButton>
 
-        <NavigationButton href="https://github.com/JeremyGamer13" target="_blank">
+        <NavigationButton data-collapse="true" href="https://github.com/JeremyGamer13" target="_blank">
             <span class="navigation-button-text">GitHub</span>
         </NavigationButton>
-        <NavigationButton href="https://www.youtube.com/@JeremyGamer13" target="_blank">
+        <NavigationButton data-collapse="true" href="https://www.youtube.com/@JeremyGamer13" target="_blank">
             <span class="navigation-button-text">YouTube</span>
         </NavigationButton>
-        <NavigationButton href="https://discord.com/users/462098932571308033" target="_blank">
+        <NavigationButton data-collapse="true" href="https://discord.com/users/462098932571308033" target="_blank">
             <span class="navigation-button-text">Discord</span>
         </NavigationButton>
     </div>
     <div class="navigation-bar-right">
-        <NavigationButton href="/achievements">
+        <NavigationButton data-collapse="true" href="/achievements">
             <span class="navigation-button-text">Achievements</span>
         </NavigationButton>
     </div>
@@ -210,6 +210,11 @@
 
         font-weight: bold;
         font-size: 15px;
+    }
+    @media screen and (max-width: 600px) {
+        .navigation-bar :global(button[data-collapse="true"]) {
+            display: none;
+        }
     }
 
     .navigation-menu-backing {

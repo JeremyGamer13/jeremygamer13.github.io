@@ -194,4 +194,10 @@
         width: calc(100% - 20% * 2);
         padding: 16px 20%;
     }
+    @media screen and (max-width: 1500px) {
+        .section-platform {
+            width: calc(100% - 4% * 2);
+            padding: 16px 4%;
+        }
+    }
 </style>

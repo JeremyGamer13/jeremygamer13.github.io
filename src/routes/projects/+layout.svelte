@@ -68,7 +68,8 @@
     }
 
     .section-container {
-        padding: 32px 72px;
+        padding: 32px clamp(0px, 4%, 72px);
+        
     }
     .section-container-card {
         width: 256px;
@@ -76,6 +77,10 @@
         display: flex;
         flex-direction: column;
         align-items: center;
+    }
+    .section-container-card img {
+        width: 100%;
+        max-width: 256px;
     }
     .section-container-card a {
         width: calc(100% - 16px * 2);
@@ -110,5 +115,24 @@
     }
     .section-container :global([data-card="true"]:last-child) {
         margin-left: calc(256px + 16px + (16px + 1px) * 2);
+    }
+    @media screen and (max-width: 1000px) {
+        .section-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .section-container-card {
+            width: 100%;
+        }
+        .section-container :global([data-card="true"]:first-child) {
+            position: relative;
+            width: calc(100% - 16px * 2);
+            margin-bottom: 16px;
+
+        }
+        .section-container :global([data-card="true"]:last-child) {
+            margin-left: initial;
+        }
     }
 </style>

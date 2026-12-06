@@ -97,4 +97,19 @@
     .tabholder-header-tab:active {
         filter: brightness(0.75);
     }
+    @media screen and (max-width: 800px) {
+        .tabholder-header {
+            height: auto;
+
+            flex-direction: column;
+        }
+
+        .tabholder-header-tab {
+            width: 100%;
+            min-height: 32px;
+            border-right: none;
+
+            flex: initial;
+        }
+    }
 </style>

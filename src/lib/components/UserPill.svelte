@@ -67,4 +67,28 @@
         font-size: 24px;
         opacity: 0.8;
     }
+    @media screen and (max-width: 1000px) {
+        .pill-user-info-pfp {
+            width: 48px;
+            height: 48px;
+        }
+        .pill-user-info {
+            font-size: 24px;
+        }
+        .pill-user-note {
+            font-size: 14pt;
+        }
+    }
+    @media screen and (max-width: 800px) {
+        .pill-user-info-pfp {
+            width: 32px;
+            height: 32px;
+        }
+        .pill-user-info {
+            font-size: 16px;
+        }
+        .pill-user-note {
+            font-size: 12pt;
+        }
+    }
 </style>

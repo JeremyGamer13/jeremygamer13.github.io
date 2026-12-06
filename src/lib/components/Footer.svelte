@@ -134,6 +134,12 @@
         font-weight: bold;
         font-size: 1.5em;
     }
+    @media screen and (max-width: 730px) {
+        .footer-row {
+            flex-direction: column;
+            gap: 0.5em;
+        }
+    }
 
     .footer-notice {
         display: flex;

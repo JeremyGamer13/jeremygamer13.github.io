@@ -152,13 +152,11 @@
             <div class="section-intro-content-socials-buttons">
                 {#snippet socialButton(name, href)}
                     <a href={href} target="_blank" class="section-intro-content-socials-link">
-                        <button tabindex="-1">
-                            <img
-                                src={`thirdparty/images/logos/${name.toLowerCase()}.svg`}
-                                alt={name}
-                                draggable="false"
-                            />
-                        </button>
+                        <img
+                            src={`thirdparty/images/logos/${name.toLowerCase()}.svg`}
+                            alt={name}
+                            draggable="false"
+                        />
                     </a>
                 {/snippet}
 
@@ -464,6 +462,22 @@
         background: rgba(255, 255, 255, 0.15);
         border-radius: 30px;
     }
+    @media screen and (max-width: 1000px) {
+        .section-intro-content {
+            width: calc(100% - 48px);
+            padding-left: 96px;
+            padding-right: 96px;
+            border: 0;
+        }
+    }
+    @media screen and (max-width: 800px) {
+        .section-intro-content-header {
+            font-size: medium;
+        }
+        .section-intro-content-pfp {
+            height: 3em;
+        }
+    }
 
     .section-intro-content-username {
         color: white;
@@ -568,25 +582,13 @@
 
         cursor: pointer;
     }
-    .section-intro-content-socials-link button {
-        width: 100%;
-        height: 100%;
-        padding: 0;
-        border: 0;
-        margin: 0;
-        
-        background: transparent;
-        outline: unset;
-
-        cursor: inherit;
-    }
     .section-intro-content-socials-link img {
         width: 100%;
         height: 100%;
         
         object-fit: contain;
     }
-    .section-intro-content-socials-link button:active img {
+    .section-intro-content-socials-link:active img {
         filter: brightness(0.5);
     }
     .section-intro-content-socials-link:first-of-type::before,
@@ -604,6 +606,26 @@
     }
     .section-intro-content-socials-link:last-of-type::after {
         left: calc(100% + 8px);
+    }
+    @media screen and (max-width: 800px) {
+        .section-intro-content-socials-link {
+            width: 128px;
+            height: 128px;
+            margin: 0 8px;
+        }
+    }
+    @media screen and (max-width: 600px) {
+        .section-intro-content-socials-link {
+            width: 24px;
+            height: 24px;
+            padding: 4px;
+            margin: 0 8px;
+            border: 0;
+        }
+    .section-intro-content-socials-decoration-start,
+    .section-intro-content-socials-decoration-end {
+        display: none;
+    }
     }
 
     .section-intro-content-modifier {
@@ -717,6 +739,14 @@
     }
     .section-projects-switcher button:active {
         filter: brightness(0.9);
+    }
+    @media screen and (max-width: 1000px) {
+        .section-projects-switcher {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5em;
+        }
     }
 
     .section-projects-content {
