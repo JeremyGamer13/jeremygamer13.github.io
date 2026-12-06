@@ -64,6 +64,7 @@
             || page.url.pathname === "/too shy"
             || page.url.pathname === "/too%20shy"
             || page.url.pathname === "/epicfood"
+            || page.url.pathname === "/skullsim"
         ) {
             navigationBar = false;
             footer = false;
