@@ -1,3 +1,29 @@
-<h1>There will be information here soon!</h1>
-<p>Please see <a href="https://www.youtube.com/playlist?list=PL3_XYf07JdZmR__Ed6h2EK0FlDQsOYVyD" target="_blank">Mega Showdown on YouTube here</a></p>
-<!-- TODO: This page -->
+<script>
+    // Components
+    import TabHolder from "#lib/components/TabHolder.svelte";
+
+    import Intro from "./intro.svx";
+    import Media from "./media.svx";
+    import Cast from "./cast.svx";
+</script>
+
+<TabHolder slug={"tab"}>
+    {#snippet swapIntro()}
+        Introduction
+    {/snippet}
+    {#snippet swapMedia()}
+        Media listing
+    {/snippet}
+    {#snippet swapCast()}
+        The Cast
+    {/snippet}
+    {#snippet holderIntro()}
+        <Intro />
+    {/snippet}
+    {#snippet holderMedia()}
+        <Media />
+    {/snippet}
+    {#snippet holderCast()}
+        <Cast />
+    {/snippet}
+</TabHolder>

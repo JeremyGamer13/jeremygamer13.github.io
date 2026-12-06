@@ -1,0 +1,173 @@
+<script>
+    // Components
+    import CastDisplay from "./CastDisplay.svelte";
+</script>
+
+# The Cast
+**There are going to be spoilers in this section!**
+
+The object forms of some characters were updated to be more distinct for later episodes, but most of the updated versions are never used.
+
+## Important Characters
+### Mega Director
+<CastDisplay src="/cc-assets/images/projects/megashowdown/lottie/megadirector.json">
+    The director of the competition. Generally kind looking but also unforgiving and somewhat powerful.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- The only character of a different Blankverse species in the series.
+- Has no gender, but the series still generally uses he/him pronouns for him.
+
+### Ryo
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/ryo.svg" img>
+    Evil and mysterious. Sinister plans.
+</CastDisplay>
+- Voiced by X.
+- Was not voiced in episodes because of a rushed release.
+- Did not have a human form drawn.
+
+## Competitors
+### Step
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/step.png" img>
+    A friendly guy, but mischevious also.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/step.svg" img>
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- Basically characterizing my main avatar into the series
+
+### Alex
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/alex.png" img>
+    An evil mastermind, antagonist to Step.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/alex.svg" img>
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- At some point would've been mute but that idea got rejected.
+
+### Jasmine
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/jasmine.png" img>
+    A nice girl.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/lottie/jasmine.json">
+    This is how she looks as an object.
+</CastDisplay>
+- Voiced by an anonymous person.
+
+### Paw
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/paw.png" img>
+    A curious one, can fly.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/lottie/paw.json">
+    This is how she looks as an object.
+</CastDisplay>
+- Voiced by [luvminks](https://www.youtube.com/@luvminks)
+
+### Sky Shark
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/skyshark.png" img>
+    Somewhat worrisome but likes action.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/skyshark.svg" img>
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- Not sure what the hair spray thing is about in the intro pose
+
+### Doge
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/doge.png" img>
+    A neutral sort of character.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/doge.svg" img>
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- Name is taken from a username but otherwise unrelated from [Doge, the meme](https://knowyourmeme.com/sensitive/memes/doge)
+
+### Evan
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/evan.png" img>
+    A questioning but otherwise active character
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/evan.svg" img>
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13 and X.
+
+### Ryan
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/ryan.png" img>
+    A caring one, wanting to try his best.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/lottie/ryan.json">
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- Was originally Japanese but that idea got retconned.
+
+### Sky Shark Sister
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/skysharksister.png" img>
+    Mostly just there for her brother.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/skysharksister.svg" img>
+    This is how she looks as an object.
+</CastDisplay>
+- Voiced by [W1nnp0p](https://www.youtube.com/@W1nnp0p)
+- She was only ever seen in Episode 1 and 5 alongside other characters, and her planned role in Episode 7 never happened because the series got cancelled.
+
+### Diego
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/diego.png" img>
+    A character in the series
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/lottie/diego.json">
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+
+### Sammy
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/sammy.png" img>
+    A generally rude and mischevious character.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/sammy.svg" img>
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- Inspired by an actual partial bully I had.
+- He never appears outside of background appearances in Episode 1 and the intro.
+
+### Nova
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/nova.png" img>
+    A secretly devious character, looking sweet at first.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/lottie/nova.json">
+    This is how they look as an object.
+</CastDisplay>
+- Voiced by [luvminks](https://www.youtube.com/@luvminks) and an anonymous person.
+- Unfortunately I forgot some of the details about their character.
+
+### Luna
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/luna.png" img>
+    A bratty selfish girl.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/luna.svg" img>
+    This is how she looks as an object.
+</CastDisplay>
+- Voiced by [luvminks](https://www.youtube.com/@luvminks) and JeremyGamer13.
+- Their personality does not represent anyone I knew in specific.
+
+### Carly
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/carly.png" img>
+    A smart but curious and caring girl.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/carly.svg" img>
+    This is how she looks as an object.
+</CastDisplay>
+- Voiced by [W1nnp0p](https://www.youtube.com/@W1nnp0p)
+
+### Mecha-Marsh
+<CastDisplay src="/cc-assets/images/projects/megashowdown/castimg/mechamarsh.svg" img>
+    A robotic character underneath the marshmellow.
+</CastDisplay>
+<CastDisplay src="/cc-assets/images/projects/megashowdown/lottie/mechamarsh.json">
+    This is how he looks as an object.
+</CastDisplay>
+- Voiced by JeremyGamer13
+- Introduced in Episode 2, but never appears in the series intro.
