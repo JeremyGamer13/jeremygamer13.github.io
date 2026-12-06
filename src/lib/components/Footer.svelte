@@ -52,11 +52,10 @@
         </div>
     </div>
     {#if webringsAppropriate}
-        <!-- TODO: 0Greatness Webring -->
-        <!-- <div class="footer-row">
+        <div class="footer-row-webrings">
             <Webring
-                hrefPrevious="https://steve0greatness.github.io/webring/sites/:slug:/prev.xhtml"
-                hrefNext="https://steve0greatness.github.io/webring/sites/:slug:/next.xhtml"
+                hrefPrevious="https://steve0greatness.github.io/webring/sites/jeremygamer13/prev.xhtml"
+                hrefNext="https://steve0greatness.github.io/webring/sites/jeremygamer13/next.xhtml"
                 filter="hue-rotate(180deg) brightness(1.7)"
             >
                 <a target="_blank" href="https://steve0greatness.github.io/webring">
@@ -68,7 +67,7 @@
                     />
                 </a>
             </Webring>
-        </div> -->
+        </div>
     {/if}
     <p><a target="_blank" href="https://github.com/JeremyGamer13/jeremygamer13.github.io">
         See the source code for <b>jeremygamer13.github.io</b>
@@ -117,7 +116,8 @@
         background: transparent;
     }
 
-    .footer-row {
+    .footer-row,
+    .footer-row-webrings {
         margin: 16px 0;
 
         display: flex;
@@ -135,9 +135,13 @@
         font-size: 1.5em;
     }
     @media screen and (max-width: 730px) {
-        .footer-row {
+        .footer-row,
+        .footer-row-webrings {
             flex-direction: column;
             gap: 0.5em;
+        }
+        .footer-row-webrings {
+            align-items: center;
         }
     }
 

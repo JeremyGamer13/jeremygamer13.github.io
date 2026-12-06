@@ -62,15 +62,14 @@
         href="https://devonsoft.nekoweb.org/"
         note="Notifying about Goanna & Firefox debugging"
     />
-    <!-- TODO: 0Greatness Webring -->
-    <!-- <p class="credits-delimiter">Webrings (the rings of the web)</p>
+    <p class="credits-delimiter">Webrings (the rings of the web)</p>
     <UserPill
         name="Steve0Greatness"
         color="#12423c"
         src="https://github.com/Steve0Greatness.png"
         href="https://steve0greatness.nekoweb.org"
         note="0Greatness Webring"
-    /> -->
+    />
 
     <!-- non users -->
     <br />
