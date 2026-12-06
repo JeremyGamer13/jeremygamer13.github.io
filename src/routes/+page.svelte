@@ -747,6 +747,9 @@
             align-items: center;
             gap: 0.5em;
         }
+        .section-projects-switcher button {
+            width: 100%;
+        }
     }
 
     .section-projects-content {

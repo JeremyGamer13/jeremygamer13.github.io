@@ -266,4 +266,14 @@
         font-size: 3em;
         text-align: center;
     }
+    @media screen and (max-width: 800px) {
+        h1 {
+            font-size: 2em;
+        }
+    }
+    @media screen and (max-width: 450px) {
+        h1 {
+            font-size: 1.5em;
+        }
+    }
 </style>

@@ -171,6 +171,13 @@
         align-items: center;
         gap: 0.5em;
     }
+    @media screen and (max-width: 1200px) {
+        main {
+            width: calc(100% - 4% * 2);
+            padding-left: 4%;
+            padding-right: 4%;
+        }
+    }
     
     .section-achievements-row {
         width: calc(100% - ((16px * 2) + (12px * 2)));
@@ -259,6 +266,21 @@
         font-weight: normal;
         opacity: 0.65;
     }
+    @media screen and (max-width: 1000px) {
+        .section-achievements-row {
+            padding: 0;
+
+            flex-direction: column;
+        }
+        .section-achievements-row-details {
+            width: calc(100%);
+        }
+    }
+    @media screen and (max-width: 800px) {
+        .section-achievements-row {
+            font-size: 12pt;
+        }
+    }
 
     .section-achievements-list {
         width: 100%;
@@ -302,5 +324,12 @@
     .section-achievements-list button:active img {
         filter: brightness(0.75);
         transform: scale(0.8);
+    }
+    @media screen and (max-width: 800px) {
+        .section-achievements-list button {
+            width: 96px;
+            height: 96px;
+            margin: 4px;
+        }
     }
 </style>
