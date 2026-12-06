@@ -30,6 +30,7 @@
         if (props.slug) {
             holderSelected = page.url.searchParams.get(props.slug) ?? holderFirst;
             
+            // TODO: This fix sucks because it makes SSR not work on slugs and linking to tabs within tabs also doesnt work
             // DISCLOSURE: llm fix, ssr cant do the tab swap on load so for slugs we need to do this
             await tick();
 
