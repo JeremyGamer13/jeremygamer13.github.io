@@ -1,3 +1,5 @@
+export const prerender = true;
+
 /** @returns {{ metadata:PageMetaTypes.Metadata }} */
 export async function load({ parent, url }) {
     const data = await parent();
