@@ -1,5 +1,6 @@
 <script>
     import { onMount } from 'svelte';
+    import { afterNavigate } from '$app/navigation';
 
     // Components
     import Icon from "#lib/components/Icon/Component.svelte";
@@ -22,6 +23,13 @@
         }
         openNavigationMenu();
     };
+    afterNavigate((navigation) => {
+        if (navigation.shallow) return;
+        
+        const destination = navigation.to?.url;
+        if (!destination) return;
+        closeNavigationMenu();
+    });
 </script>
 
 <div class="navigation-bar">
