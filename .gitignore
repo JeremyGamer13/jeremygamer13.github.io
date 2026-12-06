@@ -36,7 +36,33 @@ vite.config.ts.timestamp-*
 !.yarn/versions
 
 # indev stuff
+## DONT include FROM indev repo
 src/routes/indev-exclusive
+## DONT include IN indev repo
+# .github
+# src/routes/credits
+# src/routes/disclaimer
+# src/routes/privacy
+# src/routes/terms
+# src/routes/projects
+# static/assets/audio/projects
+# static/assets/video/projects
+# static/cc-assets/audio/projects
+# static/cc-assets/video/projects
+# static/thirdparty/audio/projects
+# static/thirdparty/video/projects
+# static/assets/images/projects/exboss
+# static/cc-assets/images/projects/exboss
+# static/thirdparty/images/projects/exboss
+# static/assets/images/projects/finalprototype
+# static/cc-assets/images/projects/finalprototype
+# static/thirdparty/images/projects/finalprototype
+# static/assets/images/projects/megashowdown
+# static/cc-assets/images/projects/megashowdown
+# static/thirdparty/images/projects/megashowdown
+# static/assets/images/projects/walls
+# static/cc-assets/images/projects/walls
+# static/thirdparty/images/projects/walls
 
 # other stuff
 .dev/*
